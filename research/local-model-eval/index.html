@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Local routing evaluation</title><body><pre id="status">Starting</pre>
+<script type="module">
+import {Wllama} from "/wllama/index.js";
+let model;
+try{
+ const start=performance.now();model=new Wllama({default:"/wllama/wasm/wllama.wasm"});
+ const blob=await (await fetch("/model.gguf")).blob();
+ await model.loadModel([blob],{n_threads:1,n_gpu_layers:0,n_ctx:2048});
+ const loaded=performance.now();
+ const tests=[
+  ["How many cases are allocated and requested?","allocation"],
+  ["Why is lot L-107 on hold?","hold"],
+  ["Compare coverage bands with priority allocation.","coverage"],
+  ["Which constraints block this lot and receiver?","constraints"],
+  ["How many cases remain unfilled?","allocation"],
+  ["What is the weather tomorrow?","other"]
+ ];
+ const results=[];
+ for(const [question,expected] of tests){
+  const before=performance.now();
+  const reply=await model.createChatCompletion({
+   messages:[{role:"system",content:"Classify the request. allocation means totals or unfilled cases; hold means pending intake evidence; coverage means comparing allocation policies; constraints means compatibility blockers; other means unrelated."},{role:"user",content:question}],
+   response_format:{type:"json_schema",json_schema:{name:"route",strict:true,schema:{type:"object",properties:{route:{type:"string",enum:["allocation","hold","coverage","constraints","other"]}},required:["route"],additionalProperties:false}}},
+   max_tokens:24,temperature:0,seed:42
+  });
+  const output=reply.choices[0].message.content;let route=null;
+  try{route=JSON.parse(output).route;}catch{}
+  results.push({question,expected,route,correct:route===expected,output,elapsedMs:Math.round(performance.now()-before)});
+ }
+ window.result={loadMs:Math.round(loaded-start),results};
+}catch(e){window.result={error:String(e),stack:e.stack};}
+finally{if(model)await model.exit().catch(()=>{});document.querySelector("#status").textContent=JSON.stringify(window.result,null,2);}
+</script></body></html>

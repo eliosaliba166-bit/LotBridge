@@ -1,0 +1,10 @@
+[
+  {"record":3,"requested":"Rice Sachets (Microwavable)","excess":"Pasta","candidate":"pasta","accepted":[],"decision":"block","reason":"Pasta appears in excess text while rice sachets appear in needs."},
+  {"record":3,"requested":"Rice Sachets (Microwavable)","candidate":"rice-sachets","accepted":["rice-sachets"],"decision":"allow","reason":"Illustrative exact match after an operator confirms the hint."},
+  {"record":7,"requested":"Long Grain Rice","excess":"Pasta","candidate":"pasta","accepted":[],"decision":"block","reason":"Pasta is listed as excess."},
+  {"record":7,"requested":"Long Grain Rice","candidate":"long-grain-rice","accepted":["long-grain-rice"],"decision":"allow","reason":"Illustrative exact match after an operator confirms the hint."},
+  {"record":0,"requested":"Canned Foods (No Chick Peas)","candidate":"chickpeas","accepted":[],"decision":"block","reason":"The broad canned-food request explicitly excludes chickpeas."},
+  {"record":1,"requested":"Microwave Rice","candidate":"microwave-rice","accepted":["microwave-rice"],"decision":"allow","reason":"Illustrative exact match after an operator confirms the hint."},
+  {"record":10,"requested":"Rice & Pasta","excess":"Pasta","candidate":"pasta","accepted":[],"decision":"hold","reason":"The request and excess text both mention pasta. Ask the receiver before proposing it."},
+  {"record":2,"requested":"Rice (500g)","candidate":"rice-1kg","accepted":[],"decision":"hold","reason":"The listed package size differs from the candidate. Confirm whether the size matters."}
+]

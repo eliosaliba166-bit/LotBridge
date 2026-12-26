@@ -1,0 +1,18 @@
+{
+  "seeded": {
+    "scope": "Tiny synthetic problems with an independently supplied compatibility matrix; policy weights are implementation assumptions.",
+    "scenarios": 5000,
+    "policyChecks": 10000,
+    "enumeratedFeasibleAssignments": 79682,
+    "belowMaximum": 0,
+    "failures": []
+  },
+  "systematic": {
+    "scope": "Exhaustive 2×2 synthetic domain; policy weights are implementation assumptions.",
+    "scenarios": 11520,
+    "policyChecks": 23040,
+    "enumeratedFeasibleAssignments": 84258,
+    "belowMaximum": 0,
+    "failures": []
+  }
+}

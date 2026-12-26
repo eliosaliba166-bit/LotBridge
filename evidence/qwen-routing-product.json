@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-25T11:39:05.884Z",
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "scope": "Actual product browser routing with loopback model transport. Six synthetic held-out questions compare automatic and guided modes.",
+  "results": [
+    {
+      "mode": "auto",
+      "question": "Compare priority and coverage policies",
+      "status": "local-recovery",
+      "modelRequests": 1,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Local recorded answer · model did not read local factsPriority proposes 104 cases. Coverage bands propose 104. Minimum receiver coverage is 77% and 84% respectively. Coverage bands do not guarantee equal shares.Sources: policy priority · policy coverageCheck question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "What is the status of R-02?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerR-02 has 30 of 30 requested cases proposed. Minimum arrival life: 30 days; transit: 3 days.\n\nSources: receiver R-02 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "auto",
+      "question": "Check L-104 for R-03?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-104 cannot be allocated to R-03 under the recorded checks. Excluded allergen.\n\nSources: lot L-104 · receiver R-03 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "auto",
+      "question": "How many cases are allocated?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerThe proposal allocates 104 of 114 requested cases. 10 remain unfilled. 1 lots await intake review.\n\nSources: proposal current · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "auto",
+      "question": "Why is R-03 unfilled?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerCommunity Shelf has 10 unfilled cases. Planned arrival is Saturday; no closure is recorded for that day. Rolled oats: 8 unassigned; Excluded allergen. Chickpeas: 24 unassigned; Intake evidence pending.\n\nSources: receiver R-03 · planning date 2027-01-08 · lot L-104 · lot L-107Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "auto",
+      "question": "What is the expiry of L-106?",
+      "status": "grounded-display",
+      "modelRequests": 4,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-106 has 28 cases, with 28 proposed for allocation. Intake status: verified. Record: Intake record IR-106. Best before: 2027-02-02. Packaging: intact. Recall: clear.\n\nSources: lot L-106 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (6 steps)model_call · ok\ntool evidence_reviewer · ok\nmodel_call · ok\ntool website_read_constraints · ok\nmodel_call · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Compare priority and coverage policies",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerPriority proposes 104 cases. Coverage bands propose 104. Minimum receiver coverage is 77% and 84% respectively. Coverage bands do not guarantee equal shares.\n\nSources: policy priority · policy coverageNetwork loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "What is the status of R-02?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerR-02 has 30 of 30 requested cases proposed. Minimum arrival life: 30 days; transit: 3 days.\n\nSources: receiver R-02 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Check L-104 for R-03?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-104 cannot be allocated to R-03 under the recorded checks. Excluded allergen.\n\nSources: lot L-104 · receiver R-03 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "How many cases are allocated?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerThe proposal allocates 104 of 114 requested cases. 10 remain unfilled. 1 lots await intake review.\n\nSources: proposal current · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Why is R-03 unfilled?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerCommunity Shelf has 10 unfilled cases. Planned arrival is Saturday; no closure is recorded for that day. Rolled oats: 8 unassigned; Excluded allergen. Chickpeas: 24 unassigned; Intake evidence pending.\n\nSources: receiver R-03 · planning date 2027-01-08 · lot L-104 · lot L-107Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "What is the expiry of L-106?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-106 has 28 cases, with 28 proposed for allocation. Intake status: verified. Record: Intake record IR-106. Best before: 2027-02-02. Packaging: intact. Recall: clear.\n\nSources: lot L-106 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    }
+  ],
+  "calls": [
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "evidence_reviewer",
+          "questionMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_read_constraints",
+          "questionMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_read_constraints",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "evidence_reviewer",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    }
+  ]
+}

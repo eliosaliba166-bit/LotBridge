@@ -1,0 +1,2668 @@
+{
+  "scope": "Seeded synthetic stress cases; no field outcomes",
+  "seed": "0x74bd123",
+  "scenarios": 120,
+  "maximum": 10592,
+  "summary": {
+    "priority": {
+      "allocated": 10592,
+      "gapCases": 0,
+      "belowMaximum": 0,
+      "meanMinimumCoverage": 0.2937639274778668
+    },
+    "coverage": {
+      "allocated": 10592,
+      "gapCases": 0,
+      "belowMaximum": 0,
+      "meanMinimumCoverage": 0.370671208459199
+    },
+    "expiry": {
+      "allocated": 10399,
+      "gapCases": 193,
+      "belowMaximum": 11,
+      "meanMinimumCoverage": 0.2809986893236921
+    }
+  },
+  "rows": [
+    {
+      "trial": 0,
+      "maximum": 73,
+      "priority": {
+        "allocated": 73,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 171
+      },
+      "coverage": {
+        "allocated": 73,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 128
+      },
+      "expiry": {
+        "allocated": 73,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 115
+      }
+    },
+    {
+      "trial": 1,
+      "maximum": 57,
+      "priority": {
+        "allocated": 57,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 93
+      },
+      "coverage": {
+        "allocated": 57,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 93
+      },
+      "expiry": {
+        "allocated": 57,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 93
+      }
+    },
+    {
+      "trial": 2,
+      "maximum": 57,
+      "priority": {
+        "allocated": 57,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 171
+      },
+      "coverage": {
+        "allocated": 57,
+        "gap": 0,
+        "minCoverage": 0.20754716981132076,
+        "priorityCases": 133
+      },
+      "expiry": {
+        "allocated": 57,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 163
+      }
+    },
+    {
+      "trial": 3,
+      "maximum": 89,
+      "priority": {
+        "allocated": 89,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 267
+      },
+      "coverage": {
+        "allocated": 89,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 233
+      },
+      "expiry": {
+        "allocated": 89,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 267
+      }
+    },
+    {
+      "trial": 4,
+      "maximum": 157,
+      "priority": {
+        "allocated": 157,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 392
+      },
+      "coverage": {
+        "allocated": 157,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 392
+      },
+      "expiry": {
+        "allocated": 157,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 392
+      }
+    },
+    {
+      "trial": 5,
+      "maximum": 72,
+      "priority": {
+        "allocated": 72,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 167
+      },
+      "coverage": {
+        "allocated": 72,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 167
+      },
+      "expiry": {
+        "allocated": 66,
+        "gap": 6,
+        "minCoverage": 0,
+        "priorityCases": 155
+      }
+    },
+    {
+      "trial": 6,
+      "maximum": 78,
+      "priority": {
+        "allocated": 78,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 139
+      },
+      "coverage": {
+        "allocated": 78,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 139
+      },
+      "expiry": {
+        "allocated": 78,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 139
+      }
+    },
+    {
+      "trial": 7,
+      "maximum": 39,
+      "priority": {
+        "allocated": 39,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 111
+      },
+      "coverage": {
+        "allocated": 39,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 87
+      },
+      "expiry": {
+        "allocated": 39,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 89
+      }
+    },
+    {
+      "trial": 8,
+      "maximum": 82,
+      "priority": {
+        "allocated": 82,
+        "gap": 0,
+        "minCoverage": 0.78125,
+        "priorityCases": 164
+      },
+      "coverage": {
+        "allocated": 82,
+        "gap": 0,
+        "minCoverage": 0.78125,
+        "priorityCases": 164
+      },
+      "expiry": {
+        "allocated": 82,
+        "gap": 0,
+        "minCoverage": 0.78125,
+        "priorityCases": 164
+      }
+    },
+    {
+      "trial": 9,
+      "maximum": 46,
+      "priority": {
+        "allocated": 46,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 46
+      },
+      "coverage": {
+        "allocated": 46,
+        "gap": 0,
+        "minCoverage": 0.35384615384615387,
+        "priorityCases": 46
+      },
+      "expiry": {
+        "allocated": 46,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 46
+      }
+    },
+    {
+      "trial": 10,
+      "maximum": 109,
+      "priority": {
+        "allocated": 109,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 163
+      },
+      "coverage": {
+        "allocated": 109,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 149
+      },
+      "expiry": {
+        "allocated": 99,
+        "gap": 10,
+        "minCoverage": 0,
+        "priorityCases": 153
+      }
+    },
+    {
+      "trial": 11,
+      "maximum": 27,
+      "priority": {
+        "allocated": 27,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 27
+      },
+      "coverage": {
+        "allocated": 27,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 27
+      },
+      "expiry": {
+        "allocated": 27,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 27
+      }
+    },
+    {
+      "trial": 12,
+      "maximum": 0,
+      "priority": {
+        "allocated": 0,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 0
+      },
+      "coverage": {
+        "allocated": 0,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 0
+      },
+      "expiry": {
+        "allocated": 0,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 0
+      }
+    },
+    {
+      "trial": 13,
+      "maximum": 103,
+      "priority": {
+        "allocated": 103,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 173
+      },
+      "coverage": {
+        "allocated": 103,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 171
+      },
+      "expiry": {
+        "allocated": 103,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 161
+      }
+    },
+    {
+      "trial": 14,
+      "maximum": 116,
+      "priority": {
+        "allocated": 116,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 330
+      },
+      "coverage": {
+        "allocated": 116,
+        "gap": 0,
+        "minCoverage": 0.20454545454545456,
+        "priorityCases": 258
+      },
+      "expiry": {
+        "allocated": 116,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 330
+      }
+    },
+    {
+      "trial": 15,
+      "maximum": 85,
+      "priority": {
+        "allocated": 85,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 202
+      },
+      "coverage": {
+        "allocated": 85,
+        "gap": 0,
+        "minCoverage": 0.3170731707317073,
+        "priorityCases": 162
+      },
+      "expiry": {
+        "allocated": 85,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 157
+      }
+    },
+    {
+      "trial": 16,
+      "maximum": 38,
+      "priority": {
+        "allocated": 38,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 70
+      },
+      "coverage": {
+        "allocated": 38,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 70
+      },
+      "expiry": {
+        "allocated": 38,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 70
+      }
+    },
+    {
+      "trial": 17,
+      "maximum": 48,
+      "priority": {
+        "allocated": 48,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 56
+      },
+      "coverage": {
+        "allocated": 48,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 56
+      },
+      "expiry": {
+        "allocated": 48,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 56
+      }
+    },
+    {
+      "trial": 18,
+      "maximum": 34,
+      "priority": {
+        "allocated": 34,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 34
+      },
+      "coverage": {
+        "allocated": 34,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 34
+      },
+      "expiry": {
+        "allocated": 34,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 34
+      }
+    },
+    {
+      "trial": 19,
+      "maximum": 59,
+      "priority": {
+        "allocated": 59,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 67
+      },
+      "coverage": {
+        "allocated": 59,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 67
+      },
+      "expiry": {
+        "allocated": 59,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 67
+      }
+    },
+    {
+      "trial": 20,
+      "maximum": 84,
+      "priority": {
+        "allocated": 84,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 168
+      },
+      "coverage": {
+        "allocated": 84,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 168
+      },
+      "expiry": {
+        "allocated": 84,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 168
+      }
+    },
+    {
+      "trial": 21,
+      "maximum": 81,
+      "priority": {
+        "allocated": 81,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 211
+      },
+      "coverage": {
+        "allocated": 81,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 211
+      },
+      "expiry": {
+        "allocated": 81,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 211
+      }
+    },
+    {
+      "trial": 22,
+      "maximum": 139,
+      "priority": {
+        "allocated": 139,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 274
+      },
+      "coverage": {
+        "allocated": 139,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 265
+      },
+      "expiry": {
+        "allocated": 139,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 246
+      }
+    },
+    {
+      "trial": 23,
+      "maximum": 53,
+      "priority": {
+        "allocated": 53,
+        "gap": 0,
+        "minCoverage": 0.05263157894736842,
+        "priorityCases": 157
+      },
+      "coverage": {
+        "allocated": 53,
+        "gap": 0,
+        "minCoverage": 0.7083333333333334,
+        "priorityCases": 131
+      },
+      "expiry": {
+        "allocated": 53,
+        "gap": 0,
+        "minCoverage": 0.05263157894736842,
+        "priorityCases": 157
+      }
+    },
+    {
+      "trial": 24,
+      "maximum": 115,
+      "priority": {
+        "allocated": 115,
+        "gap": 0,
+        "minCoverage": 0.36923076923076925,
+        "priorityCases": 182
+      },
+      "coverage": {
+        "allocated": 115,
+        "gap": 0,
+        "minCoverage": 0.5490196078431373,
+        "priorityCases": 163
+      },
+      "expiry": {
+        "allocated": 115,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 174
+      }
+    },
+    {
+      "trial": 25,
+      "maximum": 83,
+      "priority": {
+        "allocated": 83,
+        "gap": 0,
+        "minCoverage": 0.8,
+        "priorityCases": 173
+      },
+      "coverage": {
+        "allocated": 83,
+        "gap": 0,
+        "minCoverage": 0.85,
+        "priorityCases": 173
+      },
+      "expiry": {
+        "allocated": 83,
+        "gap": 0,
+        "minCoverage": 0.85,
+        "priorityCases": 173
+      }
+    },
+    {
+      "trial": 26,
+      "maximum": 134,
+      "priority": {
+        "allocated": 134,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 341
+      },
+      "coverage": {
+        "allocated": 134,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 341
+      },
+      "expiry": {
+        "allocated": 134,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 341
+      }
+    },
+    {
+      "trial": 27,
+      "maximum": 105,
+      "priority": {
+        "allocated": 105,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 301
+      },
+      "coverage": {
+        "allocated": 105,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 238
+      },
+      "expiry": {
+        "allocated": 105,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 281
+      }
+    },
+    {
+      "trial": 28,
+      "maximum": 143,
+      "priority": {
+        "allocated": 143,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 241
+      },
+      "coverage": {
+        "allocated": 143,
+        "gap": 0,
+        "minCoverage": 0.15217391304347827,
+        "priorityCases": 234
+      },
+      "expiry": {
+        "allocated": 140,
+        "gap": 3,
+        "minCoverage": 0,
+        "priorityCases": 228
+      }
+    },
+    {
+      "trial": 29,
+      "maximum": 216,
+      "priority": {
+        "allocated": 216,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 480
+      },
+      "coverage": {
+        "allocated": 216,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 480
+      },
+      "expiry": {
+        "allocated": 216,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 480
+      }
+    },
+    {
+      "trial": 30,
+      "maximum": 79,
+      "priority": {
+        "allocated": 79,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 156
+      },
+      "coverage": {
+        "allocated": 79,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 118
+      },
+      "expiry": {
+        "allocated": 79,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 123
+      }
+    },
+    {
+      "trial": 31,
+      "maximum": 61,
+      "priority": {
+        "allocated": 61,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 183
+      },
+      "coverage": {
+        "allocated": 61,
+        "gap": 0,
+        "minCoverage": 0.5,
+        "priorityCases": 183
+      },
+      "expiry": {
+        "allocated": 61,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 183
+      }
+    },
+    {
+      "trial": 32,
+      "maximum": 77,
+      "priority": {
+        "allocated": 77,
+        "gap": 0,
+        "minCoverage": 0.19607843137254902,
+        "priorityCases": 97
+      },
+      "coverage": {
+        "allocated": 77,
+        "gap": 0,
+        "minCoverage": 0.19607843137254902,
+        "priorityCases": 97
+      },
+      "expiry": {
+        "allocated": 77,
+        "gap": 0,
+        "minCoverage": 0.19607843137254902,
+        "priorityCases": 97
+      }
+    },
+    {
+      "trial": 33,
+      "maximum": 119,
+      "priority": {
+        "allocated": 119,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 238
+      },
+      "coverage": {
+        "allocated": 119,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 238
+      },
+      "expiry": {
+        "allocated": 119,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 238
+      }
+    },
+    {
+      "trial": 34,
+      "maximum": 44,
+      "priority": {
+        "allocated": 44,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 109
+      },
+      "coverage": {
+        "allocated": 44,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 109
+      },
+      "expiry": {
+        "allocated": 23,
+        "gap": 21,
+        "minCoverage": 0,
+        "priorityCases": 46
+      }
+    },
+    {
+      "trial": 35,
+      "maximum": 55,
+      "priority": {
+        "allocated": 55,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 165
+      },
+      "coverage": {
+        "allocated": 55,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 165
+      },
+      "expiry": {
+        "allocated": 55,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 165
+      }
+    },
+    {
+      "trial": 36,
+      "maximum": 198,
+      "priority": {
+        "allocated": 198,
+        "gap": 0,
+        "minCoverage": 0.06382978723404255,
+        "priorityCases": 424
+      },
+      "coverage": {
+        "allocated": 198,
+        "gap": 0,
+        "minCoverage": 0.7021276595744681,
+        "priorityCases": 394
+      },
+      "expiry": {
+        "allocated": 198,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 389
+      }
+    },
+    {
+      "trial": 37,
+      "maximum": 151,
+      "priority": {
+        "allocated": 151,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 357
+      },
+      "coverage": {
+        "allocated": 151,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 349
+      },
+      "expiry": {
+        "allocated": 151,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 322
+      }
+    },
+    {
+      "trial": 38,
+      "maximum": 191,
+      "priority": {
+        "allocated": 191,
+        "gap": 0,
+        "minCoverage": 0.4126984126984127,
+        "priorityCases": 349
+      },
+      "coverage": {
+        "allocated": 191,
+        "gap": 0,
+        "minCoverage": 0.4126984126984127,
+        "priorityCases": 349
+      },
+      "expiry": {
+        "allocated": 191,
+        "gap": 0,
+        "minCoverage": 0.4126984126984127,
+        "priorityCases": 349
+      }
+    },
+    {
+      "trial": 39,
+      "maximum": 40,
+      "priority": {
+        "allocated": 40,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 98
+      },
+      "coverage": {
+        "allocated": 40,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 98
+      },
+      "expiry": {
+        "allocated": 40,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 98
+      }
+    },
+    {
+      "trial": 40,
+      "maximum": 119,
+      "priority": {
+        "allocated": 119,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 239
+      },
+      "coverage": {
+        "allocated": 119,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 239
+      },
+      "expiry": {
+        "allocated": 119,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 239
+      }
+    },
+    {
+      "trial": 41,
+      "maximum": 37,
+      "priority": {
+        "allocated": 37,
+        "gap": 0,
+        "minCoverage": 0.45652173913043476,
+        "priorityCases": 53
+      },
+      "coverage": {
+        "allocated": 37,
+        "gap": 0,
+        "minCoverage": 0.45652173913043476,
+        "priorityCases": 53
+      },
+      "expiry": {
+        "allocated": 37,
+        "gap": 0,
+        "minCoverage": 0.45652173913043476,
+        "priorityCases": 53
+      }
+    },
+    {
+      "trial": 42,
+      "maximum": 100,
+      "priority": {
+        "allocated": 100,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 241
+      },
+      "coverage": {
+        "allocated": 100,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 241
+      },
+      "expiry": {
+        "allocated": 100,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 241
+      }
+    },
+    {
+      "trial": 43,
+      "maximum": 63,
+      "priority": {
+        "allocated": 63,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 128
+      },
+      "coverage": {
+        "allocated": 63,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 128
+      },
+      "expiry": {
+        "allocated": 63,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 128
+      }
+    },
+    {
+      "trial": 44,
+      "maximum": 77,
+      "priority": {
+        "allocated": 77,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 167
+      },
+      "coverage": {
+        "allocated": 77,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 167
+      },
+      "expiry": {
+        "allocated": 77,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 167
+      }
+    },
+    {
+      "trial": 45,
+      "maximum": 138,
+      "priority": {
+        "allocated": 138,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 310
+      },
+      "coverage": {
+        "allocated": 138,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 297
+      },
+      "expiry": {
+        "allocated": 138,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 292
+      }
+    },
+    {
+      "trial": 46,
+      "maximum": 151,
+      "priority": {
+        "allocated": 151,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 234
+      },
+      "coverage": {
+        "allocated": 151,
+        "gap": 0,
+        "minCoverage": 0.07692307692307693,
+        "priorityCases": 234
+      },
+      "expiry": {
+        "allocated": 151,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 234
+      }
+    },
+    {
+      "trial": 47,
+      "maximum": 126,
+      "priority": {
+        "allocated": 126,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 172
+      },
+      "coverage": {
+        "allocated": 126,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 172
+      },
+      "expiry": {
+        "allocated": 126,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 172
+      }
+    },
+    {
+      "trial": 48,
+      "maximum": 80,
+      "priority": {
+        "allocated": 80,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 160
+      },
+      "coverage": {
+        "allocated": 80,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 160
+      },
+      "expiry": {
+        "allocated": 80,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 160
+      }
+    },
+    {
+      "trial": 49,
+      "maximum": 153,
+      "priority": {
+        "allocated": 153,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 306
+      },
+      "coverage": {
+        "allocated": 153,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 292
+      },
+      "expiry": {
+        "allocated": 142,
+        "gap": 11,
+        "minCoverage": 0,
+        "priorityCases": 269
+      }
+    },
+    {
+      "trial": 50,
+      "maximum": 42,
+      "priority": {
+        "allocated": 42,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 101
+      },
+      "coverage": {
+        "allocated": 42,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 101
+      },
+      "expiry": {
+        "allocated": 42,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 101
+      }
+    },
+    {
+      "trial": 51,
+      "maximum": 24,
+      "priority": {
+        "allocated": 24,
+        "gap": 0,
+        "minCoverage": 0.2826086956521739,
+        "priorityCases": 72
+      },
+      "coverage": {
+        "allocated": 24,
+        "gap": 0,
+        "minCoverage": 0.2826086956521739,
+        "priorityCases": 72
+      },
+      "expiry": {
+        "allocated": 24,
+        "gap": 0,
+        "minCoverage": 0.2826086956521739,
+        "priorityCases": 72
+      }
+    },
+    {
+      "trial": 52,
+      "maximum": 127,
+      "priority": {
+        "allocated": 127,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 294
+      },
+      "coverage": {
+        "allocated": 127,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 279
+      },
+      "expiry": {
+        "allocated": 127,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 291
+      }
+    },
+    {
+      "trial": 53,
+      "maximum": 115,
+      "priority": {
+        "allocated": 115,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 281
+      },
+      "coverage": {
+        "allocated": 115,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 281
+      },
+      "expiry": {
+        "allocated": 115,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 281
+      }
+    },
+    {
+      "trial": 54,
+      "maximum": 186,
+      "priority": {
+        "allocated": 186,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 270
+      },
+      "coverage": {
+        "allocated": 186,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 267
+      },
+      "expiry": {
+        "allocated": 186,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 270
+      }
+    },
+    {
+      "trial": 55,
+      "maximum": 109,
+      "priority": {
+        "allocated": 109,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 246
+      },
+      "coverage": {
+        "allocated": 109,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 246
+      },
+      "expiry": {
+        "allocated": 94,
+        "gap": 15,
+        "minCoverage": 0.4642857142857143,
+        "priorityCases": 201
+      }
+    },
+    {
+      "trial": 56,
+      "maximum": 37,
+      "priority": {
+        "allocated": 37,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 107
+      },
+      "coverage": {
+        "allocated": 37,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 102
+      },
+      "expiry": {
+        "allocated": 37,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 107
+      }
+    },
+    {
+      "trial": 57,
+      "maximum": 101,
+      "priority": {
+        "allocated": 101,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 163
+      },
+      "coverage": {
+        "allocated": 101,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 163
+      },
+      "expiry": {
+        "allocated": 101,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 163
+      }
+    },
+    {
+      "trial": 58,
+      "maximum": 58,
+      "priority": {
+        "allocated": 58,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 86
+      },
+      "coverage": {
+        "allocated": 58,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 86
+      },
+      "expiry": {
+        "allocated": 58,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 86
+      }
+    },
+    {
+      "trial": 59,
+      "maximum": 20,
+      "priority": {
+        "allocated": 20,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 40
+      },
+      "coverage": {
+        "allocated": 20,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 40
+      },
+      "expiry": {
+        "allocated": 20,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 40
+      }
+    },
+    {
+      "trial": 60,
+      "maximum": 46,
+      "priority": {
+        "allocated": 46,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 46
+      },
+      "coverage": {
+        "allocated": 46,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 46
+      },
+      "expiry": {
+        "allocated": 46,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 46
+      }
+    },
+    {
+      "trial": 61,
+      "maximum": 3,
+      "priority": {
+        "allocated": 3,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 9
+      },
+      "coverage": {
+        "allocated": 3,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 9
+      },
+      "expiry": {
+        "allocated": 3,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 3
+      }
+    },
+    {
+      "trial": 62,
+      "maximum": 155,
+      "priority": {
+        "allocated": 155,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 233
+      },
+      "coverage": {
+        "allocated": 155,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 233
+      },
+      "expiry": {
+        "allocated": 155,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 233
+      }
+    },
+    {
+      "trial": 63,
+      "maximum": 81,
+      "priority": {
+        "allocated": 81,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 217
+      },
+      "coverage": {
+        "allocated": 81,
+        "gap": 0,
+        "minCoverage": 0.4,
+        "priorityCases": 184
+      },
+      "expiry": {
+        "allocated": 81,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 188
+      }
+    },
+    {
+      "trial": 64,
+      "maximum": 78,
+      "priority": {
+        "allocated": 78,
+        "gap": 0,
+        "minCoverage": 0.44642857142857145,
+        "priorityCases": 222
+      },
+      "coverage": {
+        "allocated": 78,
+        "gap": 0,
+        "minCoverage": 0.6964285714285714,
+        "priorityCases": 222
+      },
+      "expiry": {
+        "allocated": 78,
+        "gap": 0,
+        "minCoverage": 0.44642857142857145,
+        "priorityCases": 222
+      }
+    },
+    {
+      "trial": 65,
+      "maximum": 117,
+      "priority": {
+        "allocated": 117,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 189
+      },
+      "coverage": {
+        "allocated": 117,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 189
+      },
+      "expiry": {
+        "allocated": 117,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 189
+      }
+    },
+    {
+      "trial": 66,
+      "maximum": 216,
+      "priority": {
+        "allocated": 216,
+        "gap": 0,
+        "minCoverage": 0.046153846153846156,
+        "priorityCases": 475
+      },
+      "coverage": {
+        "allocated": 216,
+        "gap": 0,
+        "minCoverage": 0.5,
+        "priorityCases": 431
+      },
+      "expiry": {
+        "allocated": 186,
+        "gap": 30,
+        "minCoverage": 0.046153846153846156,
+        "priorityCases": 415
+      }
+    },
+    {
+      "trial": 67,
+      "maximum": 34,
+      "priority": {
+        "allocated": 34,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 66
+      },
+      "coverage": {
+        "allocated": 34,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 66
+      },
+      "expiry": {
+        "allocated": 34,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 66
+      }
+    },
+    {
+      "trial": 68,
+      "maximum": 83,
+      "priority": {
+        "allocated": 83,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 169
+      },
+      "coverage": {
+        "allocated": 83,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 169
+      },
+      "expiry": {
+        "allocated": 83,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 169
+      }
+    },
+    {
+      "trial": 69,
+      "maximum": 136,
+      "priority": {
+        "allocated": 136,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 319
+      },
+      "coverage": {
+        "allocated": 136,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 236
+      },
+      "expiry": {
+        "allocated": 136,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 150
+      }
+    },
+    {
+      "trial": 70,
+      "maximum": 104,
+      "priority": {
+        "allocated": 104,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 205
+      },
+      "coverage": {
+        "allocated": 104,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 178
+      },
+      "expiry": {
+        "allocated": 104,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 199
+      }
+    },
+    {
+      "trial": 71,
+      "maximum": 162,
+      "priority": {
+        "allocated": 162,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 351
+      },
+      "coverage": {
+        "allocated": 162,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 311
+      },
+      "expiry": {
+        "allocated": 162,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 300
+      }
+    },
+    {
+      "trial": 72,
+      "maximum": 62,
+      "priority": {
+        "allocated": 62,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 134
+      },
+      "coverage": {
+        "allocated": 62,
+        "gap": 0,
+        "minCoverage": 0.19148936170212766,
+        "priorityCases": 119
+      },
+      "expiry": {
+        "allocated": 62,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 125
+      }
+    },
+    {
+      "trial": 73,
+      "maximum": 41,
+      "priority": {
+        "allocated": 41,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 122
+      },
+      "coverage": {
+        "allocated": 41,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 122
+      },
+      "expiry": {
+        "allocated": 41,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 122
+      }
+    },
+    {
+      "trial": 74,
+      "maximum": 107,
+      "priority": {
+        "allocated": 107,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 152
+      },
+      "coverage": {
+        "allocated": 107,
+        "gap": 0,
+        "minCoverage": 0.4074074074074074,
+        "priorityCases": 130
+      },
+      "expiry": {
+        "allocated": 107,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 152
+      }
+    },
+    {
+      "trial": 75,
+      "maximum": 51,
+      "priority": {
+        "allocated": 51,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 95
+      },
+      "coverage": {
+        "allocated": 51,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 95
+      },
+      "expiry": {
+        "allocated": 51,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 95
+      }
+    },
+    {
+      "trial": 76,
+      "maximum": 126,
+      "priority": {
+        "allocated": 126,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 225
+      },
+      "coverage": {
+        "allocated": 126,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 225
+      },
+      "expiry": {
+        "allocated": 126,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 225
+      }
+    },
+    {
+      "trial": 77,
+      "maximum": 95,
+      "priority": {
+        "allocated": 95,
+        "gap": 0,
+        "minCoverage": 0.92,
+        "priorityCases": 144
+      },
+      "coverage": {
+        "allocated": 95,
+        "gap": 0,
+        "minCoverage": 0.92,
+        "priorityCases": 144
+      },
+      "expiry": {
+        "allocated": 95,
+        "gap": 0,
+        "minCoverage": 0.92,
+        "priorityCases": 144
+      }
+    },
+    {
+      "trial": 78,
+      "maximum": 97,
+      "priority": {
+        "allocated": 97,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 157
+      },
+      "coverage": {
+        "allocated": 97,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 157
+      },
+      "expiry": {
+        "allocated": 97,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 157
+      }
+    },
+    {
+      "trial": 79,
+      "maximum": 154,
+      "priority": {
+        "allocated": 154,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 361
+      },
+      "coverage": {
+        "allocated": 154,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 361
+      },
+      "expiry": {
+        "allocated": 154,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 361
+      }
+    },
+    {
+      "trial": 80,
+      "maximum": 27,
+      "priority": {
+        "allocated": 27,
+        "gap": 0,
+        "minCoverage": 0.25396825396825395,
+        "priorityCases": 27
+      },
+      "coverage": {
+        "allocated": 27,
+        "gap": 0,
+        "minCoverage": 0.25396825396825395,
+        "priorityCases": 27
+      },
+      "expiry": {
+        "allocated": 27,
+        "gap": 0,
+        "minCoverage": 0.25396825396825395,
+        "priorityCases": 27
+      }
+    },
+    {
+      "trial": 81,
+      "maximum": 60,
+      "priority": {
+        "allocated": 60,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 156
+      },
+      "coverage": {
+        "allocated": 60,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 102
+      },
+      "expiry": {
+        "allocated": 60,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 96
+      }
+    },
+    {
+      "trial": 82,
+      "maximum": 99,
+      "priority": {
+        "allocated": 99,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 149
+      },
+      "coverage": {
+        "allocated": 99,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 149
+      },
+      "expiry": {
+        "allocated": 99,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 149
+      }
+    },
+    {
+      "trial": 83,
+      "maximum": 129,
+      "priority": {
+        "allocated": 129,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 330
+      },
+      "coverage": {
+        "allocated": 129,
+        "gap": 0,
+        "minCoverage": 0.3235294117647059,
+        "priorityCases": 304
+      },
+      "expiry": {
+        "allocated": 129,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 330
+      }
+    },
+    {
+      "trial": 84,
+      "maximum": 103,
+      "priority": {
+        "allocated": 103,
+        "gap": 0,
+        "minCoverage": 0.9230769230769231,
+        "priorityCases": 158
+      },
+      "coverage": {
+        "allocated": 103,
+        "gap": 0,
+        "minCoverage": 0.9230769230769231,
+        "priorityCases": 158
+      },
+      "expiry": {
+        "allocated": 74,
+        "gap": 29,
+        "minCoverage": 0.4,
+        "priorityCases": 96
+      }
+    },
+    {
+      "trial": 85,
+      "maximum": 44,
+      "priority": {
+        "allocated": 44,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 132
+      },
+      "coverage": {
+        "allocated": 44,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 122
+      },
+      "expiry": {
+        "allocated": 44,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 132
+      }
+    },
+    {
+      "trial": 86,
+      "maximum": 97,
+      "priority": {
+        "allocated": 97,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 274
+      },
+      "coverage": {
+        "allocated": 97,
+        "gap": 0,
+        "minCoverage": 0.2,
+        "priorityCases": 236
+      },
+      "expiry": {
+        "allocated": 97,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 239
+      }
+    },
+    {
+      "trial": 87,
+      "maximum": 27,
+      "priority": {
+        "allocated": 27,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 27
+      },
+      "coverage": {
+        "allocated": 27,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 27
+      },
+      "expiry": {
+        "allocated": 27,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 27
+      }
+    },
+    {
+      "trial": 88,
+      "maximum": 43,
+      "priority": {
+        "allocated": 43,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 111
+      },
+      "coverage": {
+        "allocated": 43,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 111
+      },
+      "expiry": {
+        "allocated": 43,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 111
+      }
+    },
+    {
+      "trial": 89,
+      "maximum": 93,
+      "priority": {
+        "allocated": 93,
+        "gap": 0,
+        "minCoverage": 0.12903225806451613,
+        "priorityCases": 208
+      },
+      "coverage": {
+        "allocated": 93,
+        "gap": 0,
+        "minCoverage": 0.5161290322580645,
+        "priorityCases": 191
+      },
+      "expiry": {
+        "allocated": 93,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 182
+      }
+    },
+    {
+      "trial": 90,
+      "maximum": 106,
+      "priority": {
+        "allocated": 106,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 212
+      },
+      "coverage": {
+        "allocated": 106,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 212
+      },
+      "expiry": {
+        "allocated": 106,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 212
+      }
+    },
+    {
+      "trial": 91,
+      "maximum": 112,
+      "priority": {
+        "allocated": 112,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 192
+      },
+      "coverage": {
+        "allocated": 112,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 178
+      },
+      "expiry": {
+        "allocated": 112,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 192
+      }
+    },
+    {
+      "trial": 92,
+      "maximum": 45,
+      "priority": {
+        "allocated": 45,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 120
+      },
+      "coverage": {
+        "allocated": 45,
+        "gap": 0,
+        "minCoverage": 0.10526315789473684,
+        "priorityCases": 114
+      },
+      "expiry": {
+        "allocated": 45,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 120
+      }
+    },
+    {
+      "trial": 93,
+      "maximum": 65,
+      "priority": {
+        "allocated": 65,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 194
+      },
+      "coverage": {
+        "allocated": 65,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 194
+      },
+      "expiry": {
+        "allocated": 65,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 194
+      }
+    },
+    {
+      "trial": 94,
+      "maximum": 94,
+      "priority": {
+        "allocated": 94,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 178
+      },
+      "coverage": {
+        "allocated": 94,
+        "gap": 0,
+        "minCoverage": 0.5,
+        "priorityCases": 149
+      },
+      "expiry": {
+        "allocated": 94,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 162
+      }
+    },
+    {
+      "trial": 95,
+      "maximum": 122,
+      "priority": {
+        "allocated": 122,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 330
+      },
+      "coverage": {
+        "allocated": 122,
+        "gap": 0,
+        "minCoverage": 0.5079365079365079,
+        "priorityCases": 311
+      },
+      "expiry": {
+        "allocated": 122,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 330
+      }
+    },
+    {
+      "trial": 96,
+      "maximum": 67,
+      "priority": {
+        "allocated": 67,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 102
+      },
+      "coverage": {
+        "allocated": 67,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 102
+      },
+      "expiry": {
+        "allocated": 67,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 102
+      }
+    },
+    {
+      "trial": 97,
+      "maximum": 160,
+      "priority": {
+        "allocated": 160,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 342
+      },
+      "coverage": {
+        "allocated": 160,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 338
+      },
+      "expiry": {
+        "allocated": 160,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 342
+      }
+    },
+    {
+      "trial": 98,
+      "maximum": 71,
+      "priority": {
+        "allocated": 71,
+        "gap": 0,
+        "minCoverage": 0.9298245614035088,
+        "priorityCases": 107
+      },
+      "coverage": {
+        "allocated": 71,
+        "gap": 0,
+        "minCoverage": 0.9298245614035088,
+        "priorityCases": 107
+      },
+      "expiry": {
+        "allocated": 71,
+        "gap": 0,
+        "minCoverage": 0.9298245614035088,
+        "priorityCases": 107
+      }
+    },
+    {
+      "trial": 99,
+      "maximum": 44,
+      "priority": {
+        "allocated": 44,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 44
+      },
+      "coverage": {
+        "allocated": 44,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 44
+      },
+      "expiry": {
+        "allocated": 44,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 44
+      }
+    },
+    {
+      "trial": 100,
+      "maximum": 76,
+      "priority": {
+        "allocated": 76,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 195
+      },
+      "coverage": {
+        "allocated": 76,
+        "gap": 0,
+        "minCoverage": 0.16981132075471697,
+        "priorityCases": 177
+      },
+      "expiry": {
+        "allocated": 71,
+        "gap": 5,
+        "minCoverage": 0,
+        "priorityCases": 153
+      }
+    },
+    {
+      "trial": 101,
+      "maximum": 64,
+      "priority": {
+        "allocated": 64,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 90
+      },
+      "coverage": {
+        "allocated": 64,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 90
+      },
+      "expiry": {
+        "allocated": 64,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 90
+      }
+    },
+    {
+      "trial": 102,
+      "maximum": 69,
+      "priority": {
+        "allocated": 69,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 105
+      },
+      "coverage": {
+        "allocated": 69,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 105
+      },
+      "expiry": {
+        "allocated": 69,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 105
+      }
+    },
+    {
+      "trial": 103,
+      "maximum": 71,
+      "priority": {
+        "allocated": 71,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 209
+      },
+      "coverage": {
+        "allocated": 71,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 209
+      },
+      "expiry": {
+        "allocated": 71,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 209
+      }
+    },
+    {
+      "trial": 104,
+      "maximum": 150,
+      "priority": {
+        "allocated": 150,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 342
+      },
+      "coverage": {
+        "allocated": 150,
+        "gap": 0,
+        "minCoverage": 0.5172413793103449,
+        "priorityCases": 312
+      },
+      "expiry": {
+        "allocated": 114,
+        "gap": 36,
+        "minCoverage": 0,
+        "priorityCases": 270
+      }
+    },
+    {
+      "trial": 105,
+      "maximum": 106,
+      "priority": {
+        "allocated": 106,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 307
+      },
+      "coverage": {
+        "allocated": 106,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 260
+      },
+      "expiry": {
+        "allocated": 106,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 258
+      }
+    },
+    {
+      "trial": 106,
+      "maximum": 123,
+      "priority": {
+        "allocated": 123,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 241
+      },
+      "coverage": {
+        "allocated": 123,
+        "gap": 0,
+        "minCoverage": 0.66,
+        "priorityCases": 227
+      },
+      "expiry": {
+        "allocated": 123,
+        "gap": 0,
+        "minCoverage": 0.09836065573770492,
+        "priorityCases": 217
+      }
+    },
+    {
+      "trial": 107,
+      "maximum": 136,
+      "priority": {
+        "allocated": 136,
+        "gap": 0,
+        "minCoverage": 0.1076923076923077,
+        "priorityCases": 302
+      },
+      "coverage": {
+        "allocated": 136,
+        "gap": 0,
+        "minCoverage": 0.5076923076923077,
+        "priorityCases": 272
+      },
+      "expiry": {
+        "allocated": 109,
+        "gap": 27,
+        "minCoverage": 0,
+        "priorityCases": 261
+      }
+    },
+    {
+      "trial": 108,
+      "maximum": 71,
+      "priority": {
+        "allocated": 71,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 119
+      },
+      "coverage": {
+        "allocated": 71,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 119
+      },
+      "expiry": {
+        "allocated": 71,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 119
+      }
+    },
+    {
+      "trial": 109,
+      "maximum": 147,
+      "priority": {
+        "allocated": 147,
+        "gap": 0,
+        "minCoverage": 0.08064516129032258,
+        "priorityCases": 231
+      },
+      "coverage": {
+        "allocated": 147,
+        "gap": 0,
+        "minCoverage": 0.5,
+        "priorityCases": 230
+      },
+      "expiry": {
+        "allocated": 147,
+        "gap": 0,
+        "minCoverage": 0.12903225806451613,
+        "priorityCases": 225
+      }
+    },
+    {
+      "trial": 110,
+      "maximum": 82,
+      "priority": {
+        "allocated": 82,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 210
+      },
+      "coverage": {
+        "allocated": 82,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 210
+      },
+      "expiry": {
+        "allocated": 82,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 210
+      }
+    },
+    {
+      "trial": 111,
+      "maximum": 17,
+      "priority": {
+        "allocated": 17,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 34
+      },
+      "coverage": {
+        "allocated": 17,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 34
+      },
+      "expiry": {
+        "allocated": 17,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 34
+      }
+    },
+    {
+      "trial": 112,
+      "maximum": 62,
+      "priority": {
+        "allocated": 62,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 176
+      },
+      "coverage": {
+        "allocated": 62,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 166
+      },
+      "expiry": {
+        "allocated": 62,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 157
+      }
+    },
+    {
+      "trial": 113,
+      "maximum": 59,
+      "priority": {
+        "allocated": 59,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 177
+      },
+      "coverage": {
+        "allocated": 59,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 153
+      },
+      "expiry": {
+        "allocated": 59,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 164
+      }
+    },
+    {
+      "trial": 114,
+      "maximum": 156,
+      "priority": {
+        "allocated": 156,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 359
+      },
+      "coverage": {
+        "allocated": 156,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 359
+      },
+      "expiry": {
+        "allocated": 156,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 359
+      }
+    },
+    {
+      "trial": 115,
+      "maximum": 51,
+      "priority": {
+        "allocated": 51,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 153
+      },
+      "coverage": {
+        "allocated": 51,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 153
+      },
+      "expiry": {
+        "allocated": 51,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 153
+      }
+    },
+    {
+      "trial": 116,
+      "maximum": 30,
+      "priority": {
+        "allocated": 30,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 62
+      },
+      "coverage": {
+        "allocated": 30,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 50
+      },
+      "expiry": {
+        "allocated": 30,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 44
+      }
+    },
+    {
+      "trial": 117,
+      "maximum": 32,
+      "priority": {
+        "allocated": 32,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 96
+      },
+      "coverage": {
+        "allocated": 32,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 60
+      },
+      "expiry": {
+        "allocated": 32,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 96
+      }
+    },
+    {
+      "trial": 118,
+      "maximum": 86,
+      "priority": {
+        "allocated": 86,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 258
+      },
+      "coverage": {
+        "allocated": 86,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 258
+      },
+      "expiry": {
+        "allocated": 86,
+        "gap": 0,
+        "minCoverage": 1,
+        "priorityCases": 258
+      }
+    },
+    {
+      "trial": 119,
+      "maximum": 48,
+      "priority": {
+        "allocated": 48,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 140
+      },
+      "coverage": {
+        "allocated": 48,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 140
+      },
+      "expiry": {
+        "allocated": 48,
+        "gap": 0,
+        "minCoverage": 0,
+        "priorityCases": 140
+      }
+    }
+  ]
+}

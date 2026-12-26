@@ -1,0 +1,16 @@
+{
+  "schema": "allocation-quantities/1",
+  "inventory": [
+    {"id": "L1", "cases": 8},
+    {"id": "L2", "cases": 5}
+  ],
+  "receivers": [
+    {"id": "R1", "cases": 7, "siteId": "S1", "siteCapacity": 9},
+    {"id": "R2", "cases": 6, "siteId": "S1", "siteCapacity": 9}
+  ],
+  "allocations": [
+    {"lot": "L1", "need": "R1", "cases": 7},
+    {"lot": "L2", "need": "R2", "cases": 2}
+  ],
+  "unfilled": [{"id": "R1", "cases": 0}, {"id": "R2", "cases": 4}]
+}

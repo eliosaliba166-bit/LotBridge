@@ -1,0 +1,7 @@
+# Food-bank policy research
+
+Hasnain, Sengul Orgut and Ivy’s [2021 study](https://doi.org/10.1111/poms.13551), available through the [NSF public-access repository](https://par.nsf.gov/servlets/purl/10309850), used historical monthly operations data from the Food Bank of Central and Eastern North Carolina. The authors distinguish equity, undistributed food and transport costs. They report that decision-maker preferences can change with supply and demand. Their case study concerns a different network and timescale from LotBridge.
+
+This supports showing policy trade-offs and allowing a coordinator to review a proposal. LotBridge’s priority and coverage settings are simplified product assumptions. They do not estimate that food bank’s preferences, model transport cost or measure equity across populations. The existing comparison reports receiver-level changes and keeps both policy totals visible. The research does not validate the product or establish benefit in Lebanon.
+
+The public [FEEED repository](https://github.com/doneria-anjali/FEEED) describes historical donation analysis using data supplied by the same food bank. Its root listing did not show a license. No code or records were copied. The public [412 Food Rescue study](https://ojs.aaai.org/index.php/AAAI/article/download/7051/6905) describes operational logs and a counterfactual analysis. Its underlying event-level records were not obtained for this project. Neither study supplies a verified LotBridge outcome.

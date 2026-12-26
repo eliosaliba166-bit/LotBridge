@@ -1,0 +1,90 @@
+{
+  "schema": "lotbridge-receipt/1",
+  "auditSha256": "8cb52256e310d0fb7a76accd9650229b980204169b22577511caac45e13c918b",
+  "inputKind": "synthetic",
+  "entries": [
+    {
+      "lot": "L-104",
+      "need": "R-01",
+      "planned": 40,
+      "received": 0,
+      "reason": "rejected"
+    },
+    {
+      "lot": "L-105",
+      "need": "R-02",
+      "planned": 30,
+      "received": null,
+      "reason": null
+    },
+    {
+      "lot": "L-105",
+      "need": "R-03",
+      "planned": 6,
+      "received": null,
+      "reason": null
+    },
+    {
+      "lot": "L-106",
+      "need": "R-03",
+      "planned": 28,
+      "received": null,
+      "reason": null
+    },
+    {
+      "lot": "L-107",
+      "need": "R-01",
+      "planned": 0,
+      "received": 3,
+      "reason": "rerouted"
+    }
+  ],
+  "summary": {
+    "plannedCases": 104,
+    "reportedCases": 3,
+    "plannedOnReportedPairs": 40,
+    "unreportedPlannedCases": 64,
+    "unplannedReportedCases": 3,
+    "reportedPairs": 2,
+    "unknownPairs": 3,
+    "discrepancyPairs": 2,
+    "byReceiver": [
+      {
+        "id": "R-01",
+        "planned": 40,
+        "reported": 3,
+        "reportedPairs": 2,
+        "plannedOnReportedPairs": 40,
+        "unreportedPlanned": 0
+      },
+      {
+        "id": "R-02",
+        "planned": 30,
+        "reported": 0,
+        "reportedPairs": 0,
+        "plannedOnReportedPairs": 0,
+        "unreportedPlanned": 30
+      },
+      {
+        "id": "R-03",
+        "planned": 34,
+        "reported": 0,
+        "reportedPairs": 0,
+        "plannedOnReportedPairs": 0,
+        "unreportedPlanned": 34
+      }
+    ],
+    "warnings": [
+      {
+        "kind": "compatibility",
+        "lot": "L-107",
+        "need": "R-01",
+        "reported": 3,
+        "blocks": [
+          "Intake evidence pending",
+          "Category mismatch"
+        ]
+      }
+    ]
+  }
+}

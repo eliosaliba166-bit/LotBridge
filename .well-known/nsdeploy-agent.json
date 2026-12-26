@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "lotbridge",
+  "front_man": "allocation_guide",
+  "available": false,
+  "reason": "Static browser network; no hosted MCP facade."
+}

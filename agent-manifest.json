@@ -1,0 +1,71 @@
+{
+  "brand": "LotBridge",
+  "networks": [
+    {
+      "name": "lotbridge",
+      "front_man": "allocation_guide",
+      "hocon": "./lotbridge.network.json",
+      "description": "Inspect surplus allocation decisions.",
+      "sample_queries": [
+        "Why can L-107 not go to R-03?",
+        "Preview receiver R-03 at 10 cases."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "browser://mock",
+    "mock": true,
+    "byok_router": "https://api.openai.com/v1"
+  },
+  "allowed_peers": [
+    "https://eliosaliba166-bit.github.io"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": []
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": true,
+    "direct_byok": true
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "agentTools": [
+      "read_constraints",
+      "answer_question",
+      "preview_capacity"
+    ],
+    "bridge": "./bridge/action-bridge.html"
+  },
+  "theme": {
+    "primary": "#166b60"
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "lotbridge",
+    "front_man": "allocation_guide",
+    "available": false,
+    "reason": "Static browser network; no hosted MCP facade."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "lotbridge",
+        "front_man": "allocation_guide",
+        "aliases": [
+          "lotbridge",
+          "allocation_guide"
+        ],
+        "url": "lotbridge"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  }
+}

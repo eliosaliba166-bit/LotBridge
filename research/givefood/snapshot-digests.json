@@ -1,0 +1,1417 @@
+{
+  "version": 1,
+  "pins": {
+    "current": {
+      "commit": "f9373ed80d7eb0f1e8ff11d0ab977714bd5d1005",
+      "sha256": "04e248a5bb0cd0b86d4b22b0d178d734dc293cbef95b5127e9df6f331f62224d"
+    },
+    "previous": {
+      "commit": "7792a8e46edd10d98d80e1d9571c88ab1e04545a",
+      "sha256": "1b6f0bd3fc64ef1ee60c03b67c6b50fd8f3ba1c4546f16590cfa89556b6033ea"
+    }
+  },
+  "current": [
+    {
+      "slug": "peace-centre",
+      "id": "1101bec2-6a44-4539-8283-96bc2d4479dd",
+      "found": "2026-12-24T15:07:59.562",
+      "needsSha256": "5d96974e4cb6b1f6ae33a2321ee2674cdbd340793259acba85d5ec82c3545fa6",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "grace",
+      "id": "1143559e-eba1-4606-8dfb-1249f6e73f5c",
+      "found": "2026-12-24T15:06:56.775",
+      "needsSha256": "918752da07f10142077b4ec07d567924b39409e816c1dc1812404cc6f97fa39d",
+      "excessSha256": "a818bfa0579945b97958d007259bd49ea1026bb9e68fd13bf2589448db984956"
+    },
+    {
+      "slug": "lancing-sompting-churches",
+      "id": "a74f7f7f-2572-4173-8846-d10ce2a3f9eb",
+      "found": "2026-12-24T15:05:26.060",
+      "needsSha256": "99d014aba79e51ba548fdc1342c4482b7a5a85742ab6304cdb88c379a8a87ab2",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "cardiff",
+      "id": "e97d92b1-291a-4dda-be0b-f99fe7860681",
+      "found": "2026-12-24T15:03:38.804",
+      "needsSha256": "3af36a64c5ca313e696dd892314e26f36d94c17efd8c2076596a46aad1c25231",
+      "excessSha256": "7de301d7a87b88bf54dd476a749363052cd8ea65012a0dc899105fadb9e04285"
+    },
+    {
+      "slug": "canterbury",
+      "id": "a872dbe5-4e4a-4ec3-93e6-f4dfb5069f19",
+      "found": "2026-12-24T15:03:32.289",
+      "needsSha256": "fad9c2f9105481a435f1b4f6d2d5ed027b1883d4a7f9a68685f29efef387db08",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "rutherglen-cambuslang",
+      "id": "19e70026-29e4-4169-b673-4b632ca2be3c",
+      "found": "2026-12-23T15:07:52.835",
+      "needsSha256": "c5ad9b329aba137e6d9f529511b5705ac6c0dcb8d1177db8e338abccd91632ef",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "rugby",
+      "id": "0661f764-ec68-4fdc-be32-a955619e5e66",
+      "found": "2026-12-23T15:07:41.884",
+      "needsSha256": "8f21f4cd35ef66bcdd7471ca271ec8bafff8ff377d1e8b5f33e5150921416e18",
+      "excessSha256": "f87be34c0bab31d38359b07791ba81721e33cef316790b5bdf90267e029d6ce8"
+    },
+    {
+      "slug": "newtownabbey",
+      "id": "75e0d200-2943-41c7-83fd-779ec217374a",
+      "found": "2026-12-23T15:07:12.768",
+      "needsSha256": "0855ae51f8d4192e1794165d41992671b2086039392a054ed6fbf48a30bd1a68",
+      "excessSha256": "83cc1fc25d0f23d47aedea99420c2b8be63f6b42dfbd7b510c4529bfd6f14c46"
+    },
+    {
+      "slug": "chiltern",
+      "id": "f4359255-1e29-4914-a32b-3a56d0115a88",
+      "found": "2026-12-23T15:06:25.643",
+      "needsSha256": "b1e399fc79733f0bf568083224f54d106fee13f2bd17022bd017941c08a7389d",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "lambeth-croydon",
+      "id": "3b21ee6c-7296-4214-91e0-11d5a949b5f8",
+      "found": "2026-12-23T15:06:04.687",
+      "needsSha256": "2abc660a9676ddc91e77cb1285b5db60263153327a42d91ae06b33aafbe92687",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "dunstable",
+      "id": "8aadb3e0-aef2-4d0f-a3e7-c2bada8156db",
+      "found": "2026-12-23T15:04:35.078",
+      "needsSha256": "a640b1181d8ab93f82d4b6decaa0997994cfd4efd2dc2478212fc5833050d3aa",
+      "excessSha256": "b6382b5091e89c1c42d0ac1ae302824271130dda48169c03bb6e434ff54c887e"
+    },
+    {
+      "slug": "brentwood",
+      "id": "155a65cb-4078-4bb4-82a5-1f069a8c9a3b",
+      "found": "2026-12-23T15:03:32.779",
+      "needsSha256": "7c132e1b1e164d77d64ad8c07697b8860f4a58d868f41f3cb65e028f092e5a52",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "warwick-district",
+      "id": "79ec3980-3557-4ca4-b01b-868dddaa4c7b",
+      "found": "2026-12-22T15:09:41.897",
+      "needsSha256": "9869598fa142c1fdd7c1c14c0e5556a8e2a6cb89a3c0aefd254dddec09688222",
+      "excessSha256": "5dac7c331c2e99a58dd4d2bd2211aaa8771242e8d5e6c6aef6804df9e440e498"
+    },
+    {
+      "slug": "st-ives-cambridgeshire",
+      "id": "19c0ddef-84bf-4e5b-8d02-8db2c8f24b98",
+      "found": "2026-12-22T15:08:47.608",
+      "needsSha256": "9538f7f87f31ac92f74641efb87ded49f2bdd237d7a0bca9952f0c23fb212f95",
+      "excessSha256": "2c0613532f7dc5a84498a86761fef958b4f9769f8f59774f4417d167528fa108"
+    },
+    {
+      "slug": "redhill",
+      "id": "52adc434-68f5-4c41-bc0f-50bbb9318e4d",
+      "found": "2026-12-22T15:08:13.663",
+      "needsSha256": "fab5e1b90ce929b55f81cf659bf6f6602d6509ca51fd18b41fda25b46675afe7",
+      "excessSha256": "bf23df0ce0597a11f003f4db7a78a6af68cbfc7d54f6aef4931958afad4f0cec"
+    },
+    {
+      "slug": "farnborough",
+      "id": "65d343f0-7d49-449f-be83-173c481aa302",
+      "found": "2026-12-22T15:07:14.160",
+      "needsSha256": "7d832b183c7346b092a05ee7e9b65cd7441bf90fd84a2a4a08b2ef3377ccf473",
+      "excessSha256": "7ed631f28166245d81a3dc0f6b879ccb6094a06cef3ac0aaf7eb86013eb5eb63"
+    },
+    {
+      "slug": "godalming-villages-community-store",
+      "id": "987aa763-8034-4f2f-bbaf-11f2e06db5dd",
+      "found": "2026-12-22T15:07:06.443",
+      "needsSha256": "735fe17e487f134c49df8ac2f71fbdb48f3b66788d350afc425ef3d2d9a560c8",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "market-drayton",
+      "id": "7627c8fc-5528-4c26-9d04-b2eddc9ead52",
+      "found": "2026-12-22T15:06:48.413",
+      "needsSha256": "ea15abdbaf0f583ec59984e8c267279038f6658a99d9cfa323f48dede0a7d88a",
+      "excessSha256": "9da389434f934551fa9a052374a3b45933f10c1b7128d0985b0492cd3b026328"
+    },
+    {
+      "slug": "leeds-north-west",
+      "id": "9cad5487-fa89-4acf-ac43-e1229854d2f0",
+      "found": "2026-12-22T15:06:14.002",
+      "needsSha256": "41097417f11c1bca590fe6ea99a125f96d6ef5168d8ab877fa0ec01e1f9ff76b",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "gloucester",
+      "id": "e259fdcb-f2fb-4f70-ae3d-10540e3d2c94",
+      "found": "2026-12-22T15:05:25.603",
+      "needsSha256": "d7dd8a3df0ed57bdee565e55d523be0f12b86746dc6be76aafc8f8974d35e6b7",
+      "excessSha256": "8366eee2b9a3be4cfcebc7fd5546f61436ea9c64e06762193f0c344e24eb864c"
+    },
+    {
+      "slug": "hertford-ware-district",
+      "id": "571de443-3159-4f28-b19a-0c9c384f7379",
+      "found": "2026-12-22T15:05:23.582",
+      "needsSha256": "3238a0c16c599aec94aaa9aaa8b3deb83718c228b0c9908ce475bb193d026249",
+      "excessSha256": "8d05b28df5f03d44627513aaf07739cf6fb0602a87dc58a80fa75a91859f8102"
+    },
+    {
+      "slug": "hart",
+      "id": "85c77f85-09ae-450e-8532-75bed9906930",
+      "found": "2026-12-22T15:05:16.212",
+      "needsSha256": "c769f35075fed77e83961b8a782828801205f353bdff72dab02ce6127dccffb0",
+      "excessSha256": "dcef474501c71dda6e3f4acec58c875213d959415afc2082f52b8360bb992409"
+    },
+    {
+      "slug": "east-grinstead",
+      "id": "e91ce41e-7c31-40f4-bc67-1fd33731ed50",
+      "found": "2026-12-22T15:04:49.738",
+      "needsSha256": "baa84a24fd6083f5a9c59ea70ce04af4c496685e1f52740026cfb1a0c9529078",
+      "excessSha256": "6d02f6f3118dd063be0e087a7c44ecada36378ce9380d09b5d90de43c77db5f8"
+    },
+    {
+      "slug": "basingstoke",
+      "id": "f8c30e28-7e3a-4dcb-8325-bb7e9d13df01",
+      "found": "2026-12-22T15:03:03.348",
+      "needsSha256": "a507a9b4378ae554fcee3bfc3fdc84c5b6c7e85a0be7e19516f48a174ef9d314",
+      "excessSha256": "77906a3c576af9fd4fb110f21d1b5a92ac47832fbf89a79461c5494015144752"
+    },
+    {
+      "slug": "yeovil",
+      "id": "064fbaee-b1aa-4d40-b768-9f06f974e964",
+      "found": "2026-12-21T15:09:51.297",
+      "needsSha256": "6fdbbc58226c2fb157ddcb3e3ce635982421a10ed996d7600d17935d4bb5c77f",
+      "excessSha256": "3a100f7bb58c7af648211701887de6b7113e0e61470beb9d77c4881c7da81e3f"
+    },
+    {
+      "slug": "north-bristol-south-gloucestershire",
+      "id": "3ef64d2c-71be-4451-93ac-20736eaede37",
+      "found": "2026-12-21T15:06:49.595",
+      "needsSha256": "d31c435f7e2ecef92770d37f7e49e7e367a308b0abaca33e5a4b6760c21a1ca2",
+      "excessSha256": "eaca60ab0a3d4ac87ed71a13111d5f6d4110f4806e3a9002a09840ac4b7e787f"
+    },
+    {
+      "slug": "larne",
+      "id": "e0f6276c-af38-4156-b1c5-301e200cad74",
+      "found": "2026-12-21T15:06:03.951",
+      "needsSha256": "a83d6ee3b7782a4c1ce66981d8e3f73bccbd28ad13cd8e0a60fbb4891d15c067",
+      "excessSha256": "526f80a71b938c8a77287da18743d3fa55f7c9e6cd17adc3fa6e92eeda758c84"
+    },
+    {
+      "slug": "daventry",
+      "id": "c4e4fa3f-51cb-4738-a044-d3c83a279ad8",
+      "found": "2026-12-21T15:04:38.994",
+      "needsSha256": "0cc24f5a85192d5b6cc29d7ba599d29fe0453cb5e89e243c330b25a5954b42da",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "bath-keynsham-somer-valley",
+      "id": "749eb002-039d-44e9-8189-1b3a77bd23bc",
+      "found": "2026-12-21T15:03:12.260",
+      "needsSha256": "89c4476888c643030abd58c5c23511f391445f915f33ac5b4395778c4da3aa88",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "aylesbury",
+      "id": "c9aa81c8-3ebc-4f52-bb9a-a00062563bb7",
+      "found": "2026-12-21T15:02:43.146",
+      "needsSha256": "1694e387aae630b80e8d555e8d52815284fbf8b32065b5dfa25659494df8dca8",
+      "excessSha256": "045e5f9993884361b0fb4b86564fdd45d44d52af4d92331692899c6c57e7b088"
+    },
+    {
+      "slug": "ammanford",
+      "id": "d154687a-c5aa-46d9-ad01-5c405f11083f",
+      "found": "2026-12-21T15:02:07.889",
+      "needsSha256": "55e206eb4ec8404cd2897984a9241a56dfc4ef605be35fde0fb41bd964e3860b",
+      "excessSha256": "7347859e277a4c71a7072bae500107288de28fa796bbf4af2d8d6c6976a06be5"
+    },
+    {
+      "slug": "meon-valley",
+      "id": "2360d8d9-8a58-46c0-afc6-115257456fbc",
+      "found": "2026-12-20T15:06:30.647",
+      "needsSha256": "d0ddbde42fb1527085d223564dfb41477e69806ce33c9de174436dda5c600950",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "towcester",
+      "id": "974e251a-1a89-4b61-9815-694604c35fe0",
+      "found": "2026-12-19T15:08:19.907",
+      "needsSha256": "0a9ba7b0c7202dcc4c194669aed4e1ec9a028b988be2378373c4dc360fa0d68c",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "letchworth",
+      "id": "4773a419-80b3-4f98-b5b1-61701d07b792",
+      "found": "2026-12-19T15:05:32.437",
+      "needsSha256": "242ccbeea71e733c51c0a2776d7da923f64189d57ff59e1bafaa7086646b7327",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "ivybridge-district",
+      "id": "703f6768-36b5-4370-a010-6413ebef6882",
+      "found": "2026-12-19T15:05:11.293",
+      "needsSha256": "28a5a854909fd109aec625a16aa3dbd345a98c32c2c95a675ba512dbaa880aa1",
+      "excessSha256": "7f236517157211316a838f51ea1b3df448eb38332e84a9c059d5fa16706b21c6"
+    },
+    {
+      "slug": "faversham",
+      "id": "bf211e71-d35c-43bb-b6fb-507a73683b95",
+      "found": "2026-12-19T15:04:06.743",
+      "needsSha256": "a602187249a84390c48789ae5ef5eeb076480a39b087bc6d73edc07deeb1992a",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "east-yorkshire",
+      "id": "6fce5f58-4475-4d9f-8211-d34a2eadc505",
+      "found": "2026-12-19T15:03:56.377",
+      "needsSha256": "fd861bdf31d0e81d6ceb82780eba59dc3b27f0c2879c12435c4e544fbc69384d",
+      "excessSha256": "2939e86690c5217ac113e277bcdfb958ae65c6ec6c3010153b42d191968643c9"
+    },
+    {
+      "slug": "motherwell",
+      "id": "c7347f24-68e9-4cd6-a4b6-f9539cd65120",
+      "found": "2026-12-19T14:45:14.810",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "penwortham",
+      "id": "c1ab2b9e-f669-447f-a239-a4e15ac6042e",
+      "found": "2026-12-19T14:35:16.248",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "swansea-eastside",
+      "id": "53f514cc-10a5-472c-8449-53a6e4c33990",
+      "found": "2026-12-19T14:33:53.018",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "redish",
+      "id": "101035d0-fc77-43c5-93cf-ff0c1ee380c9",
+      "found": "2026-12-19T14:33:52.272",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "black-country",
+      "id": "2e2e3538-2fa7-49df-a004-aa5f76297ee5",
+      "found": "2026-12-18T16:15:55.223",
+      "needsSha256": "e31f72b8d73cf3116d1865a244334ec6989c7a083e1f80c1acf93c27a581df6e",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "woking",
+      "id": "28c7cd1e-3f49-4997-9fbe-0e29c6fcf6db",
+      "found": "2026-12-18T15:09:37.970",
+      "needsSha256": "b26c2e856eaccc3557d88bba203f0f12c73fabb18fa79fb89843e3a91b85f3ba",
+      "excessSha256": "396ca5bfd8ec7a60c8ea50fb878da64d57d8443d51a2bb46e178db7678b1ec9b"
+    },
+    {
+      "slug": "manna",
+      "id": "eaba14b1-7895-4669-a8e5-714964f2312a",
+      "found": "2026-12-18T15:06:34.885",
+      "needsSha256": "516f0adcefe9d601b84af6d5a297201eefb64c454853248c753c208dad70908c",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "market-drayton",
+      "id": "b7431ee5-2110-47d8-b58c-1627da223376",
+      "found": "2026-12-18T15:06:29.704",
+      "needsSha256": "705932a968c760f353d349e44428628b5222be877e5888928e6212e6b1849e32",
+      "excessSha256": "9da389434f934551fa9a052374a3b45933f10c1b7128d0985b0492cd3b026328"
+    },
+    {
+      "slug": "jubilee-storehouse",
+      "id": "f9647fa6-16be-4c21-9ac5-6ec5bd25f994",
+      "found": "2026-12-18T15:06:02.512",
+      "needsSha256": "15f201b8ad4189355374e2cdaaa3e37b1234ec2d210d76cee0c827087eb10ca3",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "lancing-sompting-churches",
+      "id": "4d660a5d-fac8-4fe8-abd1-6c2eb535ac17",
+      "found": "2026-12-18T15:05:45.106",
+      "needsSha256": "e6af0fa13c20ff73f1c9b82c0b1cc25b953a1e0cb572a41948c9e923dc93799b",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "bromley-borough",
+      "id": "a830f236-27f8-445d-a0ca-bc94d4c82e3c",
+      "found": "2026-12-18T15:04:26.570",
+      "needsSha256": "8cdc71b072640e41486650b73fffd38105f4587d7632298bbfc0b7db7b6dbbeb",
+      "excessSha256": "b6382b5091e89c1c42d0ac1ae302824271130dda48169c03bb6e434ff54c887e"
+    },
+    {
+      "slug": "crowthorne",
+      "id": "ac5ae511-f33d-4dea-b0e3-dc1d4fb9e296",
+      "found": "2026-12-18T15:04:12.186",
+      "needsSha256": "ca7de777e8be09cd5ed38e0ff40c6f76841e02bf0a7176d8e44ea8e9214db319",
+      "excessSha256": "bfb02918167def5ed8724ae63ca6577a72d6b4b89729d0a17852c0084b58e1fa"
+    },
+    {
+      "slug": "witney-west-oxfordshire",
+      "id": "6ddafd4d-3a01-4af8-b591-5d925af7c745",
+      "found": "2026-12-17T15:09:55.109",
+      "needsSha256": "06e1bbde13b88dbdcafb7024d038318ce7827280e05515ee207d8b9efcebe748",
+      "excessSha256": "1e9cf22d1b4f4564ebf3777e8c9832d3541c2d245057dbef810b40b2281b1181"
+    },
+    {
+      "slug": "wirral",
+      "id": "9db0bd6f-088a-4bc7-b6fa-5e45903f58a9",
+      "found": "2026-12-17T15:09:42.026",
+      "needsSha256": "912bdb641fb321e30e69c2cc9c92eb5e5c9ff425b5406fa46255b8db91a4b7df",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "sutton",
+      "id": "3e629e50-315f-4960-9e80-bb11132b871d",
+      "found": "2026-12-17T15:09:09.479",
+      "needsSha256": "9b0e853d9cefa63985729262212ac31a3f9d2a87364e0ea984eba10fd0ed64af",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "shrewsbury",
+      "id": "5af20e7c-4c75-47fc-bd49-cc8c776f89a4",
+      "found": "2026-12-17T15:08:28.749",
+      "needsSha256": "6e6cf98deb48984b3562b95c808e8d38ff531a5eb0576900f9db0cdcab888bdb",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "north-norfolk",
+      "id": "651182bd-e227-45ae-aafd-e5973109f8fd",
+      "found": "2026-12-17T15:07:12.551",
+      "needsSha256": "95cda8028458e07e53f925764cb5693c962e417d4b622fe510a159b2ea1f44df",
+      "excessSha256": "137e256a19e35b00f320d1d3ce227b080f6a25831e8b370a7b4f06376f945b59"
+    },
+    {
+      "slug": "norwich",
+      "id": "cd53921b-2e55-4848-8895-7cf655843ba3",
+      "found": "2026-12-17T15:07:06.750",
+      "needsSha256": "8da5f55642dc81e4c6ccbaa2e506fa659c02f423365388ebd0056eafecd5b1c5",
+      "excessSha256": "1d745e9d0c86c4ce6e12e21da93d26a2f67ae6304d19adb1b21797d691356eda"
+    },
+    {
+      "slug": "hailsham",
+      "id": "ef582e48-af4b-4a62-8349-bedde16b5d24",
+      "found": "2026-12-17T15:05:29.667",
+      "needsSha256": "6f5f32cbcce7a38dae154c29b4eaf4bdecc4a364e55505c43acabbd982df7f14",
+      "excessSha256": "c60ed07fd27eee448ff227219202cf5f93bc9c54c0b168d3b9f9507537024c43"
+    },
+    {
+      "slug": "hillingdon",
+      "id": "b24b70fb-30d7-4838-884d-5fdb4630b06e",
+      "found": "2026-12-17T15:05:09.411",
+      "needsSha256": "45bb9b0ae67bb63ff0f750838b11562b033a04d29725c51fb3a6af5c54cb288c",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "dover",
+      "id": "57832e5a-8876-4636-8003-fdd6ed92f136",
+      "found": "2026-12-17T15:04:25.146",
+      "needsSha256": "16d8763ed986145963645f931da2ddee89c31544f08f9e4353d004a48ca35d2f",
+      "excessSha256": "e9af871a6dd3fd7761273a22cfce397082db61092cc625ce295b2ad959414451"
+    },
+    {
+      "slug": "dunstable",
+      "id": "ae57c1eb-5f72-457c-9c77-b203ebd04d1d",
+      "found": "2026-12-17T15:04:08.846",
+      "needsSha256": "bc8b462643fb21c337d667f2aa6cec3be27f857b76c8b44ff20bcac5b8a3d310",
+      "excessSha256": "b6382b5091e89c1c42d0ac1ae302824271130dda48169c03bb6e434ff54c887e"
+    },
+    {
+      "slug": "canterbury",
+      "id": "715dd8e3-23e0-490a-b150-381243890d65",
+      "found": "2026-12-17T15:03:30.150",
+      "needsSha256": "2c14ba423b148930a7079bfa22867ba0fe07f74cb9d5140a3075d10a077d6893",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "towcester",
+      "id": "bd8207ed-6b7d-4c79-882a-04af0bd0e5fc",
+      "found": "2026-12-16T15:09:42.164",
+      "needsSha256": "e31dd0a2c7464e56d6e9068183db5908a9c40157a5761dc6eded5fda7e3d9db2",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "waveney",
+      "id": "c288cab6-5740-46bf-9692-89a21bb42ede",
+      "found": "2026-12-16T15:09:33.466",
+      "needsSha256": "ccade8e1500e72d89a156b233937c985691d17ce111b2f1655a0b7e1b310d4c1",
+      "excessSha256": "1e9cf22d1b4f4564ebf3777e8c9832d3541c2d245057dbef810b40b2281b1181"
+    },
+    {
+      "slug": "swindon",
+      "id": "89d507dc-be47-400d-914b-087fc6cd5cf0",
+      "found": "2026-12-16T15:09:01.728",
+      "needsSha256": "cb808d3aeb1e8d98dd6c9550c25e0e367e09e657a49dbb74b374854fa3269bc4",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "sid-valley",
+      "id": "684b8391-f119-4f8b-858c-fe6238cec662",
+      "found": "2026-12-16T15:08:09.676",
+      "needsSha256": "19d07025eb3ded95885f827a5acdc2af51a47d599f6dd38c2e52ecf027425fdb",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "rickmansworth",
+      "id": "421f1325-995c-4d8a-922b-4f064cdd0b7d",
+      "found": "2026-12-16T15:08:07.206",
+      "needsSha256": "fe61599d0b75c24a958dbcabae21b2d4673d38ebed56b64f4424697d765f14db",
+      "excessSha256": "2eea0982b6728cf65f12e55d4bcafd0818b3b4b18da2db8b0008d3c6c0c43d00"
+    },
+    {
+      "slug": "rugby",
+      "id": "25941f03-5702-46d8-ad28-05fbe4e7c22b",
+      "found": "2026-12-16T15:08:03.464",
+      "needsSha256": "02bbcb4224e172969e64e0fe4afc1819fdfe1463b14787e5f22b40118ff40294",
+      "excessSha256": "f87be34c0bab31d38359b07791ba81721e33cef316790b5bdf90267e029d6ce8"
+    },
+    {
+      "slug": "rea-valley",
+      "id": "de36addc-9bd9-4f17-b2b3-654601a5299b",
+      "found": "2026-12-16T15:07:40.961",
+      "needsSha256": "63feba96d14bd814dc359cb6eec65a516d9d531a32df730ffe1f474559c71768",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "nuneaton",
+      "id": "682a79d1-8ac3-4274-8f92-6bbb8dc1d203",
+      "found": "2026-12-16T15:07:28.538",
+      "needsSha256": "33b5acc06b6cc1df39010a8afe6554ccd4235f7b762cb59ab5852204554feec6",
+      "excessSha256": "ce415888c5d6368dcc12e1af3fcd5f87ead0c58edd32bf36c2efc48fd4e2744c"
+    },
+    {
+      "slug": "hits",
+      "id": "0df06ed8-863a-4e75-9b79-ef92e996a265",
+      "found": "2026-12-16T15:05:48.706",
+      "needsSha256": "3591b86d62aee47c4627766d4653e0ff048b5289db97d48d5327f01936d1d480",
+      "excessSha256": "9ed084e4ce1d0907256795d6cb147d06b751a13eab929b93791cd4f38df811a3"
+    },
+    {
+      "slug": "isle-of-wight",
+      "id": "c15c3cbc-3a4f-4a47-82cc-31d7d568b041",
+      "found": "2026-12-16T15:05:45.039",
+      "needsSha256": "e83be15932784f248b0e036a4373a030484dbbc3eaf4b49b716719764ea5fe18",
+      "excessSha256": "9b813bc9bd84e14136fb6ccc59097836a76191262aa1a4b3b13a64f7ee9eaf92"
+    },
+    {
+      "slug": "county-durham",
+      "id": "dee5f2ba-90ba-4d0a-93e9-bff2988c453c",
+      "found": "2026-12-16T15:05:40.679",
+      "needsSha256": "bb7db0442280c12c24a4f8953647156e7eace1cb2a4308b0add4c78c3f0e2c51",
+      "excessSha256": "85ad04bb9e9684e30f547955d6261b2626865fa5b65519d7e0092d0846fb5508"
+    },
+    {
+      "slug": "harrow",
+      "id": "3b0b9412-c4c7-401f-9c05-9e917e0ce177",
+      "found": "2026-12-16T15:05:31.754",
+      "needsSha256": "41d7a3d4b313699cd06e82dd6fe10733d1b5d3d717052c3b3197dc86491c6be8",
+      "excessSha256": "dd2988b70abf71df82c4c2ff2e8db2eb2240810d16e63dd0a51a1528d528f2e5"
+    },
+    {
+      "slug": "epsom-and-ewell",
+      "id": "73e03a6c-cd4b-4809-8879-6f86fd249ab2",
+      "found": "2026-12-16T15:04:40.842",
+      "needsSha256": "810043b8bd6838d1a28906a9c6c69338218a084b02f0844a72e158025dcbad72",
+      "excessSha256": "725288f1d1a0efb044e39e364b18eda59117a63df20e126772914686774ddf85"
+    },
+    {
+      "slug": "basingstoke",
+      "id": "1a1f6ac2-8321-4343-b6f2-2336d5813782",
+      "found": "2026-12-16T15:02:57.653",
+      "needsSha256": "978a040660519afc76bd07c117a11ab7f1525682d826586ca3b06bec7c86fb92",
+      "excessSha256": "77906a3c576af9fd4fb110f21d1b5a92ac47832fbf89a79461c5494015144752"
+    },
+    {
+      "slug": "towcester",
+      "id": "9ed630ce-a4e4-47fe-a40d-986f5072dbdd",
+      "found": "2026-12-15T15:10:02.821",
+      "needsSha256": "61264f335cc501a4a05dba9b8eb92e8af5788723cdee1834971aa95bc49ae50e",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "taff-ely",
+      "id": "0d03aa83-94a2-4675-994d-c4d65e7a0181",
+      "found": "2026-12-15T15:09:38.613",
+      "needsSha256": "afe7a2e80bf74c0f2f96fe3cb4b37be741dbe7600f88b7178f9d06299bf16148",
+      "excessSha256": "032e3349d5fe6c06ad7590709f7ba7d07bc5f9bef6eb98df3d0ca2026bd551a2"
+    },
+    {
+      "slug": "st-neots",
+      "id": "65b608c0-e174-4df7-ae6a-78bb689ee3ce",
+      "found": "2026-12-15T15:09:20.558",
+      "needsSha256": "d79d96c49dbe57e181ee0194a7e1c8d933587837223ef90282e1631de3851bfb",
+      "excessSha256": "373842369cf1dfe8a9c970d538e0f4041661574fab8055d3ce3f27db24fdb65b"
+    },
+    {
+      "slug": "rutherglen-cambuslang",
+      "id": "a5680db3-9baa-4cf6-9bb5-383817a8fc2e",
+      "found": "2026-12-15T15:08:42.111",
+      "needsSha256": "6cdb6b0f3c4f02acf81b112fa2c7fd3059e469246814b7b7ac4fd3ffff017802",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "kirkcaldy",
+      "id": "4a01ff37-d74e-4fda-9b2b-ba28dd080c90",
+      "found": "2026-12-15T15:08:29.466",
+      "needsSha256": "2640ff5dcf3af0fc92f357e9c374a66a7f63d42b85e40c0698a60c0350b2db61",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "ormskirk",
+      "id": "3e6e1341-7d4a-4b45-8d4e-dbd0fa51a741",
+      "found": "2026-12-15T15:07:41.206",
+      "needsSha256": "80b0eedbe6c12b8a4d548b2733fc6f459d26cb231a30423cab641734bf0cdc99",
+      "excessSha256": "9a06fea84299c5f2d03ffb32b20174f0fbdd885cd6a6edf46f895d5d1efb2e95"
+    },
+    {
+      "slug": "norwich",
+      "id": "ab0c8723-1473-446a-aacc-882132008a7a",
+      "found": "2026-12-15T15:07:36.687",
+      "needsSha256": "279766dd1bedc9a844af700473f8bd621c0cf8dea29a7661a1ba29a97f6dd50f",
+      "excessSha256": "1d745e9d0c86c4ce6e12e21da93d26a2f67ae6304d19adb1b21797d691356eda"
+    },
+    {
+      "slug": "newcastle-staffs",
+      "id": "3661a57f-5260-4a7f-9818-21d16b59cea8",
+      "found": "2026-12-15T15:07:35.274",
+      "needsSha256": "a8df7cad2c65bf074a1b1218c7db8fe70ee30667988cdb22a94b3010cfbee9db",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "north-cotswold",
+      "id": "4823a5c0-6818-43b1-abf6-7eb6ad1503d2",
+      "found": "2026-12-15T15:07:26.891",
+      "needsSha256": "82cbeefac1f6ff7062b672efbe4104db18052a3995825eea1c7c06cc8b4db276",
+      "excessSha256": "875df4277220af6bf4cf6cce09417ac977759ba2f709bad9ec6e59d204c9cb0d"
+    },
+    {
+      "slug": "godalming-villages-community-store",
+      "id": "95921ee5-7862-45f4-80ba-fb2c24158bee",
+      "found": "2026-12-15T15:07:21.581",
+      "needsSha256": "bd7cd2ddb8444d8a4685ba72b6c92cd0f560700476280b96905d2e3b691e52ce",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "malvern-hills",
+      "id": "534c617e-d995-4c18-8332-631d209728a0",
+      "found": "2026-12-15T15:07:08.201",
+      "needsSha256": "4d3388d2b9b2ebd2ab3a846fc8dc8f75747ef2cbb51a7017dbe320d7fbccf6c9",
+      "excessSha256": "ddb14d34520cd8cda2cb98e5c9149073f216c1b6bf0320eddc43463d578f2b19"
+    },
+    {
+      "slug": "letchworth",
+      "id": "e46f9644-65f1-43d2-9bee-39770e4af463",
+      "found": "2026-12-15T15:06:48.390",
+      "needsSha256": "6bf9fd141880954184039e4739370f31cb015e0651304417162193b2b1336727",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "dunstable",
+      "id": "1d44a979-49d3-45a8-9427-d634ecb82fb6",
+      "found": "2026-12-15T15:04:38.122",
+      "needsSha256": "11e91313e64c97fc8213db882d37041cb3a150bd06f48f51aad780363c84fbaa",
+      "excessSha256": "b6382b5091e89c1c42d0ac1ae302824271130dda48169c03bb6e434ff54c887e"
+    },
+    {
+      "slug": "jubilee-market-harborough",
+      "id": "e6038f7d-ad78-4ab8-b4af-fb6eea848311",
+      "found": "2026-12-15T10:05:42.882",
+      "needsSha256": "695d4ba9cfdf0a8e64fd045c474f044c25e516824100518816b5b27e1fc28aca",
+      "excessSha256": "b317b1f4b1c59a95a599290c4a1a8ee4ecebd007b2f49f20c9b0b9514cbe64f2"
+    },
+    {
+      "slug": "hart",
+      "id": "d6bda1ab-515e-46ff-86c4-4e6ffc3b22cc",
+      "found": "2026-12-15T07:28:04.449",
+      "needsSha256": "04b09f81c605c2387b606428c61a08bb0fe41aa3aa01e0de5051b05d5be3b73b",
+      "excessSha256": "dcef474501c71dda6e3f4acec58c875213d959415afc2082f52b8360bb992409"
+    },
+    {
+      "slug": "west-cheshire",
+      "id": "d8f2931a-38aa-42c3-bf44-7017ce1b10c9",
+      "found": "2026-12-14T15:20:51.518",
+      "needsSha256": "fbc6a9d0899623a85ac3eeb26e5fc97c1d2435971e73839567b6957fa845e94a",
+      "excessSha256": "807a495608c33d4315d24f493a333180eb9b376d69f8821d1c09953f07bf3b05"
+    },
+    {
+      "slug": "yeovil",
+      "id": "b062d01b-8a75-4462-ae9e-7599d1114cde",
+      "found": "2026-12-14T15:20:07.618",
+      "needsSha256": "6789ecd03b46ee442cd02af6fce1282971c711a607d1091cdbfe815d5ff7cbff",
+      "excessSha256": "3a100f7bb58c7af648211701887de6b7113e0e61470beb9d77c4881c7da81e3f"
+    },
+    {
+      "slug": "st-ives-cambridgeshire",
+      "id": "b37e6907-7050-465d-9998-bba616fb6a6d",
+      "found": "2026-12-14T15:18:50.339",
+      "needsSha256": "5c913f980810f991941b5f4932ce103be0094d697a659ee93bd051e23bcc6674",
+      "excessSha256": "2c0613532f7dc5a84498a86761fef958b4f9769f8f59774f4417d167528fa108"
+    },
+    {
+      "slug": "skipton",
+      "id": "e21cc40c-e768-4df1-b50b-7143c6fd8fe0",
+      "found": "2026-12-14T15:17:05.128",
+      "needsSha256": "6d46a65b0c02473cc21dc3c51e958ece151983b75f3a2d288af4600bd781c68c",
+      "excessSha256": "eff590e124637cf799dc39d28c4c84fb88a8dd9640c111aef9ee467de6c2569f"
+    },
+    {
+      "slug": "dorchester",
+      "id": "d9e6fa2e-0bfe-4edb-a21e-7b1c0cf87a75",
+      "found": "2026-12-14T15:16:35.032",
+      "needsSha256": "fcc3b1708d6eaf9a00a1ec5bb44383e3d067385e1cb93a377e6dd6cc2b4dc3d3",
+      "excessSha256": "2b116a2b2936e285a62c7d3e3cf4348c916f6c956e9c226f0eb61a337a5530fb"
+    },
+    {
+      "slug": "north-bristol-south-gloucestershire",
+      "id": "6a0305bb-010a-4c12-a351-077eb0f83931",
+      "found": "2026-12-14T15:14:28.339",
+      "needsSha256": "58a385494be4c8e5602766cbcdcbe287c0f1ada316adcb0bbd3b1f3fa546494d",
+      "excessSha256": "eaca60ab0a3d4ac87ed71a13111d5f6d4110f4806e3a9002a09840ac4b7e787f"
+    },
+    {
+      "slug": "long-eaton-sawley",
+      "id": "8df48f37-4795-4cc0-9653-b4b98fa49d33",
+      "found": "2026-12-14T15:13:36.204",
+      "needsSha256": "acb4d783c04ef0ab170724dff60e59fb5d54ad2620c18e6cf14e31ed746d64c0",
+      "excessSha256": "2eea0982b6728cf65f12e55d4bcafd0818b3b4b18da2db8b0008d3c6c0c43d00"
+    },
+    {
+      "slug": "lancing-sompting-churches",
+      "id": "5b28907c-4683-43b2-b0f8-8c328b228202",
+      "found": "2026-12-14T15:13:05.845",
+      "needsSha256": "0696f5759a171cdc4a7c46b008deb992257e77aad17682728a05806b0f03e35f",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "daventry",
+      "id": "cc1018e6-32b7-44d2-b7e7-2f5bba3990f4",
+      "found": "2026-12-14T15:10:04.699",
+      "needsSha256": "6bef85b85510ad22fbf673a2d282f082becbda7577dfb6ef46fd463be4859eec",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "chichester-district",
+      "id": "ea225a29-ae4c-4bf0-b22d-8d33e85f3e47",
+      "found": "2026-12-14T15:07:52.347",
+      "needsSha256": "66abc3f6fe243af616efc3e0f9fc369253107cf4fa9898cc929caeb14c76aa54",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "bradford-north",
+      "id": "a55edf3b-a169-4a4c-8957-39d6f0c2864f",
+      "found": "2026-12-14T15:07:23.455",
+      "needsSha256": "857e86f0b4185f0b156468cad800a046c39d71a83a974ef1bc901543cf76e3ec",
+      "excessSha256": "64d7a664aad67d40d13358e91269c33bb6757d9a2e2778570ef7c2955ce9ae8e"
+    }
+  ],
+  "previous": [
+    {
+      "slug": "rutherglen-cambuslang",
+      "id": "19e70026-29e4-4169-b673-4b632ca2be3c",
+      "found": "2026-12-23T15:07:52.835",
+      "needsSha256": "c5ad9b329aba137e6d9f529511b5705ac6c0dcb8d1177db8e338abccd91632ef",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "rugby",
+      "id": "0661f764-ec68-4fdc-be32-a955619e5e66",
+      "found": "2026-12-23T15:07:41.884",
+      "needsSha256": "8f21f4cd35ef66bcdd7471ca271ec8bafff8ff377d1e8b5f33e5150921416e18",
+      "excessSha256": "f87be34c0bab31d38359b07791ba81721e33cef316790b5bdf90267e029d6ce8"
+    },
+    {
+      "slug": "newtownabbey",
+      "id": "75e0d200-2943-41c7-83fd-779ec217374a",
+      "found": "2026-12-23T15:07:12.768",
+      "needsSha256": "0855ae51f8d4192e1794165d41992671b2086039392a054ed6fbf48a30bd1a68",
+      "excessSha256": "83cc1fc25d0f23d47aedea99420c2b8be63f6b42dfbd7b510c4529bfd6f14c46"
+    },
+    {
+      "slug": "chiltern",
+      "id": "f4359255-1e29-4914-a32b-3a56d0115a88",
+      "found": "2026-12-23T15:06:25.643",
+      "needsSha256": "b1e399fc79733f0bf568083224f54d106fee13f2bd17022bd017941c08a7389d",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "lambeth-croydon",
+      "id": "3b21ee6c-7296-4214-91e0-11d5a949b5f8",
+      "found": "2026-12-23T15:06:04.687",
+      "needsSha256": "2abc660a9676ddc91e77cb1285b5db60263153327a42d91ae06b33aafbe92687",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "dunstable",
+      "id": "8aadb3e0-aef2-4d0f-a3e7-c2bada8156db",
+      "found": "2026-12-23T15:04:35.078",
+      "needsSha256": "a640b1181d8ab93f82d4b6decaa0997994cfd4efd2dc2478212fc5833050d3aa",
+      "excessSha256": "b6382b5091e89c1c42d0ac1ae302824271130dda48169c03bb6e434ff54c887e"
+    },
+    {
+      "slug": "brentwood",
+      "id": "155a65cb-4078-4bb4-82a5-1f069a8c9a3b",
+      "found": "2026-12-23T15:03:32.779",
+      "needsSha256": "7c132e1b1e164d77d64ad8c07697b8860f4a58d868f41f3cb65e028f092e5a52",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "warwick-district",
+      "id": "79ec3980-3557-4ca4-b01b-868dddaa4c7b",
+      "found": "2026-12-22T15:09:41.897",
+      "needsSha256": "9869598fa142c1fdd7c1c14c0e5556a8e2a6cb89a3c0aefd254dddec09688222",
+      "excessSha256": "5dac7c331c2e99a58dd4d2bd2211aaa8771242e8d5e6c6aef6804df9e440e498"
+    },
+    {
+      "slug": "st-ives-cambridgeshire",
+      "id": "19c0ddef-84bf-4e5b-8d02-8db2c8f24b98",
+      "found": "2026-12-22T15:08:47.608",
+      "needsSha256": "9538f7f87f31ac92f74641efb87ded49f2bdd237d7a0bca9952f0c23fb212f95",
+      "excessSha256": "2c0613532f7dc5a84498a86761fef958b4f9769f8f59774f4417d167528fa108"
+    },
+    {
+      "slug": "redhill",
+      "id": "52adc434-68f5-4c41-bc0f-50bbb9318e4d",
+      "found": "2026-12-22T15:08:13.663",
+      "needsSha256": "fab5e1b90ce929b55f81cf659bf6f6602d6509ca51fd18b41fda25b46675afe7",
+      "excessSha256": "bf23df0ce0597a11f003f4db7a78a6af68cbfc7d54f6aef4931958afad4f0cec"
+    },
+    {
+      "slug": "farnborough",
+      "id": "65d343f0-7d49-449f-be83-173c481aa302",
+      "found": "2026-12-22T15:07:14.160",
+      "needsSha256": "7d832b183c7346b092a05ee7e9b65cd7441bf90fd84a2a4a08b2ef3377ccf473",
+      "excessSha256": "7ed631f28166245d81a3dc0f6b879ccb6094a06cef3ac0aaf7eb86013eb5eb63"
+    },
+    {
+      "slug": "godalming-villages-community-store",
+      "id": "987aa763-8034-4f2f-bbaf-11f2e06db5dd",
+      "found": "2026-12-22T15:07:06.443",
+      "needsSha256": "735fe17e487f134c49df8ac2f71fbdb48f3b66788d350afc425ef3d2d9a560c8",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "market-drayton",
+      "id": "7627c8fc-5528-4c26-9d04-b2eddc9ead52",
+      "found": "2026-12-22T15:06:48.413",
+      "needsSha256": "ea15abdbaf0f583ec59984e8c267279038f6658a99d9cfa323f48dede0a7d88a",
+      "excessSha256": "9da389434f934551fa9a052374a3b45933f10c1b7128d0985b0492cd3b026328"
+    },
+    {
+      "slug": "leeds-north-west",
+      "id": "9cad5487-fa89-4acf-ac43-e1229854d2f0",
+      "found": "2026-12-22T15:06:14.002",
+      "needsSha256": "41097417f11c1bca590fe6ea99a125f96d6ef5168d8ab877fa0ec01e1f9ff76b",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "gloucester",
+      "id": "e259fdcb-f2fb-4f70-ae3d-10540e3d2c94",
+      "found": "2026-12-22T15:05:25.603",
+      "needsSha256": "d7dd8a3df0ed57bdee565e55d523be0f12b86746dc6be76aafc8f8974d35e6b7",
+      "excessSha256": "8366eee2b9a3be4cfcebc7fd5546f61436ea9c64e06762193f0c344e24eb864c"
+    },
+    {
+      "slug": "hertford-ware-district",
+      "id": "571de443-3159-4f28-b19a-0c9c384f7379",
+      "found": "2026-12-22T15:05:23.582",
+      "needsSha256": "3238a0c16c599aec94aaa9aaa8b3deb83718c228b0c9908ce475bb193d026249",
+      "excessSha256": "8d05b28df5f03d44627513aaf07739cf6fb0602a87dc58a80fa75a91859f8102"
+    },
+    {
+      "slug": "hart",
+      "id": "85c77f85-09ae-450e-8532-75bed9906930",
+      "found": "2026-12-22T15:05:16.212",
+      "needsSha256": "c769f35075fed77e83961b8a782828801205f353bdff72dab02ce6127dccffb0",
+      "excessSha256": "dcef474501c71dda6e3f4acec58c875213d959415afc2082f52b8360bb992409"
+    },
+    {
+      "slug": "east-grinstead",
+      "id": "e91ce41e-7c31-40f4-bc67-1fd33731ed50",
+      "found": "2026-12-22T15:04:49.738",
+      "needsSha256": "baa84a24fd6083f5a9c59ea70ce04af4c496685e1f52740026cfb1a0c9529078",
+      "excessSha256": "6d02f6f3118dd063be0e087a7c44ecada36378ce9380d09b5d90de43c77db5f8"
+    },
+    {
+      "slug": "basingstoke",
+      "id": "f8c30e28-7e3a-4dcb-8325-bb7e9d13df01",
+      "found": "2026-12-22T15:03:03.348",
+      "needsSha256": "a507a9b4378ae554fcee3bfc3fdc84c5b6c7e85a0be7e19516f48a174ef9d314",
+      "excessSha256": "77906a3c576af9fd4fb110f21d1b5a92ac47832fbf89a79461c5494015144752"
+    },
+    {
+      "slug": "yeovil",
+      "id": "064fbaee-b1aa-4d40-b768-9f06f974e964",
+      "found": "2026-12-21T15:09:51.297",
+      "needsSha256": "6fdbbc58226c2fb157ddcb3e3ce635982421a10ed996d7600d17935d4bb5c77f",
+      "excessSha256": "3a100f7bb58c7af648211701887de6b7113e0e61470beb9d77c4881c7da81e3f"
+    },
+    {
+      "slug": "north-bristol-south-gloucestershire",
+      "id": "3ef64d2c-71be-4451-93ac-20736eaede37",
+      "found": "2026-12-21T15:06:49.595",
+      "needsSha256": "d31c435f7e2ecef92770d37f7e49e7e367a308b0abaca33e5a4b6760c21a1ca2",
+      "excessSha256": "eaca60ab0a3d4ac87ed71a13111d5f6d4110f4806e3a9002a09840ac4b7e787f"
+    },
+    {
+      "slug": "larne",
+      "id": "e0f6276c-af38-4156-b1c5-301e200cad74",
+      "found": "2026-12-21T15:06:03.951",
+      "needsSha256": "a83d6ee3b7782a4c1ce66981d8e3f73bccbd28ad13cd8e0a60fbb4891d15c067",
+      "excessSha256": "526f80a71b938c8a77287da18743d3fa55f7c9e6cd17adc3fa6e92eeda758c84"
+    },
+    {
+      "slug": "daventry",
+      "id": "c4e4fa3f-51cb-4738-a044-d3c83a279ad8",
+      "found": "2026-12-21T15:04:38.994",
+      "needsSha256": "0cc24f5a85192d5b6cc29d7ba599d29fe0453cb5e89e243c330b25a5954b42da",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "bath-keynsham-somer-valley",
+      "id": "749eb002-039d-44e9-8189-1b3a77bd23bc",
+      "found": "2026-12-21T15:03:12.260",
+      "needsSha256": "89c4476888c643030abd58c5c23511f391445f915f33ac5b4395778c4da3aa88",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "aylesbury",
+      "id": "c9aa81c8-3ebc-4f52-bb9a-a00062563bb7",
+      "found": "2026-12-21T15:02:43.146",
+      "needsSha256": "1694e387aae630b80e8d555e8d52815284fbf8b32065b5dfa25659494df8dca8",
+      "excessSha256": "045e5f9993884361b0fb4b86564fdd45d44d52af4d92331692899c6c57e7b088"
+    },
+    {
+      "slug": "ammanford",
+      "id": "d154687a-c5aa-46d9-ad01-5c405f11083f",
+      "found": "2026-12-21T15:02:07.889",
+      "needsSha256": "55e206eb4ec8404cd2897984a9241a56dfc4ef605be35fde0fb41bd964e3860b",
+      "excessSha256": "7347859e277a4c71a7072bae500107288de28fa796bbf4af2d8d6c6976a06be5"
+    },
+    {
+      "slug": "meon-valley",
+      "id": "2360d8d9-8a58-46c0-afc6-115257456fbc",
+      "found": "2026-12-20T15:06:30.647",
+      "needsSha256": "d0ddbde42fb1527085d223564dfb41477e69806ce33c9de174436dda5c600950",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "towcester",
+      "id": "974e251a-1a89-4b61-9815-694604c35fe0",
+      "found": "2026-12-19T15:08:19.907",
+      "needsSha256": "0a9ba7b0c7202dcc4c194669aed4e1ec9a028b988be2378373c4dc360fa0d68c",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "letchworth",
+      "id": "4773a419-80b3-4f98-b5b1-61701d07b792",
+      "found": "2026-12-19T15:05:32.437",
+      "needsSha256": "242ccbeea71e733c51c0a2776d7da923f64189d57ff59e1bafaa7086646b7327",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "ivybridge-district",
+      "id": "703f6768-36b5-4370-a010-6413ebef6882",
+      "found": "2026-12-19T15:05:11.293",
+      "needsSha256": "28a5a854909fd109aec625a16aa3dbd345a98c32c2c95a675ba512dbaa880aa1",
+      "excessSha256": "7f236517157211316a838f51ea1b3df448eb38332e84a9c059d5fa16706b21c6"
+    },
+    {
+      "slug": "faversham",
+      "id": "bf211e71-d35c-43bb-b6fb-507a73683b95",
+      "found": "2026-12-19T15:04:06.743",
+      "needsSha256": "a602187249a84390c48789ae5ef5eeb076480a39b087bc6d73edc07deeb1992a",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "east-yorkshire",
+      "id": "6fce5f58-4475-4d9f-8211-d34a2eadc505",
+      "found": "2026-12-19T15:03:56.377",
+      "needsSha256": "fd861bdf31d0e81d6ceb82780eba59dc3b27f0c2879c12435c4e544fbc69384d",
+      "excessSha256": "2939e86690c5217ac113e277bcdfb958ae65c6ec6c3010153b42d191968643c9"
+    },
+    {
+      "slug": "motherwell",
+      "id": "c7347f24-68e9-4cd6-a4b6-f9539cd65120",
+      "found": "2026-12-19T14:45:14.810",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "penwortham",
+      "id": "c1ab2b9e-f669-447f-a239-a4e15ac6042e",
+      "found": "2026-12-19T14:35:16.248",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "swansea-eastside",
+      "id": "53f514cc-10a5-472c-8449-53a6e4c33990",
+      "found": "2026-12-19T14:33:53.018",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "redish",
+      "id": "101035d0-fc77-43c5-93cf-ff0c1ee380c9",
+      "found": "2026-12-19T14:33:52.272",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "black-country",
+      "id": "2e2e3538-2fa7-49df-a004-aa5f76297ee5",
+      "found": "2026-12-18T16:15:55.223",
+      "needsSha256": "e31f72b8d73cf3116d1865a244334ec6989c7a083e1f80c1acf93c27a581df6e",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "woking",
+      "id": "28c7cd1e-3f49-4997-9fbe-0e29c6fcf6db",
+      "found": "2026-12-18T15:09:37.970",
+      "needsSha256": "b26c2e856eaccc3557d88bba203f0f12c73fabb18fa79fb89843e3a91b85f3ba",
+      "excessSha256": "396ca5bfd8ec7a60c8ea50fb878da64d57d8443d51a2bb46e178db7678b1ec9b"
+    },
+    {
+      "slug": "manna",
+      "id": "eaba14b1-7895-4669-a8e5-714964f2312a",
+      "found": "2026-12-18T15:06:34.885",
+      "needsSha256": "516f0adcefe9d601b84af6d5a297201eefb64c454853248c753c208dad70908c",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "market-drayton",
+      "id": "b7431ee5-2110-47d8-b58c-1627da223376",
+      "found": "2026-12-18T15:06:29.704",
+      "needsSha256": "705932a968c760f353d349e44428628b5222be877e5888928e6212e6b1849e32",
+      "excessSha256": "9da389434f934551fa9a052374a3b45933f10c1b7128d0985b0492cd3b026328"
+    },
+    {
+      "slug": "jubilee-storehouse",
+      "id": "f9647fa6-16be-4c21-9ac5-6ec5bd25f994",
+      "found": "2026-12-18T15:06:02.512",
+      "needsSha256": "15f201b8ad4189355374e2cdaaa3e37b1234ec2d210d76cee0c827087eb10ca3",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "lancing-sompting-churches",
+      "id": "4d660a5d-fac8-4fe8-abd1-6c2eb535ac17",
+      "found": "2026-12-18T15:05:45.106",
+      "needsSha256": "e6af0fa13c20ff73f1c9b82c0b1cc25b953a1e0cb572a41948c9e923dc93799b",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "bromley-borough",
+      "id": "a830f236-27f8-445d-a0ca-bc94d4c82e3c",
+      "found": "2026-12-18T15:04:26.570",
+      "needsSha256": "8cdc71b072640e41486650b73fffd38105f4587d7632298bbfc0b7db7b6dbbeb",
+      "excessSha256": "b6382b5091e89c1c42d0ac1ae302824271130dda48169c03bb6e434ff54c887e"
+    },
+    {
+      "slug": "crowthorne",
+      "id": "ac5ae511-f33d-4dea-b0e3-dc1d4fb9e296",
+      "found": "2026-12-18T15:04:12.186",
+      "needsSha256": "ca7de777e8be09cd5ed38e0ff40c6f76841e02bf0a7176d8e44ea8e9214db319",
+      "excessSha256": "bfb02918167def5ed8724ae63ca6577a72d6b4b89729d0a17852c0084b58e1fa"
+    },
+    {
+      "slug": "witney-west-oxfordshire",
+      "id": "6ddafd4d-3a01-4af8-b591-5d925af7c745",
+      "found": "2026-12-17T15:09:55.109",
+      "needsSha256": "06e1bbde13b88dbdcafb7024d038318ce7827280e05515ee207d8b9efcebe748",
+      "excessSha256": "1e9cf22d1b4f4564ebf3777e8c9832d3541c2d245057dbef810b40b2281b1181"
+    },
+    {
+      "slug": "wirral",
+      "id": "9db0bd6f-088a-4bc7-b6fa-5e45903f58a9",
+      "found": "2026-12-17T15:09:42.026",
+      "needsSha256": "912bdb641fb321e30e69c2cc9c92eb5e5c9ff425b5406fa46255b8db91a4b7df",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "sutton",
+      "id": "3e629e50-315f-4960-9e80-bb11132b871d",
+      "found": "2026-12-17T15:09:09.479",
+      "needsSha256": "9b0e853d9cefa63985729262212ac31a3f9d2a87364e0ea984eba10fd0ed64af",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "shrewsbury",
+      "id": "5af20e7c-4c75-47fc-bd49-cc8c776f89a4",
+      "found": "2026-12-17T15:08:28.749",
+      "needsSha256": "6e6cf98deb48984b3562b95c808e8d38ff531a5eb0576900f9db0cdcab888bdb",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "north-norfolk",
+      "id": "651182bd-e227-45ae-aafd-e5973109f8fd",
+      "found": "2026-12-17T15:07:12.551",
+      "needsSha256": "95cda8028458e07e53f925764cb5693c962e417d4b622fe510a159b2ea1f44df",
+      "excessSha256": "137e256a19e35b00f320d1d3ce227b080f6a25831e8b370a7b4f06376f945b59"
+    },
+    {
+      "slug": "norwich",
+      "id": "cd53921b-2e55-4848-8895-7cf655843ba3",
+      "found": "2026-12-17T15:07:06.750",
+      "needsSha256": "8da5f55642dc81e4c6ccbaa2e506fa659c02f423365388ebd0056eafecd5b1c5",
+      "excessSha256": "1d745e9d0c86c4ce6e12e21da93d26a2f67ae6304d19adb1b21797d691356eda"
+    },
+    {
+      "slug": "hailsham",
+      "id": "ef582e48-af4b-4a62-8349-bedde16b5d24",
+      "found": "2026-12-17T15:05:29.667",
+      "needsSha256": "6f5f32cbcce7a38dae154c29b4eaf4bdecc4a364e55505c43acabbd982df7f14",
+      "excessSha256": "c60ed07fd27eee448ff227219202cf5f93bc9c54c0b168d3b9f9507537024c43"
+    },
+    {
+      "slug": "hillingdon",
+      "id": "b24b70fb-30d7-4838-884d-5fdb4630b06e",
+      "found": "2026-12-17T15:05:09.411",
+      "needsSha256": "45bb9b0ae67bb63ff0f750838b11562b033a04d29725c51fb3a6af5c54cb288c",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "dover",
+      "id": "57832e5a-8876-4636-8003-fdd6ed92f136",
+      "found": "2026-12-17T15:04:25.146",
+      "needsSha256": "16d8763ed986145963645f931da2ddee89c31544f08f9e4353d004a48ca35d2f",
+      "excessSha256": "e9af871a6dd3fd7761273a22cfce397082db61092cc625ce295b2ad959414451"
+    },
+    {
+      "slug": "dunstable",
+      "id": "ae57c1eb-5f72-457c-9c77-b203ebd04d1d",
+      "found": "2026-12-17T15:04:08.846",
+      "needsSha256": "bc8b462643fb21c337d667f2aa6cec3be27f857b76c8b44ff20bcac5b8a3d310",
+      "excessSha256": "b6382b5091e89c1c42d0ac1ae302824271130dda48169c03bb6e434ff54c887e"
+    },
+    {
+      "slug": "canterbury",
+      "id": "715dd8e3-23e0-490a-b150-381243890d65",
+      "found": "2026-12-17T15:03:30.150",
+      "needsSha256": "2c14ba423b148930a7079bfa22867ba0fe07f74cb9d5140a3075d10a077d6893",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "towcester",
+      "id": "bd8207ed-6b7d-4c79-882a-04af0bd0e5fc",
+      "found": "2026-12-16T15:09:42.164",
+      "needsSha256": "e31dd0a2c7464e56d6e9068183db5908a9c40157a5761dc6eded5fda7e3d9db2",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "waveney",
+      "id": "c288cab6-5740-46bf-9692-89a21bb42ede",
+      "found": "2026-12-16T15:09:33.466",
+      "needsSha256": "ccade8e1500e72d89a156b233937c985691d17ce111b2f1655a0b7e1b310d4c1",
+      "excessSha256": "1e9cf22d1b4f4564ebf3777e8c9832d3541c2d245057dbef810b40b2281b1181"
+    },
+    {
+      "slug": "swindon",
+      "id": "89d507dc-be47-400d-914b-087fc6cd5cf0",
+      "found": "2026-12-16T15:09:01.728",
+      "needsSha256": "cb808d3aeb1e8d98dd6c9550c25e0e367e09e657a49dbb74b374854fa3269bc4",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "sid-valley",
+      "id": "684b8391-f119-4f8b-858c-fe6238cec662",
+      "found": "2026-12-16T15:08:09.676",
+      "needsSha256": "19d07025eb3ded95885f827a5acdc2af51a47d599f6dd38c2e52ecf027425fdb",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "rickmansworth",
+      "id": "421f1325-995c-4d8a-922b-4f064cdd0b7d",
+      "found": "2026-12-16T15:08:07.206",
+      "needsSha256": "fe61599d0b75c24a958dbcabae21b2d4673d38ebed56b64f4424697d765f14db",
+      "excessSha256": "2eea0982b6728cf65f12e55d4bcafd0818b3b4b18da2db8b0008d3c6c0c43d00"
+    },
+    {
+      "slug": "rugby",
+      "id": "25941f03-5702-46d8-ad28-05fbe4e7c22b",
+      "found": "2026-12-16T15:08:03.464",
+      "needsSha256": "02bbcb4224e172969e64e0fe4afc1819fdfe1463b14787e5f22b40118ff40294",
+      "excessSha256": "f87be34c0bab31d38359b07791ba81721e33cef316790b5bdf90267e029d6ce8"
+    },
+    {
+      "slug": "rea-valley",
+      "id": "de36addc-9bd9-4f17-b2b3-654601a5299b",
+      "found": "2026-12-16T15:07:40.961",
+      "needsSha256": "63feba96d14bd814dc359cb6eec65a516d9d531a32df730ffe1f474559c71768",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "nuneaton",
+      "id": "682a79d1-8ac3-4274-8f92-6bbb8dc1d203",
+      "found": "2026-12-16T15:07:28.538",
+      "needsSha256": "33b5acc06b6cc1df39010a8afe6554ccd4235f7b762cb59ab5852204554feec6",
+      "excessSha256": "ce415888c5d6368dcc12e1af3fcd5f87ead0c58edd32bf36c2efc48fd4e2744c"
+    },
+    {
+      "slug": "hits",
+      "id": "0df06ed8-863a-4e75-9b79-ef92e996a265",
+      "found": "2026-12-16T15:05:48.706",
+      "needsSha256": "3591b86d62aee47c4627766d4653e0ff048b5289db97d48d5327f01936d1d480",
+      "excessSha256": "9ed084e4ce1d0907256795d6cb147d06b751a13eab929b93791cd4f38df811a3"
+    },
+    {
+      "slug": "isle-of-wight",
+      "id": "c15c3cbc-3a4f-4a47-82cc-31d7d568b041",
+      "found": "2026-12-16T15:05:45.039",
+      "needsSha256": "e83be15932784f248b0e036a4373a030484dbbc3eaf4b49b716719764ea5fe18",
+      "excessSha256": "9b813bc9bd84e14136fb6ccc59097836a76191262aa1a4b3b13a64f7ee9eaf92"
+    },
+    {
+      "slug": "county-durham",
+      "id": "dee5f2ba-90ba-4d0a-93e9-bff2988c453c",
+      "found": "2026-12-16T15:05:40.679",
+      "needsSha256": "bb7db0442280c12c24a4f8953647156e7eace1cb2a4308b0add4c78c3f0e2c51",
+      "excessSha256": "85ad04bb9e9684e30f547955d6261b2626865fa5b65519d7e0092d0846fb5508"
+    },
+    {
+      "slug": "harrow",
+      "id": "3b0b9412-c4c7-401f-9c05-9e917e0ce177",
+      "found": "2026-12-16T15:05:31.754",
+      "needsSha256": "41d7a3d4b313699cd06e82dd6fe10733d1b5d3d717052c3b3197dc86491c6be8",
+      "excessSha256": "dd2988b70abf71df82c4c2ff2e8db2eb2240810d16e63dd0a51a1528d528f2e5"
+    },
+    {
+      "slug": "epsom-and-ewell",
+      "id": "73e03a6c-cd4b-4809-8879-6f86fd249ab2",
+      "found": "2026-12-16T15:04:40.842",
+      "needsSha256": "810043b8bd6838d1a28906a9c6c69338218a084b02f0844a72e158025dcbad72",
+      "excessSha256": "725288f1d1a0efb044e39e364b18eda59117a63df20e126772914686774ddf85"
+    },
+    {
+      "slug": "basingstoke",
+      "id": "1a1f6ac2-8321-4343-b6f2-2336d5813782",
+      "found": "2026-12-16T15:02:57.653",
+      "needsSha256": "978a040660519afc76bd07c117a11ab7f1525682d826586ca3b06bec7c86fb92",
+      "excessSha256": "77906a3c576af9fd4fb110f21d1b5a92ac47832fbf89a79461c5494015144752"
+    },
+    {
+      "slug": "towcester",
+      "id": "9ed630ce-a4e4-47fe-a40d-986f5072dbdd",
+      "found": "2026-12-15T15:10:02.821",
+      "needsSha256": "61264f335cc501a4a05dba9b8eb92e8af5788723cdee1834971aa95bc49ae50e",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "taff-ely",
+      "id": "0d03aa83-94a2-4675-994d-c4d65e7a0181",
+      "found": "2026-12-15T15:09:38.613",
+      "needsSha256": "afe7a2e80bf74c0f2f96fe3cb4b37be741dbe7600f88b7178f9d06299bf16148",
+      "excessSha256": "032e3349d5fe6c06ad7590709f7ba7d07bc5f9bef6eb98df3d0ca2026bd551a2"
+    },
+    {
+      "slug": "st-neots",
+      "id": "65b608c0-e174-4df7-ae6a-78bb689ee3ce",
+      "found": "2026-12-15T15:09:20.558",
+      "needsSha256": "d79d96c49dbe57e181ee0194a7e1c8d933587837223ef90282e1631de3851bfb",
+      "excessSha256": "373842369cf1dfe8a9c970d538e0f4041661574fab8055d3ce3f27db24fdb65b"
+    },
+    {
+      "slug": "rutherglen-cambuslang",
+      "id": "a5680db3-9baa-4cf6-9bb5-383817a8fc2e",
+      "found": "2026-12-15T15:08:42.111",
+      "needsSha256": "6cdb6b0f3c4f02acf81b112fa2c7fd3059e469246814b7b7ac4fd3ffff017802",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "kirkcaldy",
+      "id": "4a01ff37-d74e-4fda-9b2b-ba28dd080c90",
+      "found": "2026-12-15T15:08:29.466",
+      "needsSha256": "2640ff5dcf3af0fc92f357e9c374a66a7f63d42b85e40c0698a60c0350b2db61",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "ormskirk",
+      "id": "3e6e1341-7d4a-4b45-8d4e-dbd0fa51a741",
+      "found": "2026-12-15T15:07:41.206",
+      "needsSha256": "80b0eedbe6c12b8a4d548b2733fc6f459d26cb231a30423cab641734bf0cdc99",
+      "excessSha256": "9a06fea84299c5f2d03ffb32b20174f0fbdd885cd6a6edf46f895d5d1efb2e95"
+    },
+    {
+      "slug": "norwich",
+      "id": "ab0c8723-1473-446a-aacc-882132008a7a",
+      "found": "2026-12-15T15:07:36.687",
+      "needsSha256": "279766dd1bedc9a844af700473f8bd621c0cf8dea29a7661a1ba29a97f6dd50f",
+      "excessSha256": "1d745e9d0c86c4ce6e12e21da93d26a2f67ae6304d19adb1b21797d691356eda"
+    },
+    {
+      "slug": "newcastle-staffs",
+      "id": "3661a57f-5260-4a7f-9818-21d16b59cea8",
+      "found": "2026-12-15T15:07:35.274",
+      "needsSha256": "a8df7cad2c65bf074a1b1218c7db8fe70ee30667988cdb22a94b3010cfbee9db",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "north-cotswold",
+      "id": "4823a5c0-6818-43b1-abf6-7eb6ad1503d2",
+      "found": "2026-12-15T15:07:26.891",
+      "needsSha256": "82cbeefac1f6ff7062b672efbe4104db18052a3995825eea1c7c06cc8b4db276",
+      "excessSha256": "875df4277220af6bf4cf6cce09417ac977759ba2f709bad9ec6e59d204c9cb0d"
+    },
+    {
+      "slug": "godalming-villages-community-store",
+      "id": "95921ee5-7862-45f4-80ba-fb2c24158bee",
+      "found": "2026-12-15T15:07:21.581",
+      "needsSha256": "bd7cd2ddb8444d8a4685ba72b6c92cd0f560700476280b96905d2e3b691e52ce",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "malvern-hills",
+      "id": "534c617e-d995-4c18-8332-631d209728a0",
+      "found": "2026-12-15T15:07:08.201",
+      "needsSha256": "4d3388d2b9b2ebd2ab3a846fc8dc8f75747ef2cbb51a7017dbe320d7fbccf6c9",
+      "excessSha256": "ddb14d34520cd8cda2cb98e5c9149073f216c1b6bf0320eddc43463d578f2b19"
+    },
+    {
+      "slug": "letchworth",
+      "id": "e46f9644-65f1-43d2-9bee-39770e4af463",
+      "found": "2026-12-15T15:06:48.390",
+      "needsSha256": "6bf9fd141880954184039e4739370f31cb015e0651304417162193b2b1336727",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "dunstable",
+      "id": "1d44a979-49d3-45a8-9427-d634ecb82fb6",
+      "found": "2026-12-15T15:04:38.122",
+      "needsSha256": "11e91313e64c97fc8213db882d37041cb3a150bd06f48f51aad780363c84fbaa",
+      "excessSha256": "b6382b5091e89c1c42d0ac1ae302824271130dda48169c03bb6e434ff54c887e"
+    },
+    {
+      "slug": "jubilee-market-harborough",
+      "id": "e6038f7d-ad78-4ab8-b4af-fb6eea848311",
+      "found": "2026-12-15T10:05:42.882",
+      "needsSha256": "695d4ba9cfdf0a8e64fd045c474f044c25e516824100518816b5b27e1fc28aca",
+      "excessSha256": "b317b1f4b1c59a95a599290c4a1a8ee4ecebd007b2f49f20c9b0b9514cbe64f2"
+    },
+    {
+      "slug": "hart",
+      "id": "d6bda1ab-515e-46ff-86c4-4e6ffc3b22cc",
+      "found": "2026-12-15T07:28:04.449",
+      "needsSha256": "04b09f81c605c2387b606428c61a08bb0fe41aa3aa01e0de5051b05d5be3b73b",
+      "excessSha256": "dcef474501c71dda6e3f4acec58c875213d959415afc2082f52b8360bb992409"
+    },
+    {
+      "slug": "west-cheshire",
+      "id": "d8f2931a-38aa-42c3-bf44-7017ce1b10c9",
+      "found": "2026-12-14T15:20:51.518",
+      "needsSha256": "fbc6a9d0899623a85ac3eeb26e5fc97c1d2435971e73839567b6957fa845e94a",
+      "excessSha256": "807a495608c33d4315d24f493a333180eb9b376d69f8821d1c09953f07bf3b05"
+    },
+    {
+      "slug": "yeovil",
+      "id": "b062d01b-8a75-4462-ae9e-7599d1114cde",
+      "found": "2026-12-14T15:20:07.618",
+      "needsSha256": "6789ecd03b46ee442cd02af6fce1282971c711a607d1091cdbfe815d5ff7cbff",
+      "excessSha256": "3a100f7bb58c7af648211701887de6b7113e0e61470beb9d77c4881c7da81e3f"
+    },
+    {
+      "slug": "st-ives-cambridgeshire",
+      "id": "b37e6907-7050-465d-9998-bba616fb6a6d",
+      "found": "2026-12-14T15:18:50.339",
+      "needsSha256": "5c913f980810f991941b5f4932ce103be0094d697a659ee93bd051e23bcc6674",
+      "excessSha256": "2c0613532f7dc5a84498a86761fef958b4f9769f8f59774f4417d167528fa108"
+    },
+    {
+      "slug": "skipton",
+      "id": "e21cc40c-e768-4df1-b50b-7143c6fd8fe0",
+      "found": "2026-12-14T15:17:05.128",
+      "needsSha256": "6d46a65b0c02473cc21dc3c51e958ece151983b75f3a2d288af4600bd781c68c",
+      "excessSha256": "eff590e124637cf799dc39d28c4c84fb88a8dd9640c111aef9ee467de6c2569f"
+    },
+    {
+      "slug": "dorchester",
+      "id": "d9e6fa2e-0bfe-4edb-a21e-7b1c0cf87a75",
+      "found": "2026-12-14T15:16:35.032",
+      "needsSha256": "fcc3b1708d6eaf9a00a1ec5bb44383e3d067385e1cb93a377e6dd6cc2b4dc3d3",
+      "excessSha256": "2b116a2b2936e285a62c7d3e3cf4348c916f6c956e9c226f0eb61a337a5530fb"
+    },
+    {
+      "slug": "north-bristol-south-gloucestershire",
+      "id": "6a0305bb-010a-4c12-a351-077eb0f83931",
+      "found": "2026-12-14T15:14:28.339",
+      "needsSha256": "58a385494be4c8e5602766cbcdcbe287c0f1ada316adcb0bbd3b1f3fa546494d",
+      "excessSha256": "eaca60ab0a3d4ac87ed71a13111d5f6d4110f4806e3a9002a09840ac4b7e787f"
+    },
+    {
+      "slug": "long-eaton-sawley",
+      "id": "8df48f37-4795-4cc0-9653-b4b98fa49d33",
+      "found": "2026-12-14T15:13:36.204",
+      "needsSha256": "acb4d783c04ef0ab170724dff60e59fb5d54ad2620c18e6cf14e31ed746d64c0",
+      "excessSha256": "2eea0982b6728cf65f12e55d4bcafd0818b3b4b18da2db8b0008d3c6c0c43d00"
+    },
+    {
+      "slug": "lancing-sompting-churches",
+      "id": "5b28907c-4683-43b2-b0f8-8c328b228202",
+      "found": "2026-12-14T15:13:05.845",
+      "needsSha256": "0696f5759a171cdc4a7c46b008deb992257e77aad17682728a05806b0f03e35f",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "daventry",
+      "id": "cc1018e6-32b7-44d2-b7e7-2f5bba3990f4",
+      "found": "2026-12-14T15:10:04.699",
+      "needsSha256": "6bef85b85510ad22fbf673a2d282f082becbda7577dfb6ef46fd463be4859eec",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "chichester-district",
+      "id": "ea225a29-ae4c-4bf0-b22d-8d33e85f3e47",
+      "found": "2026-12-14T15:07:52.347",
+      "needsSha256": "66abc3f6fe243af616efc3e0f9fc369253107cf4fa9898cc929caeb14c76aa54",
+      "excessSha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+    },
+    {
+      "slug": "bradford-north",
+      "id": "a55edf3b-a169-4a4c-8957-39d6f0c2864f",
+      "found": "2026-12-14T15:07:23.455",
+      "needsSha256": "857e86f0b4185f0b156468cad800a046c39d71a83a974ef1bc901543cf76e3ec",
+      "excessSha256": "64d7a664aad67d40d13358e91269c33bb6757d9a2e2778570ef7c2955ce9ae8e"
+    },
+    {
+      "slug": "ammanford",
+      "id": "2db62357-9ca6-42d1-8f36-ce409d31b9d1",
+      "found": "2026-12-14T15:03:33.152",
+      "needsSha256": "016f030c3641465052b4dfdd815197041efc06ff40b63b797f333c26c57cc4c3",
+      "excessSha256": "e1a45cc6817aceecb640631a13701ba4372261b72abd1aed220e3e6606742f85"
+    },
+    {
+      "slug": "craven-vale",
+      "id": "9810f8c1-3e5d-490a-923b-fcc19a920a1a",
+      "found": "2026-12-14T13:39:59.500",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "littleport-independent",
+      "id": "720a6129-18e4-4077-9fa8-a087acd6c9fc",
+      "found": "2026-12-14T13:39:58.356",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "clase",
+      "id": "9d3d1e1e-284f-4094-9944-1cf54ad95677",
+      "found": "2026-12-14T13:38:07.739",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    },
+    {
+      "slug": "burnt-oak-community",
+      "id": "efd2fdf3-798b-46b6-b586-d47465feb369",
+      "found": "2026-12-14T13:38:06.546",
+      "needsSha256": "b764cdc0eab7137467211272fa539f1260d1bf2e71bcf6ff3bdc960f5c16aa14",
+      "excessSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    }
+  ]
+}

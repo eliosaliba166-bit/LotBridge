@@ -1,0 +1,29 @@
+Partner network: http://127.0.0.1:57781/lotbridge
+Caller origin: https://partner.example
+Read: http://127.0.0.1:57781/agent-manifest.json (200)
+Read: http://127.0.0.1:57781/lotbridge.network.json (200)
+Read: http://127.0.0.1:57781/links.json (200)
+Read: http://127.0.0.1:57781/bridge/action-bridge.html (200)
+Read: http://127.0.0.1:57781/runtime/action-bridge.js (200)
+Read: http://127.0.0.1:57781/bridge/agent-manifest.json (200)
+Read: http://127.0.0.1:57781/bridge/bridge-actions.js (200)
+
+What the partner's network can reach. It runs in this site's visitor's browser, on the visitor's key, and its instructions read every request.
+Its bridge loads http://127.0.0.1:57781/bridge/bridge-actions.js. The partner's agents get the reads in it that list this site's origin or "*" in callerOrigins, are in the partner's actions.agentTools, and that each agent lists in its tools. Each runs in a hidden frame on the partner's origin.
+Its front agent's instructions start: "For every allocation question, first call website_answer_question exactly once with the user's complete question in the question field. Use the returned facts and then finish. Do not guess an answer or call other tools for a simple question. If the tool requests clarification, explain that limitatio…"
+It runs on the visitor's model, or else this site's front-agent model, within this site's step limit. Below are the models it names:
+  - allocation_guide (front agent): model neuro-san-mock-browser, max_steps 8
+      website action answer_question, if the partner's bridge shares it with this site
+      partner network http://127.0.0.1:4173/receiver/receiver (asks the visitor first)
+      website action preview_capacity, if the partner's bridge shares it with this site
+  - evidence_reviewer: model neuro-san-mock-browser, max_steps 8
+      website action read_constraints, if the partner's bridge shares it with this site
+  links.json: none
+
+Add to this site:
+  allowed_peers in agent-manifest.json: "http://127.0.0.1:57781"
+  tools of the calling agent: "http://127.0.0.1:57781/lotbridge"
+  link_labels in the .hocon: "http://127.0.0.1:57781/lotbridge": "LotBridge" (suggested; write your own)
+  Tool name the model sees: lotbridge
+
+OK: http://127.0.0.1:57781/lotbridge can be called from https://partner.example.

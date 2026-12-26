@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122823">
+<title>LotBridge — Surplus exchange</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to workspace</a>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><span class="brandmark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 23 20 8l14 15M6 30l14-15 14 15M11 30h18"/></svg></span><span>LotBridge<small>Surplus exchange</small></span></div>
+  <button id="nav-toggle" type="button" aria-controls="workspace-nav" aria-expanded="false">Workspace menu</button>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="workspace-nav" aria-label="Workspace">
+    <button class="nav active" data-view="board"><span data-icon="grid"></span>Allocation board</button>
+    <button class="nav" data-view="evidence"><span data-icon="file"></span>Evidence register</button>
+    <button class="nav" data-view="agents"><span data-icon="network"></span>Agent workbench</button>
+    <a class="nav" href="./parcel.html" target="_blank" rel="noopener"><span data-icon="box"></span>Parcel worksheet ↗</a>
+    <a class="nav" href="./receipts.html" target="_blank" rel="noopener"><span data-icon="file"></span>Receipt reconciliation ↗</a>
+    <a class="nav" href="./pilot.html" target="_blank" rel="noopener"><span data-icon="file"></span>Pilot notebook ↗</a>
+  <a class="nav" href="./study.html" target="_blank" rel="noopener"><span data-icon="file"></span>Paired study ↗</a>
+  </nav>
+  <div class="side-foot"><div class="side-rule"></div><div class="side-caption">NETWORK STATUS</div><div class="side-status"><i></i> Local workspace</div><p>Sample data · No live shipments</p></div>
+</aside>
+<div class="content">
+  <header class="top"><div class="crumb">Workspace <span>/</span> <strong id="crumb">Allocation board</strong></div><div class="top-tag"><i></i> Sandbox</div></header>
+  <main id="main" tabindex="-1"></main>
+</div>
+</div>
+<dialog id="modal" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+<section id="print-sheet" aria-label="Draft pick list" hidden></section>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
+

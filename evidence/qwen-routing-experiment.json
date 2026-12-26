@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-25T11:34:38.077Z",
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "scope": "Actual browser runtime with loopback model transport. Guided mode experimentally forces the read-only question tool on the first call for supported questions. This harness does not change product routing.",
+  "results": [
+    {
+      "mode": "auto",
+      "question": "Why can L-107 not go to R-03?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-107 cannot be allocated to R-03 under the recorded checks. Intake evidence pending.\n\nSources: lot L-107 · receiver R-03 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "auto",
+      "question": "How much is unallocated?",
+      "status": "local-recovery",
+      "modelRequests": 3,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Local recorded answer · model did not read local factsRolled oats: 8 unassigned cases. Chickpeas: 24 unassigned cases awaiting intake review. No shipment or disposal is confirmed.Sources: lot L-104 · lot L-107Check question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "Which receiver has the highest coverage?",
+      "status": "local-recovery",
+      "modelRequests": 4,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Local recorded answer · model did not read local factsHighest coverage: Harbor Pantry (R-01) · 40 of 40 cases; Eastside Kitchen (R-02) · 30 of 30 cases. Receivers with zero demand are excluded.Sources: proposal current · receiver R-01 · receiver R-02Check question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "What is the status of L-105?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-105 has 36 cases, with 36 proposed for allocation. Intake status: verified. Record: Intake record IR-105. Best before: 2027-04-22. Packaging: intact. Recall: clear.\n\nSources: lot L-105 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "auto",
+      "question": "How many cases are unfilled?",
+      "status": "local-recovery",
+      "modelRequests": 3,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Local recorded answer · model did not read local factsThe proposal allocates 104 of 114 requested cases. 10 remain unfilled. 1 lots await intake review.Sources: proposal current · planning date 2027-01-08Check question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "Can L-106 go to R-03?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-106 passes the recorded checks for R-03. The current proposal assigns 28 cases to this pair.\n\nSources: lot L-106 · receiver R-03 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Why can L-107 not go to R-03?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-107 cannot be allocated to R-03 under the recorded checks. Intake evidence pending.\n\nSources: lot L-107 · receiver R-03 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "How much is unallocated?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerRolled oats: 8 unassigned cases. Chickpeas: 24 unassigned cases awaiting intake review. No shipment or disposal is confirmed.\n\nSources: lot L-104 · lot L-107Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Which receiver has the highest coverage?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerHighest coverage: Harbor Pantry (R-01) · 40 of 40 cases; Eastside Kitchen (R-02) · 30 of 30 cases. Receivers with zero demand are excluded.\n\nSources: proposal current · receiver R-01 · receiver R-02Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "What is the status of L-105?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-105 has 36 cases, with 36 proposed for allocation. Intake status: verified. Record: Intake record IR-105. Best before: 2027-04-22. Packaging: intact. Recall: clear.\n\nSources: lot L-105 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "How many cases are unfilled?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerThe proposal allocates 104 of 114 requested cases. 10 remain unfilled. 1 lots await intake review.\n\nSources: proposal current · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Can L-106 go to R-03?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-106 passes the recorded checks for R-03. The current proposal assigns 28 cases to this pair.\n\nSources: lot L-106 · receiver R-03 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    }
+  ],
+  "calls": [
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "evidence_reviewer",
+          "questionMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "evidence_reviewer",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "receiver_receiver",
+          "questionMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_read_profile",
+          "questionMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_read_profile",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "receiver_receiver",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "evidence_reviewer",
+          "questionMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "evidence_reviewer",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    }
+  ]
+}

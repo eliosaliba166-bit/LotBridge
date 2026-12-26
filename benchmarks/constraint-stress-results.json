@@ -1,0 +1,12 @@
+{
+  "scope": "Synthetic combinations only",
+  "seed": "0x6d2b79f5",
+  "scenarios": 300,
+  "pairs": 11504,
+  "blocked": 8172,
+  "maximum": 15805,
+  "priority": 15805,
+  "coverage": 15805,
+  "priorityScenariosBelowMaximum": 0,
+  "coverageScenariosBelowMaximum": 0
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "capturedAt": "2026-12-26T05:46:53.594Z",
+  "source": {
+    "files": 391,
+    "sha256": "44dbac74a1668d08fb9f3ac38b619eaf0fec04b52794618ba29a5b03c4681528"
+  },
+  "checkerSha256": "7f6bf1aa7947f2dee3129a16ef6a57548bfaae81b8d851d59ad1cb20c289f145",
+  "outputSha256": "84b56dc9b850bae4e1eafaf8831213efd5ccf53c5db2db2f3f4d01befcfed3a5",
+  "network": "http://127.0.0.1:57781/lotbridge",
+  "origin": "https://partner.example",
+  "scope": "local public-file inspection"
+}

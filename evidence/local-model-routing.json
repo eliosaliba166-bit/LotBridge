@@ -1,0 +1,53 @@
+{
+  "loadMs": 1644,
+  "results": [
+    {
+      "question": "How many cases are allocated and requested?",
+      "expected": "allocation",
+      "route": "allocation",
+      "correct": true,
+      "output": "{\n  \"route\": \"allocation\"\n}",
+      "elapsedMs": 2419
+    },
+    {
+      "question": "Why is lot L-107 on hold?",
+      "expected": "hold",
+      "route": "allocation",
+      "correct": false,
+      "output": "{\n  \"route\": \"allocation\"\n}",
+      "elapsedMs": 1225
+    },
+    {
+      "question": "Compare coverage bands with priority allocation.",
+      "expected": "coverage",
+      "route": "coverage",
+      "correct": true,
+      "output": "{\n  \"route\": \"coverage\"\n}",
+      "elapsedMs": 879
+    },
+    {
+      "question": "Which constraints block this lot and receiver?",
+      "expected": "constraints",
+      "route": "constraints",
+      "correct": true,
+      "output": "{\n  \"route\": \"constraints\"\n}",
+      "elapsedMs": 893
+    },
+    {
+      "question": "How many cases remain unfilled?",
+      "expected": "allocation",
+      "route": "allocation",
+      "correct": true,
+      "output": "{\n  \"route\": \"allocation\"\n}",
+      "elapsedMs": 966
+    },
+    {
+      "question": "What is the weather tomorrow?",
+      "expected": "other",
+      "route": "coverage",
+      "correct": false,
+      "output": "{\n  \"route\": \"coverage\"\n}",
+      "elapsedMs": 774
+    }
+  ]
+}

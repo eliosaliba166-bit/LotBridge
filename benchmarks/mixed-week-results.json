@@ -1,0 +1,149 @@
+{
+  "scope": "FoodGo quantities aggregated into synthetic lots; all constraints and review statuses simulated",
+  "sourceOrders": 411,
+  "lots": 12,
+  "receivers": [
+    {
+      "id": "S-01",
+      "requested": 105,
+      "priority": 105,
+      "coverage": 105,
+      "baseline": 105
+    },
+    {
+      "id": "S-02",
+      "requested": 105,
+      "priority": 0,
+      "coverage": 0,
+      "baseline": 0
+    },
+    {
+      "id": "S-03",
+      "requested": 115,
+      "priority": 115,
+      "coverage": 81,
+      "baseline": 115
+    },
+    {
+      "id": "S-04",
+      "requested": 90,
+      "priority": 0,
+      "coverage": 0,
+      "baseline": 0
+    },
+    {
+      "id": "S-05",
+      "requested": 100,
+      "priority": 94,
+      "coverage": 70,
+      "baseline": 94
+    },
+    {
+      "id": "S-06",
+      "requested": 110,
+      "priority": 69,
+      "coverage": 69,
+      "baseline": 69
+    },
+    {
+      "id": "S-07",
+      "requested": 95,
+      "priority": 0,
+      "coverage": 58,
+      "baseline": 0
+    },
+    {
+      "id": "S-08",
+      "requested": 85,
+      "priority": 0,
+      "coverage": 0,
+      "baseline": 0
+    }
+  ],
+  "abstractUnits": 854,
+  "requested": 805,
+  "allocated": {
+    "priority": 383,
+    "coverage": 383,
+    "baseline": 383
+  },
+  "verified": {
+    "priority": true,
+    "coverage": true,
+    "baseline": true
+  },
+  "groups": [
+    {
+      "orders": 34,
+      "first": 1,
+      "last": 39,
+      "quantity": 74
+    },
+    {
+      "orders": 34,
+      "first": 40,
+      "last": 75,
+      "quantity": 69
+    },
+    {
+      "orders": 34,
+      "first": 76,
+      "last": 111,
+      "quantity": 68
+    },
+    {
+      "orders": 35,
+      "first": 113,
+      "last": 152,
+      "quantity": 79
+    },
+    {
+      "orders": 34,
+      "first": 153,
+      "last": 191,
+      "quantity": 71
+    },
+    {
+      "orders": 34,
+      "first": 192,
+      "last": 238,
+      "quantity": 74
+    },
+    {
+      "orders": 34,
+      "first": 239,
+      "last": 276,
+      "quantity": 73
+    },
+    {
+      "orders": 35,
+      "first": 277,
+      "last": 325,
+      "quantity": 70
+    },
+    {
+      "orders": 34,
+      "first": 326,
+      "last": 371,
+      "quantity": 70
+    },
+    {
+      "orders": 34,
+      "first": 372,
+      "last": 414,
+      "quantity": 68
+    },
+    {
+      "orders": 34,
+      "first": 415,
+      "last": 456,
+      "quantity": 69
+    },
+    {
+      "orders": 35,
+      "first": 457,
+      "last": 500,
+      "quantity": 69
+    }
+  ]
+}

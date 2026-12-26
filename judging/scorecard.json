@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "criteria": [
+    "technology",
+    "design",
+    "impact",
+    "idea"
+  ],
+  "rubric": "https://cognizant-agenticweb.devpost.com/rules",
+  "lotbridge": {
+    "name": "LotBridge",
+    "stageOne": "unverified",
+    "scores": [
+      8.5,
+      8.25,
+      7.25,
+      7.75
+    ],
+    "evidence": [
+      "docs/REVIEW-CONTRACT.md",
+      "docs/ACCESSIBILITY.md",
+      "docs/SHARED-SITE-CAPACITY.md",
+      "docs/LEBANON-WORKFLOW.md",
+      "docs/OFFICIAL-CHECK.md",
+      "docs/HANDOFF-CROSS-CONTACT.md",
+      "docs/COORDINATOR-REVIEW.md",
+      "docs/FIRST-USE-REVIEW.md",
+      "docs/PAIRED-STUDY.md",
+      "docs/AGENT-CAPACITY.md"
+    ],
+    "limits": [
+      "Local review contract and CLI negative controls pass. The sponsor's current scripted local check returned PASS with one HTTP warning. Ten author-designed Qwen stress questions passed in guided mode, with two exact calls in automatic mode. Three capacity previews passed with guidance and were withheld in automatic mode. Named tool choice is application-directed. Public HTTPS and provider compatibility remain unverified.",
+      "Local viewport measurements and keyboard checks support the revised hierarchy and mobile navigation. The agent moves lower on mobile and has a shortcut. No structured usability study.",
+      "Coordinator-reviewed drafts can preserve a reason and recheck constraints. The example is synthetic. Shared site limits prevent simulated overbooking. No observed operational outcomes, field pilot, or verified community sharing.",
+      "Direct precedents exist and novelty is a subjective judgment."
+    ]
+  },
+  "historical": [
+    {
+      "name": "Symfony AI & MCP 2026",
+      "source": "https://symfony.com/blog/symfony-ai-and-mcp-hackathon-results-and-winners",
+      "projects": [
+        {
+          "name": "SpongeCity AI",
+          "place": 1,
+          "scores": [
+            8.5,
+            8,
+            8,
+            8.5
+          ]
+        },
+        {
+          "name": "Alone-No-More",
+          "place": 2,
+          "scores": [
+            8,
+            7.5,
+            7,
+            7.5
+          ]
+        },
+        {
+          "name": "Draw It If You Can",
+          "place": 3,
+          "scores": [
+            8.5,
+            8.5,
+            6.5,
+            8.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Descope purposeful agent 2025",
+      "source": "https://www.descope.com/blog/post/global-mcp-hackathon-winners",
+      "projects": [
+        {
+          "name": "FutureCommit",
+          "place": 1,
+          "scores": [
+            7.5,
+            8,
+            8,
+            7.5
+          ]
+        },
+        {
+          "name": "Travel AI Planner",
+          "place": 2,
+          "scores": [
+            7.5,
+            8,
+            7,
+            6.5
+          ]
+        },
+        {
+          "name": "Guardian of Mental Wellbeing",
+          "place": 3,
+          "scores": [
+            7.5,
+            7.5,
+            7,
+            7
+          ]
+        }
+      ]
+    }
+  ]
+}

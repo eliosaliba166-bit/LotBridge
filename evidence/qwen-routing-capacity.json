@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-25T19:16:08.489Z",
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "scope": "Three author-designed synthetic capacity requests through the product browser and loopback model transport.",
+  "results": [
+    {
+      "mode": "auto",
+      "question": "Preview receiver R-03 at 10 cases.",
+      "status": "withheld",
+      "modelRequests": 3,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": false,
+      "keyCleared": true,
+      "display": "The model returned without a successful local fact read. Its answer is withheld. Check the question locally or inspect the network settings.Check question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "Preview receiver R-01 at 0 cases.",
+      "status": "withheld",
+      "modelRequests": 3,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": false,
+      "keyCleared": true,
+      "display": "The model returned without a successful local fact read. Its answer is withheld. Check the question locally or inspect the network settings.Check question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "Preview receiver R-02 at 75 cases.",
+      "status": "withheld",
+      "modelRequests": 3,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": false,
+      "keyCleared": true,
+      "display": "The model returned without a successful local fact read. Its answer is withheld. Check the question locally or inspect the network settings.Check question locally"
+    },
+    {
+      "mode": "guided",
+      "question": "Preview receiver R-03 at 10 cases.",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 1,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerHypothetical R-03 demand: 44 to 10 cases. Total proposed: 104 to 80. Receiver changes: Community Shelf (R-03): 34 to 10. The current proposal is unchanged.\n\nSources: receiver R-03 · proposal currentNetwork loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_preview_capacity · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Preview receiver R-01 at 0 cases.",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 1,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerHypothetical R-01 demand: 40 to 0 cases. Total proposed: 104 to 64. Receiver changes: Harbor Pantry (R-01): 40 to 0. The current proposal is unchanged.\n\nSources: receiver R-01 · proposal currentNetwork loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_preview_capacity · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Preview receiver R-02 at 75 cases.",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 1,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerHypothetical R-02 demand: 30 to 75 cases. Total proposed: 104 to 104. Receiver changes: Eastside Kitchen (R-02): 30 to 36; Community Shelf (R-03): 34 to 28. The current proposal is unchanged.\n\nSources: receiver R-02 · proposal currentNetwork loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_preview_capacity · ok\nmodel_call · ok"
+    }
+  ],
+  "calls": [
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "receiver_receiver",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "receiver_receiver",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "receiver_receiver",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "receiver_receiver",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "receiver_receiver",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "receiver_receiver",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_preview_capacity",
+          "questionMatches": false,
+          "capacityMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_preview_capacity",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_preview_capacity",
+          "questionMatches": false,
+          "capacityMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_preview_capacity",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_preview_capacity",
+          "questionMatches": false,
+          "capacityMatches": true
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_preview_capacity",
+      "status": 200,
+      "returnedTools": []
+    }
+  ]
+}

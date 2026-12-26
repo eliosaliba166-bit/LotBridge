@@ -1,0 +1,260 @@
+{
+  "audit": {
+    "schema": "lotbridge-draft/2",
+    "scenario": "Synthetic shelf-stable inventory",
+    "policy": "lotbridge-policy/1",
+    "planningDate": "2027-01-08",
+    "compatibilityRules": "lotbridge-compatibility/6",
+    "sources": [
+      {
+        "id": "L-104",
+        "record": "Intake record IR-104",
+        "evidence": "verified"
+      },
+      {
+        "id": "L-105",
+        "record": "Intake record IR-105",
+        "evidence": "verified"
+      },
+      {
+        "id": "L-106",
+        "record": "Intake record IR-106",
+        "evidence": "verified"
+      },
+      {
+        "id": "L-107",
+        "record": "Awaiting intake review",
+        "evidence": "pending"
+      }
+    ],
+    "receiverProfiles": [
+      {
+        "id": "R-01",
+        "name": "Harbor Pantry",
+        "category": "Grains",
+        "cases": 40,
+        "minDays": 21,
+        "transit": 2,
+        "avoid": [],
+        "priority": 3
+      },
+      {
+        "id": "R-02",
+        "name": "Eastside Kitchen",
+        "category": "Pulses",
+        "cases": 30,
+        "minDays": 30,
+        "transit": 3,
+        "avoid": [],
+        "priority": 2
+      },
+      {
+        "id": "R-03",
+        "name": "Community Shelf",
+        "category": "Any",
+        "cases": 44,
+        "minDays": 14,
+        "transit": 1,
+        "avoid": [
+          "gluten"
+        ],
+        "closedWeekdays": [
+          0
+        ],
+        "priority": 2
+      }
+    ],
+    "peerImports": {},
+    "capacityOverrides": [],
+    "inventory": [
+      {
+        "id": "L-104",
+        "name": "Rolled oats",
+        "category": "Grains",
+        "cases": 48,
+        "expires": "2027-03-12",
+        "evidence": "verified",
+        "packaging": "intact",
+        "recall": "clear",
+        "crossContact": "documented",
+        "crossContactAllergens": [],
+        "source": "Intake record IR-104",
+        "allergens": [
+          "gluten"
+        ]
+      },
+      {
+        "id": "L-105",
+        "name": "Red lentils",
+        "category": "Pulses",
+        "cases": 36,
+        "expires": "2027-04-22",
+        "evidence": "verified",
+        "packaging": "intact",
+        "recall": "clear",
+        "crossContact": "documented",
+        "crossContactAllergens": [],
+        "source": "Intake record IR-105",
+        "allergens": []
+      },
+      {
+        "id": "L-106",
+        "name": "Rice bags",
+        "category": "Grains",
+        "cases": 28,
+        "expires": "2027-02-02",
+        "evidence": "verified",
+        "packaging": "intact",
+        "recall": "clear",
+        "crossContact": "documented",
+        "crossContactAllergens": [],
+        "source": "Intake record IR-106",
+        "allergens": []
+      },
+      {
+        "id": "L-107",
+        "name": "Chickpeas",
+        "category": "Pulses",
+        "cases": 24,
+        "expires": "2027-05-10",
+        "evidence": "pending",
+        "packaging": "intact",
+        "recall": "clear",
+        "crossContact": "documented",
+        "crossContactAllergens": [],
+        "source": "Awaiting intake review",
+        "allergens": []
+      }
+    ],
+    "allocations": [
+      {
+        "lot": "L-104",
+        "need": "R-01",
+        "cases": 40
+      },
+      {
+        "lot": "L-105",
+        "need": "R-02",
+        "cases": 27
+      },
+      {
+        "lot": "L-105",
+        "need": "R-03",
+        "cases": 9
+      },
+      {
+        "lot": "L-106",
+        "need": "R-03",
+        "cases": 28
+      }
+    ],
+    "unfilled": [
+      {
+        "id": "R-01",
+        "cases": 0
+      },
+      {
+        "id": "R-02",
+        "cases": 3
+      },
+      {
+        "id": "R-03",
+        "cases": 7
+      }
+    ],
+    "checks": [
+      {
+        "lot": "L-104",
+        "receiver": "R-01",
+        "blocks": []
+      },
+      {
+        "lot": "L-104",
+        "receiver": "R-02",
+        "blocks": [
+          "Category mismatch"
+        ]
+      },
+      {
+        "lot": "L-104",
+        "receiver": "R-03",
+        "blocks": [
+          "Excluded allergen"
+        ]
+      },
+      {
+        "lot": "L-105",
+        "receiver": "R-01",
+        "blocks": [
+          "Category mismatch"
+        ]
+      },
+      {
+        "lot": "L-105",
+        "receiver": "R-02",
+        "blocks": []
+      },
+      {
+        "lot": "L-105",
+        "receiver": "R-03",
+        "blocks": []
+      },
+      {
+        "lot": "L-106",
+        "receiver": "R-01",
+        "blocks": []
+      },
+      {
+        "lot": "L-106",
+        "receiver": "R-02",
+        "blocks": [
+          "Category mismatch",
+          "Insufficient days on arrival"
+        ]
+      },
+      {
+        "lot": "L-106",
+        "receiver": "R-03",
+        "blocks": []
+      },
+      {
+        "lot": "L-107",
+        "receiver": "R-01",
+        "blocks": [
+          "Intake evidence pending",
+          "Category mismatch"
+        ]
+      },
+      {
+        "lot": "L-107",
+        "receiver": "R-02",
+        "blocks": [
+          "Intake evidence pending"
+        ]
+      },
+      {
+        "lot": "L-107",
+        "receiver": "R-03",
+        "blocks": [
+          "Intake evidence pending"
+        ]
+      }
+    ],
+    "limitations": [
+      "Synthetic records",
+      "Cross-contact declarations are unverified; unknown information blocks receivers with recorded exclusions. Qualified food-safety review is required before release.",
+      "Best-before is a quality date",
+      "No shipment or food safety certification",
+      "Digest does not authenticate the source",
+      "Coordinator adjustments are locally reported. The reviewed draft may allocate fewer cases than the automatic proposal."
+    ],
+    "allocationReview": {
+      "schema": "lotbridge-allocation-review/1",
+      "reason": "site-preference",
+      "reference": "REHEARSAL-01",
+      "baseAllocated": 104,
+      "reviewedAllocated": 104
+    }
+  },
+  "sha256": "5dd0e331454c7f16ca0ca82094b4f526af8e87effacf1dcbfabbde7741a40c18"
+}

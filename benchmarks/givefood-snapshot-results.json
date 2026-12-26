@@ -1,0 +1,19 @@
+{
+  "scope": "Latest observed text per site in two rolling UK snapshots",
+  "currentRows": 100,
+  "previousRows": 100,
+  "currentSites": 81,
+  "previousSites": 82,
+  "matchedSites": 78,
+  "changedText": 2,
+  "unchangedText": 76,
+  "needsChanged": 2,
+  "excessChanged": 0,
+  "noEarlierSite": 3,
+  "ambiguousMatches": 0,
+  "sameObservation": 76,
+  "newerObservation": 2,
+  "olderObservation": 0,
+  "sameTimeConflict": 0,
+  "limits": "Text differences are not verified changes in actual demand. Missing sites are unknown."
+}

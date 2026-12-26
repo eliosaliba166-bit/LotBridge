@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LotBridge · Receipt reconciliation</title><link rel="stylesheet" href="./style.css"></head>
+<body><a class="skip" href="#main">Skip to reconciliation</a><div class="shell">
+<aside class="sidebar"><div class="brand"><span>LotBridge<small>Surplus exchange</small></span></div><div class="nav-label">WORKSPACE</div>
+<nav aria-label="Workspace"><a class="nav" href="./index.html">Allocation workspace</a><a class="nav active" aria-current="page" href="./receipts.html">Receipt reconciliation</a><a class="nav" href="./parcel.html">Parcel worksheet</a><a class="nav" href="./study.html">Paired study</a></nav></aside>
+<div class="content"><header class="top"><div class="crumb">Workspace / <strong>Receipt reconciliation</strong></div><div class="top-tag"><i></i> Local only</div></header>
+<main id="main" tabindex="-1"><div class="hero"><div><div class="eyebrow">OPERATIONS / RECEIPTS</div><h1>Receipt reconciliation</h1><p class="sub">Compare a saved proposal with quantities reported at receipt.</p></div></div>
+<section class="notice-box safety-note"><strong>Reported observations only</strong><p>Use anonymized record IDs. This tool does not authorize shipments, verify deliveries or certify food safety. Files stay in this tab. Download your report before leaving.</p></section>
+<section class="panel section"><h2>1. Open a proposal</h2><p>Export a draft from the allocation workspace, then open its JSON here. The digest and recorded proposal checks are checked locally.</p>
+<label><input id="require-local" type="checkbox" style="width:auto"> Require a current local proposal</label><p class="muted">Use this when receiving an operational handoff. It rejects files declared synthetic or legacy. The declared kind and reviews remain unverified.</p>
+<label class="receipt-label" for="audit-file">Proposal JSON</label><input id="audit-file" type="file" accept=".json,application/json">
+<div class="dialog-actions"><button class="btn" id="receipt-example" type="button">Load synthetic example</button></div>
+<p id="receipt-status" role="status" class="muted"></p></section>
+<section class="panel section" id="receipt-entry" hidden><h2>2. Record reported quantities</h2><p>Leave a quantity blank when no observation is available. Enter zero only when zero was reported. Record a reason for each difference.</p>
+<form id="receipt-form" class="agent-form"><div id="receipt-rows"></div>
+<fieldset><legend>Unexpected receipt</legend><p>Add a pair from the proposal records if a different lot or receiver was reported.</p>
+<label for="extra-lot">Source lot</label><select id="extra-lot"></select><label for="extra-need">Receiver</label><select id="extra-need"></select>
+<button class="btn" id="add-receipt" type="button">Add pair</button></fieldset>
+<label><input id="anonymous" type="checkbox" required style="width:auto"> I have removed personal information from the record IDs.</label>
+<button class="btn primary" type="submit">Calculate reconciliation</button></form>
+<p class="muted">To continue a saved report, select its file after opening the matching proposal.</p>
+<label class="receipt-label" for="report-file">Saved receipt report</label><input id="report-file" type="file" accept=".json,application/json"></section>
+<section class="panel section" id="receipt-result" hidden><h2>3. Reconciliation summary</h2><div id="receipt-summary"></div>
+<div class="dialog-actions"><button class="btn" id="receipt-download" type="button">Download report JSON</button><button class="btn" id="receipt-csv" type="button">Download CSV</button></div></section>
+<section class="panel section" id="disposition-panel" hidden><h2>Reported disposition</h2>
+<p>For each reported receipt, optionally record cases retained, returned or discarded after receipt. Leave the entire row blank if the disposition is unknown. Retained cases are not certified safe.</p>
+<form id="disposition-form" class="agent-form"><div id="disposition-rows"></div><button class="btn primary" type="submit">Review disposition totals</button></form>
+<p id="disposition-status" role="status" class="muted"></p>
+<label class="receipt-label" for="disposition-file">Restore a saved disposition report for this receipt</label><input id="disposition-file" type="file" accept=".json,application/json">
+<div id="disposition-result" hidden><p id="disposition-summary"></p><div class="dialog-actions"><button class="btn" id="disposition-json" type="button">Download disposition JSON</button><button class="btn" id="disposition-csv" type="button">Download disposition CSV</button></div></div></section>
+<section class="panel section" id="suitability-panel" hidden><h2>Optional site suitability follow-up</h2>
+<p>Record anonymous site-reported counts of cases assessed for their intended use. Leave both counts blank if the site has no report. A suitable case has been reported usable for the intended purpose. This does not establish consumption or safety.</p>
+<form id="suitability-form" class="agent-form"><div id="suitability-rows"></div><button class="btn primary" type="submit">Review suitability reports</button></form>
+<p id="suitability-status" role="status" class="muted"></p>
+<label class="receipt-label" for="suitability-file">Restore a matching suitability report</label><input id="suitability-file" type="file" accept=".json,application/json">
+<div id="suitability-result" hidden><p id="suitability-summary"></p><div class="dialog-actions"><button class="btn" id="suitability-json" type="button">Download suitability JSON</button><button class="btn" id="suitability-csv" type="button">Download suitability CSV</button></div></div></section>
+<section class="panel section" id="supplement-panel" hidden><h2>4. Prepare an additional proposal</h2>
+<p>Outstanding cases from the original proposal stay reserved. Close a reported pair only when no further cases are expected on that pair. Enter only stock physically confirmed available for a new proposal.</p>
+<p id="supplement-status" role="status" class="muted"></p>
+<form id="supplement-form" class="agent-form">
+<fieldset><legend>Close reported shortfalls</legend><div id="supplement-closures"></div></fieldset>
+<fieldset><legend>Other outstanding commitments</legend><p>Enter commitments from earlier supplemental drafts or other work. Exclude the original proposal, which is already reserved. Leave blank only when there are none.</p>
+<label for="other-reservations">CSV or tab-separated commitments</label><code>lot_id,receiver_id,cases</code>
+<textarea id="other-reservations" rows="3" maxlength="100000" spellcheck="false"></textarea></fieldset>
+<fieldset><legend>Available stock by lot</legend><div id="supplement-stock"></div></fieldset>
+<label for="supplement-day">New planning date</label><input id="supplement-day" type="date" required>
+<label for="supplement-policy">Allocation policy</label><select id="supplement-policy"><option value="priority">Weighted priority</option><option value="coverage">Coverage bands</option></select>
+<label><input id="supplement-confirm" type="checkbox" required style="width:auto"> I have checked current stock, outstanding commitments, receiver needs and the recorded constraints.</label>
+<button class="btn primary" type="submit">Prepare supplemental draft</button>
+</form>
+<div id="supplement-result" hidden><h3>Additional proposal</h3><div id="supplement-summary"></div>
+<div class="dialog-actions"><button class="btn" id="supplement-json" type="button">Download supplemental JSON</button><button class="btn" id="supplement-csv" type="button">Download supplemental CSV</button></div></div>
+<div id="history-panel" hidden><h3>Review allocation over time</h3>
+<p>Compare the current proposal with earlier requested and received cases. The projection includes outstanding reservations and the supplemental proposal. It does not show completed deliveries.</p>
+<form id="history-form" class="agent-form">
+<label for="history-start">History start</label><input id="history-start" type="date" required>
+<label for="history-end">History end</label><input id="history-end" type="date" required>
+<label for="history-table">CSV or tab-separated history</label>
+<p class="muted">Use one row per receiver with these headers. Enter zeros only for confirmed zero counts.</p>
+<code>receiver_id,requested_cases,received_cases,days_received</code>
+<textarea id="history-table" rows="6" maxlength="100000" required spellcheck="false"></textarea>
+<div class="dialog-actions"><button class="btn" id="history-example" type="button">Load synthetic history</button><button class="btn" id="history-clear" type="button">Clear history</button></div>
+<label><input id="history-confirm" type="checkbox" required style="width:auto"> The case units match, the dates do not overlap the current proposal and the IDs are anonymous.</label>
+<button class="btn primary" type="submit">Review historical coverage</button></form>
+<p id="history-status" role="status" class="muted"></p>
+<div id="history-result" hidden><div id="history-summary"></div>
+<div class="dialog-actions"><button class="btn" id="history-json" type="button">Download history review JSON</button><button class="btn" id="history-csv" type="button">Download history review CSV</button></div></div>
+</div>
+</section>
+</main></div></div><script type="module" src="./receipts-ui.js"></script></body></html>

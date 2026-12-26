@@ -1,0 +1,163 @@
+{
+  "method": "Initial local Chrome viewport, CSS pixels, no interaction",
+  "results": [
+    {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "release": "before",
+      "metrics": {
+        "top": 780,
+        "bottom": 900,
+        "visiblePixels": 120
+      },
+      "agent": {
+        "top": 335,
+        "bottom": 529,
+        "visiblePixels": 194
+      },
+      "proposal": {
+        "top": 953,
+        "bottom": 1421,
+        "visiblePixels": 47
+      },
+      "menu": null,
+      "navOverflow": false,
+      "pageOverflow": false
+    },
+    {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "release": "after",
+      "metrics": {
+        "top": 424,
+        "bottom": 543,
+        "visiblePixels": 120
+      },
+      "agent": {
+        "top": 563,
+        "bottom": 713,
+        "visiblePixels": 150
+      },
+      "proposal": {
+        "top": 818,
+        "bottom": 1286,
+        "visiblePixels": 182
+      },
+      "menu": null,
+      "navOverflow": false,
+      "pageOverflow": false
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "release": "before",
+      "metrics": {
+        "top": 1259,
+        "bottom": 1491,
+        "visiblePixels": 0
+      },
+      "agent": {
+        "top": 536,
+        "bottom": 817,
+        "visiblePixels": 282
+      },
+      "proposal": {
+        "top": 1545,
+        "bottom": 2425,
+        "visiblePixels": 0
+      },
+      "menu": null,
+      "navOverflow": true,
+      "pageOverflow": false
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "release": "after",
+      "metrics": {
+        "top": 604,
+        "bottom": 835,
+        "visiblePixels": 232
+      },
+      "agent": {
+        "top": 855,
+        "bottom": 1127,
+        "visiblePixels": 0
+      },
+      "proposal": {
+        "top": 1339,
+        "bottom": 2219,
+        "visiblePixels": 0
+      },
+      "menu": {
+        "top": 10,
+        "bottom": 54,
+        "visiblePixels": 44
+      },
+      "navOverflow": null,
+      "pageOverflow": false
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "release": "before",
+      "metrics": {
+        "top": 1507,
+        "bottom": 1811,
+        "visiblePixels": 0
+      },
+      "agent": {
+        "top": 555,
+        "bottom": 905,
+        "visiblePixels": 13
+      },
+      "proposal": {
+        "top": 1884,
+        "bottom": 2929,
+        "visiblePixels": 0
+      },
+      "menu": null,
+      "navOverflow": true,
+      "pageOverflow": false
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "release": "after",
+      "metrics": {
+        "top": 643,
+        "bottom": 946,
+        "visiblePixels": 0
+      },
+      "agent": {
+        "top": 966,
+        "bottom": 1285,
+        "visiblePixels": 0
+      },
+      "proposal": {
+        "top": 1616,
+        "bottom": 2661,
+        "visiblePixels": 0
+      },
+      "menu": {
+        "top": 10,
+        "bottom": 54,
+        "visiblePixels": 44
+      },
+      "navOverflow": null,
+      "pageOverflow": false
+    }
+  ]
+}

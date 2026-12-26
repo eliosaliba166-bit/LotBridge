@@ -1,0 +1,45 @@
+{
+  "schema": "lotbridge-scenario/1",
+  "day": "2027-01-08",
+  "lots": [
+    {
+      "id": "LOT-01",
+      "name": "Rice bags",
+      "category": "Grains",
+      "cases": 20,
+      "expires": "2027-04-01",
+      "source": "Record 01",
+      "allergens": [],
+      "packaging": "intact",
+      "recall": "clear",
+      "crossContact": "documented",
+      "crossContactAllergens": []
+    }
+  ],
+  "needs": [
+    {
+      "id": "SITE-01",
+      "name": "Receiving site",
+      "category": "Any",
+      "cases": 15,
+      "minDays": 14,
+      "transit": 1,
+      "avoid": [],
+      "closedWeekdays": [],
+      "priority": 2,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"},
+      "arrivalMinute": 600,
+      "receivingWindows": [
+        {
+          "day": 6,
+          "start": 660,
+          "end": 720
+        },
+        {
+          "day": 1,
+          "start": 540,
+          "end": 660
+        }
+      ]
+    }
+  ]
+}

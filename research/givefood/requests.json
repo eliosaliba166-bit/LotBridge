@@ -1,0 +1,105 @@
+{
+  "source": "Give Food",
+  "repository": "https://github.com/givefood/data",
+  "commit": "f9373ed80d7eb0f1e8ff11d0ab977714bd5d1005",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "selection": "First 12 complete records in pinned needs.json order",
+  "records": [
+    {
+      "id": "1101bec2-6a44-4539-8283-96bc2d4479dd",
+      "found": "2026-12-24T15:07:59.562",
+      "name": "Peace Centre Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/peace-centre/",
+      "needs": "UHT Milk\nCereals\nOil (750ml / 1 litre bottles)\nPasta\nSugar\nRice\nInstant Soups & Noodles\nTea / Coffee\nInstant Pasta & Instant Rice\nPasta Sauces\nCanned Foods (No Chick Peas)\nCurry Sauces\nCereal Bars\nToiletries\nHalal Meat (Contact Us First)\nMixed Vegetables\nPeas/sweet Corn\nCarrots/potatoes\nTuna /Fish\nSoup\nTomatoes\nBeans (Kidney Baked Etc)",
+      "excess": ""
+    },
+    {
+      "id": "1143559e-eba1-4606-8dfb-1249f6e73f5c",
+      "found": "2026-12-24T15:06:56.775",
+      "name": "Grace Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/grace/",
+      "needs": "Tinned Carrots\nTinned Sweetcorn\nTinned Potatoes\nTinned Fruit\nTinned Spaghetti Hoops\nMicrowave Rice\nInstant Mashed Potato\nPasta Sauce",
+      "excess": "Size 1 Nappies\nSoap"
+    },
+    {
+      "id": "a74f7f7f-2572-4173-8846-d10ce2a3f9eb",
+      "found": "2026-12-24T15:05:26.060",
+      "name": "Lancing & Sompting Churches Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/lancing-sompting-churches/",
+      "needs": "Tinned Fish\nTinned Fruit\nTinned Potatoes\nTinned Tomatoes\nTinned Rice Pudding\nVegetables\nBaked Beans\nMeat\nFish\nRice Pudding\nFruit\nSoup\nSugar (500 g)\nTea Bags (80s)\nInstant Coffee\nBiscuits\nCereal\nMashed Potato\nPasta (500g)\nRice (500g)\nRagu\nPasta Sauces\nUHT Milk\nToilet Paper\nNappies\n(Men’s And Women’s) Shower Gel\nShampoo\nDeodorant",
+      "excess": ""
+    },
+    {
+      "id": "e97d92b1-291a-4dda-be0b-f99fe7860681",
+      "found": "2026-12-24T15:03:38.804",
+      "name": "Cardiff Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/cardiff/",
+      "needs": "Adult Toothpaste\nCoffee\nLong-Life Juice\nMayonnaise\nRice Sachets (Microwavable)\nSavoury Snacks\nSponge Puddings\nTinned Carrots\nTinned Fruit\nWashing Powder",
+      "excess": "Baked Beans\nNappies\nPasta\nTinned Soup"
+    },
+    {
+      "id": "a872dbe5-4e4a-4ec3-93e6-f4dfb5069f19",
+      "found": "2026-12-24T15:03:32.289",
+      "name": "Canterbury Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/canterbury/",
+      "needs": "Instant Noodles\nWashing Up Liquid\nDry Cat Food\nPasta Sauces\nPeanut Butter\nJam",
+      "excess": ""
+    },
+    {
+      "id": "19e70026-29e4-4169-b673-4b632ca2be3c",
+      "found": "2026-12-23T15:07:52.835",
+      "name": "Rutherglen & Cambuslang Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/rutherglen-cambuslang/",
+      "needs": "Tinned Tomatoes\nTinned Fruit\nCustard (Tinned)\nTinned Macaroni Cheese\nTinned Beans & Sausage\nSugar\nCereal\nSoup\nBiscuits\nUHT Milk (Full Fat Or Semi)\nDiluting Juice\nJam\nCoffee (Small)\nHousehold Sprays\nWashing Powder\nWashing Up Liquid\nSoap\nMale Deodorants & Razors",
+      "excess": ""
+    },
+    {
+      "id": "0661f764-ec68-4fdc-be32-a955619e5e66",
+      "found": "2026-12-23T15:07:41.884",
+      "name": "Rugby Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/rugby/",
+      "needs": "Washing Up Liquid\nTinned Snack Meals\nSquash (Drink)\nTinned Custard\nTinned Fruit\nGood Strong Carrier Bags",
+      "excess": "Baked Beans\nPasta\nSoup"
+    },
+    {
+      "id": "75e0d200-2943-41c7-83fd-779ec217374a",
+      "found": "2026-12-23T15:07:12.768",
+      "name": "Newtownabbey Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/newtownabbey/",
+      "needs": "Canned Meat\nCanned Potatoes\nCanned Tomatoes\nLong Grain Rice\nUHT Milk",
+      "excess": "Baked Beans\nPasta\nSoup\nBreakfast Cereals"
+    },
+    {
+      "id": "f4359255-1e29-4914-a32b-3a56d0115a88",
+      "found": "2026-12-23T15:06:25.643",
+      "name": "Chiltern Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/chiltern/",
+      "needs": "Cooking Oil\nHand Soap\nInstant Mashed Potato\nPeanut Butter\nTinned Corned Beef\nTinned Macaroni Cheese\nTinned Meat\nTinned Rice Pudding\nTinned Spaghetti Hoops\nToothpaste\nWashing Soap Powder - Small",
+      "excess": ""
+    },
+    {
+      "id": "3b21ee6c-7296-4214-91e0-11d5a949b5f8",
+      "found": "2026-12-23T15:06:04.687",
+      "name": "Lambeth & Croydon Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/lambeth-croydon/",
+      "needs": "Bags For Life\nCooking Oil\nFreezer Bags\nInstant Coffee\nRice\nSanitary Towels\nTinned Custard\nTinned Fish\nTinned Soup\nTinned Tomatoes\nToilet Roll\nWashing Up Liquid",
+      "excess": ""
+    },
+    {
+      "id": "8aadb3e0-aef2-4d0f-a3e7-c2bada8156db",
+      "found": "2026-12-23T15:04:35.078",
+      "name": "Dunstable Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/dunstable/",
+      "needs": "Meat In Sauce (E.G. Meatballs, Stew)\nSolid Meat (E.G. Corned Beef)\nTinned Fruit\nTinned Carrots\nRice Pudding\nLong Life Milk Cartons\nLong Life Fruit Juice\nSweets & Chocolate\nCarrier Bags, New Or Used, But Clean And In Good Condition\nMilk (Long-Life)\nFruit Juice (Long Life)\nPasta Sauces (Jar)\nSoup\nTinned Tomatoes\nTinned Meat Meals (E.G. Chilli Con Carne, Beef Stew, Chicken Curry)\nTinned Solid Meats (E.G. Ham, Corned Beef)\nTinned Fish (E.G. Tuna, Salmon, Mackerel)\nTinned Vegetables\nTinned Potatoes & Instant Mashed Potato\nRice & Pasta\nCereal\nRice Pudding (Tinned)\nTea Bags & Instant Coffee\nJam\nSnack Noodles (Pots/Packets)\nBiscuits & Snack Bars\n500g Bag Of Sugar\nToiletries\nPet Food",
+      "excess": "Pasta\nRice"
+    },
+    {
+      "id": "155a65cb-4078-4bb4-82a5-1f069a8c9a3b",
+      "found": "2026-12-23T15:03:32.779",
+      "name": "Brentwood Foodbank",
+      "source": "https://www.givefood.org.uk/needs/at/brentwood/",
+      "needs": "Biscuits\nCleaning Spray\nHot Tinned Meat\nJam\nMen's Deodorant\nSpreads\nTinned Custard\nTinned Fruit\nTinned Potatoes\nTinned Rice Pudding",
+      "excess": ""
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "source": "FoodGo Test Dataset, Rubinstein 2020, CC BY 4.0",
+  "inputSha256": "f3d5fa34fe4639452ae57769ee82096db5af6fb3a88d3493f8e05a50b7a8f44b",
+  "sourceRows": 500,
+  "nonperishableRows": 411,
+  "scenarioCount": 35,
+  "units": 854,
+  "requested": 945,
+  "proposed": 723,
+  "baseline": 723,
+  "higher": 0,
+  "equal": 35,
+  "lower": 0,
+  "proposedObjective": 16520600,
+  "baselineObjective": 16300600,
+  "objectiveHigher": 12,
+  "objectiveEqual": 23,
+  "objectiveLower": 0,
+  "scenarios": [
+    {
+      "scenario": 1,
+      "sourceOrders": 12,
+      "units": 21,
+      "requested": 27,
+      "proposed": 19,
+      "baseline": 19,
+      "proposedObjective": 458940,
+      "baselineObjective": 448940
+    },
+    {
+      "scenario": 2,
+      "sourceOrders": 12,
+      "units": 28,
+      "requested": 27,
+      "proposed": 19,
+      "baseline": 19,
+      "proposedObjective": 409430,
+      "baselineObjective": 409430
+    },
+    {
+      "scenario": 3,
+      "sourceOrders": 12,
+      "units": 29,
+      "requested": 27,
+      "proposed": 23,
+      "baseline": 23,
+      "proposedObjective": 528660,
+      "baselineObjective": 528660
+    },
+    {
+      "scenario": 4,
+      "sourceOrders": 12,
+      "units": 24,
+      "requested": 27,
+      "proposed": 22,
+      "baseline": 22,
+      "proposedObjective": 518680,
+      "baselineObjective": 498680
+    },
+    {
+      "scenario": 5,
+      "sourceOrders": 12,
+      "units": 25,
+      "requested": 27,
+      "proposed": 22,
+      "baseline": 22,
+      "proposedObjective": 518580,
+      "baselineObjective": 518580
+    },
+    {
+      "scenario": 6,
+      "sourceOrders": 12,
+      "units": 25,
+      "requested": 27,
+      "proposed": 22,
+      "baseline": 22,
+      "proposedObjective": 518820,
+      "baselineObjective": 498820
+    },
+    {
+      "scenario": 7,
+      "sourceOrders": 12,
+      "units": 29,
+      "requested": 27,
+      "proposed": 26,
+      "baseline": 26,
+      "proposedObjective": 548680,
+      "baselineObjective": 548680
+    },
+    {
+      "scenario": 8,
+      "sourceOrders": 12,
+      "units": 19,
+      "requested": 27,
+      "proposed": 18,
+      "baseline": 18,
+      "proposedObjective": 438970,
+      "baselineObjective": 438970
+    },
+    {
+      "scenario": 9,
+      "sourceOrders": 12,
+      "units": 24,
+      "requested": 27,
+      "proposed": 19,
+      "baseline": 19,
+      "proposedObjective": 409020,
+      "baselineObjective": 409020
+    },
+    {
+      "scenario": 10,
+      "sourceOrders": 12,
+      "units": 24,
+      "requested": 27,
+      "proposed": 19,
+      "baseline": 19,
+      "proposedObjective": 458910,
+      "baselineObjective": 458910
+    },
+    {
+      "scenario": 11,
+      "sourceOrders": 12,
+      "units": 29,
+      "requested": 27,
+      "proposed": 27,
+      "baseline": 27,
+      "proposedObjective": 568630,
+      "baselineObjective": 568630
+    },
+    {
+      "scenario": 12,
+      "sourceOrders": 12,
+      "units": 29,
+      "requested": 27,
+      "proposed": 27,
+      "baseline": 27,
+      "proposedObjective": 568570,
+      "baselineObjective": 568570
+    },
+    {
+      "scenario": 13,
+      "sourceOrders": 12,
+      "units": 24,
+      "requested": 27,
+      "proposed": 18,
+      "baseline": 18,
+      "proposedObjective": 439120,
+      "baselineObjective": 439120
+    },
+    {
+      "scenario": 14,
+      "sourceOrders": 12,
+      "units": 27,
+      "requested": 27,
+      "proposed": 21,
+      "baseline": 21,
+      "proposedObjective": 498590,
+      "baselineObjective": 468590
+    },
+    {
+      "scenario": 15,
+      "sourceOrders": 12,
+      "units": 22,
+      "requested": 27,
+      "proposed": 16,
+      "baseline": 16,
+      "proposedObjective": 399100,
+      "baselineObjective": 399100
+    },
+    {
+      "scenario": 16,
+      "sourceOrders": 12,
+      "units": 26,
+      "requested": 27,
+      "proposed": 15,
+      "baseline": 15,
+      "proposedObjective": 338870,
+      "baselineObjective": 338870
+    },
+    {
+      "scenario": 17,
+      "sourceOrders": 12,
+      "units": 28,
+      "requested": 27,
+      "proposed": 27,
+      "baseline": 27,
+      "proposedObjective": 568480,
+      "baselineObjective": 568480
+    },
+    {
+      "scenario": 18,
+      "sourceOrders": 12,
+      "units": 24,
+      "requested": 27,
+      "proposed": 21,
+      "baseline": 21,
+      "proposedObjective": 499010,
+      "baselineObjective": 499010
+    },
+    {
+      "scenario": 19,
+      "sourceOrders": 12,
+      "units": 26,
+      "requested": 27,
+      "proposed": 22,
+      "baseline": 22,
+      "proposedObjective": 518750,
+      "baselineObjective": 498750
+    },
+    {
+      "scenario": 20,
+      "sourceOrders": 12,
+      "units": 28,
+      "requested": 27,
+      "proposed": 27,
+      "baseline": 27,
+      "proposedObjective": 568620,
+      "baselineObjective": 568620
+    },
+    {
+      "scenario": 21,
+      "sourceOrders": 12,
+      "units": 25,
+      "requested": 27,
+      "proposed": 22,
+      "baseline": 22,
+      "proposedObjective": 518760,
+      "baselineObjective": 508760
+    },
+    {
+      "scenario": 22,
+      "sourceOrders": 12,
+      "units": 23,
+      "requested": 27,
+      "proposed": 19,
+      "baseline": 19,
+      "proposedObjective": 458970,
+      "baselineObjective": 458970
+    },
+    {
+      "scenario": 23,
+      "sourceOrders": 12,
+      "units": 23,
+      "requested": 27,
+      "proposed": 19,
+      "baseline": 19,
+      "proposedObjective": 409030,
+      "baselineObjective": 409030
+    },
+    {
+      "scenario": 24,
+      "sourceOrders": 12,
+      "units": 23,
+      "requested": 27,
+      "proposed": 19,
+      "baseline": 19,
+      "proposedObjective": 458780,
+      "baselineObjective": 438780
+    },
+    {
+      "scenario": 25,
+      "sourceOrders": 12,
+      "units": 24,
+      "requested": 27,
+      "proposed": 21,
+      "baseline": 21,
+      "proposedObjective": 498870,
+      "baselineObjective": 468870
+    },
+    {
+      "scenario": 26,
+      "sourceOrders": 12,
+      "units": 28,
+      "requested": 27,
+      "proposed": 21,
+      "baseline": 21,
+      "proposedObjective": 498710,
+      "baselineObjective": 498710
+    },
+    {
+      "scenario": 27,
+      "sourceOrders": 12,
+      "units": 23,
+      "requested": 27,
+      "proposed": 22,
+      "baseline": 22,
+      "proposedObjective": 478910,
+      "baselineObjective": 478910
+    },
+    {
+      "scenario": 28,
+      "sourceOrders": 12,
+      "units": 25,
+      "requested": 27,
+      "proposed": 21,
+      "baseline": 21,
+      "proposedObjective": 488750,
+      "baselineObjective": 488750
+    },
+    {
+      "scenario": 29,
+      "sourceOrders": 12,
+      "units": 23,
+      "requested": 27,
+      "proposed": 21,
+      "baseline": 21,
+      "proposedObjective": 498780,
+      "baselineObjective": 478780
+    },
+    {
+      "scenario": 30,
+      "sourceOrders": 12,
+      "units": 26,
+      "requested": 27,
+      "proposed": 17,
+      "baseline": 17,
+      "proposedObjective": 369100,
+      "baselineObjective": 369100
+    },
+    {
+      "scenario": 31,
+      "sourceOrders": 12,
+      "units": 25,
+      "requested": 27,
+      "proposed": 23,
+      "baseline": 23,
+      "proposedObjective": 528940,
+      "baselineObjective": 508940
+    },
+    {
+      "scenario": 32,
+      "sourceOrders": 12,
+      "units": 20,
+      "requested": 27,
+      "proposed": 19,
+      "baseline": 19,
+      "proposedObjective": 449040,
+      "baselineObjective": 439040
+    },
+    {
+      "scenario": 33,
+      "sourceOrders": 12,
+      "units": 29,
+      "requested": 27,
+      "proposed": 27,
+      "baseline": 27,
+      "proposedObjective": 568510,
+      "baselineObjective": 568510
+    },
+    {
+      "scenario": 34,
+      "sourceOrders": 12,
+      "units": 21,
+      "requested": 27,
+      "proposed": 18,
+      "baseline": 18,
+      "proposedObjective": 439040,
+      "baselineObjective": 429040
+    },
+    {
+      "scenario": 35,
+      "sourceOrders": 3,
+      "units": 5,
+      "requested": 27,
+      "proposed": 4,
+      "baseline": 4,
+      "proposedObjective": 79980,
+      "baselineObjective": 79980
+    }
+  ]
+}

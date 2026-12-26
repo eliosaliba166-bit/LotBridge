@@ -1,0 +1,26 @@
+{
+  "technology": {
+    "estimate": 8.5,
+    "support": ["docs/OFFICIAL-CHECK.md", "docs/AGENT-CAPACITY.md", "docs/REVIEW-CONTRACT.md"],
+    "assessment": "The local checker passes with scripted inference. The separate sponsor partner checker reads the local bridge and manifest. The browser exercises read-only cross-origin actions and the local verifier rejects tested invalid records.",
+    "limits": ["Public HTTPS and organizer acceptance remain unverified.", "Local Qwen needed explicit tool guidance for the capacity cases. Hosted-provider behavior is unverified."]
+  },
+  "design": {
+    "estimate": 8.25,
+    "support": ["docs/FIRST-USE-REVIEW.md", "docs/ACCESSIBILITY.md", "docs/FEEDBACK-RESPONSE.md"],
+    "assessment": "The first-use flow, keyboard behavior and narrow layouts have local checks. Informal comments informed wording and navigation.",
+    "limits": ["Automated accessibility checks do not establish screen-reader usability.", "No structured first-use study has been collected."]
+  },
+  "impact": {
+    "estimate": 7.25,
+    "support": ["docs/SHARED-SITE-CAPACITY.md", "docs/COORDINATOR-REVIEW.md", "docs/PAIRED-STUDY.md", "docs/CASE-WEIGHT-COMPARISON.md", "docs/COMMUNITY-TOOL.md", "docs/LOCAL-GUIDE.md"],
+    "assessment": "The workflow makes constrained proposals and reviewable trade-offs visible. The comparative evidence uses simulated constraints and includes equal-throughput results.",
+    "limits": ["No observed operational outcome, adoption or time saving is established.", "The paired study contains no collected participant results."]
+  },
+  "idea": {
+    "estimate": 7.75,
+    "support": ["docs/PROBLEM-EVIDENCE.md", "docs/TOP-FIVE-GAPS.md", "docs/AGENT-CAPACITY.md", "docs/COMPETITOR-RECHECK.md"],
+    "assessment": "The portable read-only agent interface addresses a specific workflow. Public descriptions of food rescue systems overlap substantially with the proposed coordination features.",
+    "limits": ["Competitor descriptions do not establish complete feature parity or deployed behavior.", "The incremental value over an existing coordinator workflow is unmeasured."]
+  }
+}

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LotBridge · Pilot notebook</title><link rel="stylesheet" href="./style.css"></head>
+<body><a class="skip" href="#main">Skip to notebook</a><div class="shell"><aside class="sidebar"><div class="brand"><span>LotBridge<small>Surplus exchange</small></span></div><div class="nav-label">WORKSPACE</div><nav aria-label="Workspace"><a class="nav" href="./index.html" target="_blank" rel="noopener">Allocation workspace ↗</a><a class="nav active" href="./pilot.html" aria-current="page">Pilot notebook</a></nav></aside><div class="content"><header class="top"><div class="crumb">Workspace / <strong>Pilot notebook</strong></div><div class="top-tag"><i></i> Local only</div></header>
+<main id="main" tabindex="-1"><div class="hero"><div><div class="eyebrow">RESEARCH / PILOT</div><h1>Observation notebook</h1><p class="sub">Record an anonymous, consent-based task attempt. Entries stay in this tab until exported.</p></div></div>
+<section class="panel"><h2>Record an attempt</h2><p class="sub">Use a fresh allocation workspace. Do not enter names, contact details or sensitive information.</p>
+<form id="pilot-form" class="agent-form">
+<label><input type="checkbox" id="consent" required style="width:auto"> The participant agreed to this anonymous observation.</label>
+<label for="task">Task</label><select id="task"><option value="held-lot">Review a held lot</option><option value="blocked-pair">Explain a blocked match</option><option value="receiver">Review a receiver profile</option></select>
+<label for="experience">Prior experience</label><select id="experience"><option value="first">First attempt</option><option value="repeat">Repeat attempt</option><option value="unknown">Unknown</option></select>
+<label for="device">Device</label><select id="device"><option value="desktop">Desktop</option><option value="tablet">Tablet</option><option value="phone">Phone</option><option value="unknown">Unknown</option></select>
+<div class="dialog-actions"><button class="btn primary" id="start" type="button">Start timing</button><button class="btn" id="stop" type="button" disabled>Stop timing</button></div>
+<p id="timer" role="status" class="muted">Ready</p>
+<label for="outcome">Observed outcome</label><select id="outcome"><option value="completed">Completed</option><option value="stopped">Stopped early</option><option value="failed">Could not complete</option></select>
+<label for="coaching">Coaching</label><select id="coaching"><option value="none">None observed</option><option value="some">Some provided</option><option value="unknown">Unknown</option></select>
+<button class="btn primary" id="save" disabled>Save attempt</button></form></section>
+<section class="panel section"><h2>Recorded attempts</h2><p class="sub">These records describe observed tasks only. They do not establish adoption or real-world savings.</p><div id="records" aria-live="polite">No attempts recorded.</div><div class="dialog-actions"><button class="btn" id="export" disabled>Export JSON</button><button class="btn" id="clear" disabled>Clear records</button></div></section></main></div></div><script type="module" src="./pilot.js"></script></body></html>

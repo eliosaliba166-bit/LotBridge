@@ -1,0 +1,743 @@
+{
+  "date": "2026-12-25T19:20:39.396Z",
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "scope": "Actual product browser routing with loopback model transport. Ten author-designed synthetic stress questions compare automatic and guided modes.",
+  "results": [
+    {
+      "mode": "auto",
+      "question": "Is R-03 open on arrival?",
+      "status": "grounded-display",
+      "modelRequests": 4,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerCommunity Shelf arrives on Saturday under this plan; no weekday closure is recorded, and receiving hours are not recorded. Actual opening is unverified.\n\nSources: receiver R-03 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (6 steps)model_call · ok\ntool evidence_reviewer · ok\nmodel_call · ok\ntool website_read_constraints · ok\nmodel_call · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "auto",
+      "question": "Why is L-107 held?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-107 has recorded intake blockers: intake evidence is pending.\n\nSources: lot L-107 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "auto",
+      "question": "Why is Community Shelf unfilled?",
+      "status": "local-recovery",
+      "modelRequests": 3,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Local recorded answer · model did not read local factsCommunity Shelf has 10 unfilled cases. Planned arrival is Saturday. No weekday closure is recorded for that day. Rolled oats: 8 unassigned. Excluded allergen. Chickpeas: 24 unassigned. Intake evidence pending. Compatible stock is also proposed elsewhere. Eastside Kitchen: 30 compatible cases proposed elsewhere.Sources: receiver R-03 · planning date 2027-01-08 · lot L-104 · lot L-105 · lot L-107Check question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "Which receiver has the lowest coverage?",
+      "status": "local-recovery",
+      "modelRequests": 4,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Local recorded answer · model did not read local factsLowest coverage: Community Shelf (R-03) · 34 of 44 cases. Receivers with zero demand are excluded.Sources: proposal current · receiver R-03Check question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "What is the status of L-105?",
+      "status": "grounded-display",
+      "modelRequests": 4,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-105 has 36 cases, with 36 proposed for allocation. Intake status: verified. Record: Intake record IR-105. Best before: 2027-04-22. Packaging: intact. Recall: clear.\n\nSources: lot L-105 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (6 steps)model_call · ok\ntool evidence_reviewer · ok\nmodel_call · ok\ntool website_read_constraints · ok\nmodel_call · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "auto",
+      "question": "Can L-104 go to R-03?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-104 cannot be allocated to R-03 under the recorded checks. Excluded allergen.\n\nSources: lot L-104 · receiver R-03 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "auto",
+      "question": "Compare coverage and priority policies",
+      "status": "local-recovery",
+      "modelRequests": 1,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Local recorded answer · model did not read local factsPriority proposes 104 cases. Coverage bands propose 104. Minimum receiver coverage is 77% and 84% respectively. Coverage bands do not guarantee equal shares.Sources: policy priority · policy coverageCheck question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "Where are the unallocated cases?",
+      "status": "local-recovery",
+      "modelRequests": 4,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Local recorded answer · model did not read local factsRolled oats: 8 unassigned cases. Chickpeas: 24 unassigned cases awaiting intake review. No shipment or disposal is confirmed.Sources: lot L-104 · lot L-107Check question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "How many cases remain unfilled?",
+      "status": "local-recovery",
+      "modelRequests": 4,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Local recorded answer · model did not read local factsThe proposal allocates 104 of 114 requested cases. 10 remain unfilled. 1 lots await intake review.Sources: proposal current · planning date 2027-01-08Check question locally"
+    },
+    {
+      "mode": "auto",
+      "question": "Is R-02 open on arrival?",
+      "status": "grounded-display",
+      "modelRequests": 4,
+      "exactQuestionCalls": 0,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerEastside Kitchen arrives on Monday under this plan; no weekday closure is recorded, and receiving hours are not recorded. Actual opening is unverified.\n\nSources: receiver R-02 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (6 steps)model_call · ok\ntool evidence_reviewer · ok\nmodel_call · ok\ntool website_read_constraints · ok\nmodel_call · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Is R-03 open on arrival?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerCommunity Shelf arrives on Saturday under this plan; no weekday closure is recorded, and receiving hours are not recorded. Actual opening is unverified.\n\nSources: receiver R-03 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Why is L-107 held?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-107 has recorded intake blockers: intake evidence is pending.\n\nSources: lot L-107 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Why is Community Shelf unfilled?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerCommunity Shelf has 10 unfilled cases. Planned arrival is Saturday. No weekday closure is recorded for that day. Rolled oats: 8 unassigned. Excluded allergen. Chickpeas: 24 unassigned. Intake evidence pending. Compatible stock is also proposed elsewhere. Eastside Kitchen: 30 compatible cases proposed elsewhere.\n\nSources: receiver R-03 · planning date 2027-01-08 · lot L-104 · lot L-105 · lot L-107Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Which receiver has the lowest coverage?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerLowest coverage: Community Shelf (R-03) · 34 of 44 cases. Receivers with zero demand are excluded.\n\nSources: proposal current · receiver R-03Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "What is the status of L-105?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-105 has 36 cases, with 36 proposed for allocation. Intake status: verified. Record: Intake record IR-105. Best before: 2027-04-22. Packaging: intact. Recall: clear.\n\nSources: lot L-105 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Can L-104 go to R-03?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerL-104 cannot be allocated to R-03 under the recorded checks. Excluded allergen.\n\nSources: lot L-104 · receiver R-03 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Compare coverage and priority policies",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerPriority proposes 104 cases. Coverage bands propose 104. Minimum receiver coverage is 77% and 84% respectively. Coverage bands do not guarantee equal shares.\n\nSources: policy priority · policy coverageNetwork loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Where are the unallocated cases?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerRolled oats: 8 unassigned cases. Chickpeas: 24 unassigned cases awaiting intake review. No shipment or disposal is confirmed.\n\nSources: lot L-104 · lot L-107Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "How many cases remain unfilled?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerThe proposal allocates 104 of 114 requested cases. 10 remain unfilled. 1 lots await intake review.\n\nSources: proposal current · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    },
+    {
+      "mode": "guided",
+      "question": "Is R-02 open on arrival?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "exactQuestionCalls": 1,
+      "exactCapacityCalls": 0,
+      "matchesCurrentRecords": true,
+      "keyCleared": true,
+      "display": "Live model run · recorded answerEastside Kitchen arrives on Monday under this plan; no weekday closure is recorded, and receiving hours are not recorded. Actual opening is unverified.\n\nSources: receiver R-02 · planning date 2027-01-08Network loaded · 0 validation errorsExecution trace (3 steps)model_call · ok\ntool website_answer_question · ok\nmodel_call · ok"
+    }
+  ],
+  "calls": [
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "evidence_reviewer",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_read_constraints",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_read_constraints",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "evidence_reviewer",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "receiver_receiver",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "receiver_receiver",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "receiver_receiver",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_read_profile",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_read_profile",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "receiver_receiver",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "evidence_reviewer",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_read_constraints",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_read_constraints",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "evidence_reviewer",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "receiver_receiver",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_read_profile",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_read_profile",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "receiver_receiver",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "receiver_receiver",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_read_profile",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_read_profile",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "receiver_receiver",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "evidence_reviewer",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_read_constraints",
+          "questionMatches": false,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "website_read_constraints",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "auto",
+      "guided": false,
+      "lastTool": "evidence_reviewer",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    },
+    {
+      "mode": "guided",
+      "guided": true,
+      "lastTool": null,
+      "status": 200,
+      "returnedTools": [
+        {
+          "name": "website_answer_question",
+          "questionMatches": true,
+          "capacityMatches": false
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "guided": false,
+      "lastTool": "website_answer_question",
+      "status": 200,
+      "returnedTools": []
+    }
+  ]
+}

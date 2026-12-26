@@ -1,0 +1,281 @@
+{
+  "schema": "lotbridge-scenario/1",
+  "day": "2027-01-08",
+  "lots": [
+    {
+      "id": "M-01",
+      "name": "Oat cartons",
+      "category": "Grains",
+      "cases": 74,
+      "expires": "2027-01-16",
+      "source": "FoodGo quantity group 1 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [
+        "gluten"
+      ],
+      "packaging": "intact",
+      "recall": "clear"
+    },
+    {
+      "id": "M-02",
+      "name": "Rice bags",
+      "category": "Grains",
+      "cases": 69,
+      "expires": "2027-01-20",
+      "source": "FoodGo quantity group 2 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [],
+      "packaging": "intact",
+      "recall": "clear"
+    },
+    {
+      "id": "M-03",
+      "name": "Lentil cases",
+      "category": "Pulses",
+      "cases": 68,
+      "expires": "2027-01-24",
+      "source": "FoodGo quantity group 3 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [],
+      "packaging": "intact",
+      "recall": "clear"
+    },
+    {
+      "id": "M-04",
+      "name": "Bean cartons",
+      "category": "Pulses",
+      "cases": 79,
+      "expires": "2027-01-28",
+      "source": "FoodGo quantity group 4 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [],
+      "packaging": "damaged",
+      "recall": "clear"
+    },
+    {
+      "id": "M-05",
+      "name": "Oat sacks",
+      "category": "Grains",
+      "cases": 71,
+      "expires": "2027-01-30",
+      "source": "FoodGo quantity group 5 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [
+        "gluten"
+      ],
+      "packaging": "intact",
+      "recall": "clear"
+    },
+    {
+      "id": "M-06",
+      "name": "Rice cartons",
+      "category": "Grains",
+      "cases": 74,
+      "expires": "2027-02-02",
+      "source": "FoodGo quantity group 6 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [],
+      "packaging": "intact",
+      "recall": "clear"
+    },
+    {
+      "id": "M-07",
+      "name": "Chickpea cases",
+      "category": "Pulses",
+      "cases": 73,
+      "expires": "2027-02-07",
+      "source": "FoodGo quantity group 7 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [],
+      "packaging": "intact",
+      "recall": "clear"
+    },
+    {
+      "id": "M-08",
+      "name": "Bean bags",
+      "category": "Pulses",
+      "cases": 70,
+      "expires": "2027-02-12",
+      "source": "FoodGo quantity group 8 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [],
+      "packaging": "intact",
+      "recall": "held"
+    },
+    {
+      "id": "M-09",
+      "name": "Rice sacks",
+      "category": "Grains",
+      "cases": 70,
+      "expires": "2027-02-17",
+      "source": "FoodGo quantity group 9 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [],
+      "packaging": "unknown",
+      "recall": "clear"
+    },
+    {
+      "id": "M-10",
+      "name": "Lentil bags",
+      "category": "Pulses",
+      "cases": 68,
+      "expires": "2027-02-22",
+      "source": "FoodGo quantity group 10 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [],
+      "packaging": "intact",
+      "recall": "clear"
+    },
+    {
+      "id": "M-11",
+      "name": "Oat cases",
+      "category": "Grains",
+      "cases": 69,
+      "expires": "2027-02-27",
+      "source": "FoodGo quantity group 11 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [
+        "gluten"
+      ],
+      "packaging": "intact",
+      "recall": "clear"
+    },
+    {
+      "id": "M-12",
+      "name": "Bean cases",
+      "category": "Pulses",
+      "cases": 69,
+      "expires": "2027-03-09",
+      "source": "FoodGo quantity group 12 · simulated record",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "allergens": [],
+      "packaging": "intact",
+      "recall": "unknown"
+    }
+  ],
+  "needs": [
+    {
+      "id": "S-01",
+      "name": "Harbor Pantry",
+      "category": "Grains",
+      "cases": 105,
+      "minDays": 7,
+      "transit": 1,
+      "avoid": [],
+      "closedWeekdays": [
+        0
+      ],
+      "priority": 3,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"}
+    },
+    {
+      "id": "S-02",
+      "name": "Eastside Kitchen",
+      "category": "Pulses",
+      "cases": 105,
+      "minDays": 10,
+      "transit": 2,
+      "avoid": [],
+      "closedWeekdays": [
+        6,
+        0
+      ],
+      "priority": 2,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"}
+    },
+    {
+      "id": "S-03",
+      "name": "Community Shelf",
+      "category": "Any",
+      "cases": 115,
+      "minDays": 14,
+      "transit": 1,
+      "avoid": [
+        "gluten"
+      ],
+      "closedWeekdays": [
+        0
+      ],
+      "priority": 3,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"}
+    },
+    {
+      "id": "S-04",
+      "name": "North Hub",
+      "category": "Grains",
+      "cases": 90,
+      "minDays": 18,
+      "transit": 3,
+      "avoid": [],
+      "closedWeekdays": [
+        1
+      ],
+      "priority": 2,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"}
+    },
+    {
+      "id": "S-05",
+      "name": "West Pantry",
+      "category": "Pulses",
+      "cases": 100,
+      "minDays": 21,
+      "transit": 2,
+      "avoid": [
+        "soy"
+      ],
+      "closedWeekdays": [],
+      "priority": 2,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"}
+    },
+    {
+      "id": "S-06",
+      "name": "South Kitchen",
+      "category": "Any",
+      "cases": 110,
+      "minDays": 25,
+      "transit": 4,
+      "avoid": [],
+      "closedWeekdays": [
+        5,
+        6
+      ],
+      "priority": 1,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"}
+    },
+    {
+      "id": "S-07",
+      "name": "Hill Centre",
+      "category": "Any",
+      "cases": 95,
+      "minDays": 8,
+      "transit": 1,
+      "avoid": [
+        "gluten"
+      ],
+      "closedWeekdays": [
+        2
+      ],
+      "priority": 2,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"}
+    },
+    {
+      "id": "S-08",
+      "name": "Mobile Pantry",
+      "category": "Grains",
+      "cases": 85,
+      "minDays": 12,
+      "transit": 2,
+      "avoid": [],
+      "closedWeekdays": [
+        0,
+        6
+      ],
+      "priority": 1,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"}
+    }
+  ]
+}

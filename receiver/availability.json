@@ -1,0 +1,13 @@
+{
+  "id": "R-03",
+  "name": "Community Shelf",
+  "category": "Any",
+  "cases": 44,
+  "minDays": 14,
+  "transit": 1,
+  "avoid": [
+    "gluten"
+  ],
+  "closedWeekdays": [0],
+  "priority": 2
+}

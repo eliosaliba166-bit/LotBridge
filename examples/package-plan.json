@@ -1,0 +1,10 @@
+{
+  "schema": "lotbridge-package-plan/1",
+  "source": "synthetic",
+  "target": "10",
+  "items": [
+    {"name": "Rice", "perKg": "3", "stockKg": "24", "packageKg": "1"},
+    {"name": "Lentils", "perKg": "3", "stockKg": "15", "packageKg": "0.5"},
+    {"name": "Oil by weight", "perKg": "1.84", "stockKg": "14.72", "packageKg": "0.92"}
+  ]
+}

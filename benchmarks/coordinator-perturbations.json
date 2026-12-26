@@ -1,0 +1,38 @@
+{
+  "kind": "synthetic perturbation audit",
+  "summaries": [
+    {
+      "name": "default",
+      "mode": "priority",
+      "checked": 180,
+      "accepted": 15,
+      "rejected": 165,
+      "disagreements": []
+    },
+    {
+      "name": "default",
+      "mode": "coverage",
+      "checked": 180,
+      "accepted": 18,
+      "rejected": 162,
+      "disagreements": []
+    },
+    {
+      "name": "shared-site",
+      "mode": "priority",
+      "checked": 66,
+      "accepted": 11,
+      "rejected": 55,
+      "disagreements": []
+    },
+    {
+      "name": "shared-site",
+      "mode": "coverage",
+      "checked": 72,
+      "accepted": 13,
+      "rejected": 59,
+      "disagreements": []
+    }
+  ],
+  "limitation": "This checks recorded feasibility of constructed edits. It does not measure operator decisions or outcomes."
+}

@@ -1,0 +1,292 @@
+{
+  "scope": "FoodGo test order quantities with simulated site limits, identities and compatibility",
+  "scenarios": 35,
+  "overbookedWithoutLimit": 32,
+  "overbookedWithLimit": 0,
+  "excessWithoutLimit": 152,
+  "excessWithLimit": 0,
+  "allocatedWithoutLimit": 723,
+  "allocatedWithLimit": 624,
+  "rows": [
+    {
+      "scenario": 1,
+      "ignoredAllocated": 19,
+      "ignoredExcess": 6,
+      "limitedAllocated": 17,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 2,
+      "ignoredAllocated": 19,
+      "ignoredExcess": 5,
+      "limitedAllocated": 14,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 3,
+      "ignoredAllocated": 23,
+      "ignoredExcess": 4,
+      "limitedAllocated": 21,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 4,
+      "ignoredAllocated": 22,
+      "ignoredExcess": 3,
+      "limitedAllocated": 20,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 5,
+      "ignoredAllocated": 22,
+      "ignoredExcess": 6,
+      "limitedAllocated": 18,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 6,
+      "ignoredAllocated": 22,
+      "ignoredExcess": 5,
+      "limitedAllocated": 20,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 7,
+      "ignoredAllocated": 26,
+      "ignoredExcess": 7,
+      "limitedAllocated": 19,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 8,
+      "ignoredAllocated": 18,
+      "ignoredExcess": 2,
+      "limitedAllocated": 18,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 9,
+      "ignoredAllocated": 19,
+      "ignoredExcess": 6,
+      "limitedAllocated": 13,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 10,
+      "ignoredAllocated": 19,
+      "ignoredExcess": 3,
+      "limitedAllocated": 18,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 11,
+      "ignoredAllocated": 27,
+      "ignoredExcess": 7,
+      "limitedAllocated": 20,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 12,
+      "ignoredAllocated": 27,
+      "ignoredExcess": 5,
+      "limitedAllocated": 22,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 13,
+      "ignoredAllocated": 18,
+      "ignoredExcess": 5,
+      "limitedAllocated": 17,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 14,
+      "ignoredAllocated": 21,
+      "ignoredExcess": 5,
+      "limitedAllocated": 19,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 15,
+      "ignoredAllocated": 16,
+      "ignoredExcess": 3,
+      "limitedAllocated": 16,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 16,
+      "ignoredAllocated": 15,
+      "ignoredExcess": 0,
+      "limitedAllocated": 15,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 17,
+      "ignoredAllocated": 27,
+      "ignoredExcess": 9,
+      "limitedAllocated": 18,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 18,
+      "ignoredAllocated": 21,
+      "ignoredExcess": 4,
+      "limitedAllocated": 20,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 19,
+      "ignoredAllocated": 22,
+      "ignoredExcess": 4,
+      "limitedAllocated": 19,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 20,
+      "ignoredAllocated": 27,
+      "ignoredExcess": 6,
+      "limitedAllocated": 21,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 21,
+      "ignoredAllocated": 22,
+      "ignoredExcess": 6,
+      "limitedAllocated": 19,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 22,
+      "ignoredAllocated": 19,
+      "ignoredExcess": 5,
+      "limitedAllocated": 18,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 23,
+      "ignoredAllocated": 19,
+      "ignoredExcess": 4,
+      "limitedAllocated": 15,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 24,
+      "ignoredAllocated": 19,
+      "ignoredExcess": 3,
+      "limitedAllocated": 19,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 25,
+      "ignoredAllocated": 21,
+      "ignoredExcess": 6,
+      "limitedAllocated": 17,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 26,
+      "ignoredAllocated": 21,
+      "ignoredExcess": 5,
+      "limitedAllocated": 19,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 27,
+      "ignoredAllocated": 22,
+      "ignoredExcess": 1,
+      "limitedAllocated": 21,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 28,
+      "ignoredAllocated": 21,
+      "ignoredExcess": 1,
+      "limitedAllocated": 20,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 29,
+      "ignoredAllocated": 21,
+      "ignoredExcess": 6,
+      "limitedAllocated": 18,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 30,
+      "ignoredAllocated": 17,
+      "ignoredExcess": 3,
+      "limitedAllocated": 14,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 31,
+      "ignoredAllocated": 23,
+      "ignoredExcess": 4,
+      "limitedAllocated": 19,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 32,
+      "ignoredAllocated": 19,
+      "ignoredExcess": 0,
+      "limitedAllocated": 19,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 33,
+      "ignoredAllocated": 27,
+      "ignoredExcess": 8,
+      "limitedAllocated": 19,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 34,
+      "ignoredAllocated": 18,
+      "ignoredExcess": 5,
+      "limitedAllocated": 18,
+      "limitedExcess": 0,
+      "verified": true
+    },
+    {
+      "scenario": 35,
+      "ignoredAllocated": 4,
+      "ignoredExcess": 0,
+      "limitedAllocated": 4,
+      "limitedExcess": 0,
+      "verified": true
+    }
+  ]
+}

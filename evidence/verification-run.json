@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "capturedAt": "2026-12-26T05:48:29.975Z",
+  "source": {
+    "files": 391,
+    "sha256": "44dbac74a1668d08fb9f3ac38b619eaf0fec04b52794618ba29a5b03c4681528"
+  },
+  "unit": {
+    "total": 229,
+    "sha256": "5097c9963e7774ae68d5c646812b22fbf16139bd068dc5e2c87d6c7a865da492"
+  },
+  "checker": {
+    "sha256": "d1bbde2aae4458ab31fea4999749c1cb54c01ef8a4d169cb92b019d509219cb1",
+    "entrypointSha256": "0211f66ed71f5febf5d0c182b5d0412cd04ca7fadf4acd75b3943c446ecb956d",
+    "mode": "local-site, scripted-only"
+  }
+}

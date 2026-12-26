@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-24T21:11:42.442Z",
+  "scope": "Single-turn actual LlmClient and site tool schemas; not full network or real-world outcomes",
+  "model": "SmolLM2-135M-Instruct Q4_K_M",
+  "total": 10,
+  "nameMatches": 0,
+  "strictMatches": 0,
+  "results": [
+    {
+      "question": "Show the current board.",
+      "expected": "website_read_board",
+      "expectedArgs": null,
+      "calls": [],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 1080
+    },
+    {
+      "question": "List every recorded lot and receiver.",
+      "expected": "website_read_board",
+      "expectedArgs": null,
+      "calls": [],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 903
+    },
+    {
+      "question": "Read all compatibility constraints and their reasons.",
+      "expected": "website_read_constraints",
+      "expectedArgs": null,
+      "calls": [],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 889
+    },
+    {
+      "question": "Show the full compatibility matrix.",
+      "expected": "website_read_constraints",
+      "expectedArgs": null,
+      "calls": [],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 897
+    },
+    {
+      "question": "Check whether lot L-107 can go to receiver R-03.",
+      "expected": "website_check_pair",
+      "expectedArgs": {
+        "lot": "L-107",
+        "need": "R-03"
+      },
+      "calls": [],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 233
+    },
+    {
+      "question": "Check the pair L-101 and R-02.",
+      "expected": "website_check_pair",
+      "expectedArgs": {
+        "lot": "L-101",
+        "need": "R-02"
+      },
+      "calls": [],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 408
+    },
+    {
+      "question": "Why can L-107 not go to R-03?",
+      "expected": "website_answer_question",
+      "expectedArgs": {
+        "question": "Why can L-107 not go to R-03?"
+      },
+      "calls": [],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 934
+    },
+    {
+      "question": "How much is unallocated?",
+      "expected": "website_answer_question",
+      "expectedArgs": {
+        "question": "How much is unallocated?"
+      },
+      "calls": [],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 890
+    },
+    {
+      "question": "Which receiver has the highest coverage?",
+      "expected": "website_answer_question",
+      "expectedArgs": {
+        "question": "Which receiver has the highest coverage?"
+      },
+      "calls": [],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 335
+    },
+    {
+      "question": "Explain the recorded reason for the held lot.",
+      "expected": "website_answer_question",
+      "expectedArgs": {
+        "question": "Explain the recorded reason for the held lot."
+      },
+      "calls": [],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 906
+    }
+  ]
+}

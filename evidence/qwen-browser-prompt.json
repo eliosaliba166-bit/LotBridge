@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-25T10:25:33.488Z",
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "scope": "Actual browser runtime with loopback model transport. Grounded display does not prove correctness of every model step.",
+  "results": [
+    {
+      "question": "Why can L-107 not go to R-03?",
+      "status": "grounded-display",
+      "modelRequests": 2,
+      "keyCleared": true
+    },
+    {
+      "question": "How much is unallocated?",
+      "status": "withheld",
+      "modelRequests": 3,
+      "keyCleared": true
+    },
+    {
+      "question": "Which receiver has the highest coverage?",
+      "status": "withheld",
+      "modelRequests": 4,
+      "keyCleared": true
+    }
+  ],
+  "calls": [
+    {
+      "lastTool": null,
+      "status": 200
+    },
+    {
+      "lastTool": "website_answer_question",
+      "status": 200
+    },
+    {
+      "lastTool": null,
+      "status": 200
+    },
+    {
+      "lastTool": null,
+      "status": 200
+    },
+    {
+      "lastTool": "evidence_reviewer",
+      "status": 200
+    },
+    {
+      "lastTool": null,
+      "status": 200
+    },
+    {
+      "lastTool": null,
+      "status": 200
+    },
+    {
+      "lastTool": "website_read_profile",
+      "status": 200
+    },
+    {
+      "lastTool": "receiver_receiver",
+      "status": 200
+    }
+  ]
+}

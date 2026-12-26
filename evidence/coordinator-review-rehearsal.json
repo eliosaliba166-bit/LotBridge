@@ -1,0 +1,42 @@
+{
+  "kind": "synthetic rehearsal",
+  "baseAllocated": 104,
+  "reviewedAllocated": 104,
+  "changes": [
+    {
+      "lot": "L-105",
+      "need": "R-02",
+      "before": 30,
+      "after": 27
+    },
+    {
+      "lot": "L-105",
+      "need": "R-03",
+      "before": 6,
+      "after": 9
+    }
+  ],
+  "receivers": [
+    {
+      "id": "R-01",
+      "name": "Harbor Pantry",
+      "before": 40,
+      "after": 40
+    },
+    {
+      "id": "R-02",
+      "name": "Eastside Kitchen",
+      "before": 30,
+      "after": 27
+    },
+    {
+      "id": "R-03",
+      "name": "Community Shelf",
+      "before": 34,
+      "after": 37
+    }
+  ],
+  "checksPassed": true,
+  "sha256": "5dd0e331454c7f16ca0ca82094b4f526af8e87effacf1dcbfabbde7741a40c18",
+  "limitation": "Illustrative adjustment only. No coordinator or delivery was observed."
+}

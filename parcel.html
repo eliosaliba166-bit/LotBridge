@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LotBridge · Parcel worksheet</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<a class="skip" href="#main">Skip to worksheet</a>
+<div class="shell">
+ <aside class="sidebar"><div class="brand"><span>LotBridge<small>Surplus exchange</small></span></div>
+ <div class="nav-label">WORKSPACE</div><nav aria-label="Workspace"><a class="nav" href="./index.html">Allocation workspace</a>
+ <a class="nav active" href="./parcel.html" aria-current="page">Parcel worksheet</a>
+ <a class="nav" href="./pilot.html">Pilot notebook</a><a class="nav" href="./study.html">Paired study</a></nav></aside>
+ <div class="content"><header class="top"><div class="crumb">Workspace / <strong>Parcel worksheet</strong></div><div class="top-tag"><i></i> Local only</div></header>
+ <main id="main" tabindex="-1">
+ <div class="hero"><div><div class="eyebrow">PLANNING / PARCELS</div><h1>Parcel worksheet</h1><p class="sub">Check which staple limits the number of complete parcels and what stock is missing for a target.</p></div></div>
+ <section class="notice-box safety-note"><strong>Planning estimate only</strong><p>Enter usable stock in kilograms after your own review. This worksheet does not verify safety, nutritional adequacy, deliveries or eligibility. It does not convert cases to kilograms.</p></section>
+ <p><a href="#donation-timing">Go to the optional donation timing comparison</a></p>
+ <section class="panel section"><h2>Reference and inputs</h2><p>The starting recipe uses the WFP Lebanon B2 base parcel. The separately distributed rice top-up is excluded. Edit the recipe to match your own approved requirements.</p>
+ <p><a href="https://help.wfp.org/lebanon/docs/overall-information" target="_blank" rel="noopener noreferrer">WFP Lebanon parcel reference ↗</a></p>
+ <p><a href="https://daleel-madani.org/sites/default/files/calls_documents/food_parcel_tender_winterization_2024_tender_irl_-_t2024_-_019_extension_2.pdf" target="_blank" rel="noopener noreferrer">Islamic Relief Lebanon 2024 tender specification ↗</a></p>
+ <div class="dialog-actions"><button class="btn" id="example" type="button">Load synthetic stock example</button><button class="btn" id="reference" type="button">Restore WFP recipe</button><button class="btn" id="irl-reference" type="button">Load 2024 mass-only reference</button></div>
+ <p id="recipe-note" class="muted">WFP B2 base reference. Enter your own usable stock.</p>
+ <p id="input-note" class="muted" role="status">Stock is blank until you enter it. Data stays in this tab.</p>
+ <form id="parcel-form" class="agent-form">
+ <label for="target">Target number of parcels</label><input id="target" type="number" min="1" max="100000" step="1" required value="10">
+ <div id="parcel-rows"></div>
+ <div class="dialog-actions"><button class="btn" id="add-item" type="button">Add item</button><button class="btn primary" type="submit">Calculate shortages</button></div>
+ </form></section>
+ <section class="panel section" id="parcel-result" tabindex="-1" hidden aria-labelledby="result-heading"><h2 id="result-heading">Calculated shortages</h2><div id="result-content"></div>
+ <div class="dialog-actions"><button class="btn" id="download" type="button">Download worksheet CSV</button></div>
+ <p class="muted">Capacity assumes all recorded stock is usable and divisible by weight. Packaging, other restrictions and distribution are unchecked.</p></section>
+ <section class="panel section" id="package-section" hidden aria-labelledby="package-heading">
+ <h2 id="package-heading">Plan with whole packages</h2>
+ <p>Enter the weight of one sealed package for each item. This plan puts whole packages in each parcel, rounding up when needed. It shows extra weight and excludes partial packages.</p>
+ <form id="package-form" class="agent-form"><div id="package-inputs"></div>
+ <div class="dialog-actions"><button class="btn" id="package-example" type="button">Fill synthetic package sizes</button><button class="btn primary" type="submit">Calculate pick list</button></div></form>
+ <p id="package-status" role="status" class="muted"></p>
+ <div id="package-result" hidden><div id="package-content"></div><div class="dialog-actions"><button class="btn" id="package-download" type="button">Download pick list CSV</button><button class="btn" id="package-print" type="button">Print draft pick list</button></div></div>
+ <p class="muted">Draft only. Check actual package labels, availability, handling and safety through your own procedures. Extra weight can make this plan less efficient than a divisible-stock estimate.</p>
+ </section>
+ <section class="panel section" id="donation-timing" aria-labelledby="timing-heading">
+ <h2 id="timing-heading">Donation timing comparison</h2>
+ <p>Compare planned donor transfer and beneficiary handoff dates with the published timing reference in Lebanon’s Law 183 of 2020, when a qualified local reviewer has established that the pathway applies.</p>
+ <p><a href="https://faolex.fao.org/docs/pdf/leb237087.pdf" target="_blank" rel="noopener noreferrer">Read the published law, Article 3 (Arabic) ↗</a></p>
+ <p class="notice-box"><strong>Reference only.</strong> Check current law and applicability with a qualified local adviser. This comparison does not approve a donation, verify safety or change the allocation board. Calendar-month arithmetic uses the last day of a shorter month.</p>
+ <form id="timing-form" class="agent-form">
+ <label for="timing-scope">Pathway review</label>
+ <select id="timing-scope" name="scope"><option value="unknown">Applicability unknown</option><option value="applicable">Reviewer confirmed this reference applies</option><option value="other">Different pathway</option></select>
+ <fieldset id="timing-dates" hidden disabled><legend>Planned dates and package label</legend>
+ <label for="timing-type">Printed date type</label><select id="timing-type" name="dateType"><option value="">Choose date type</option><option value="expiry">Expiry date</option><option value="best-before">Best-before date</option></select>
+ <label for="timing-printed">Printed date</label><input id="timing-printed" type="date" name="printed" min="1900-01-01" max="9998-12-31">
+ <label for="timing-transfer">Donor transfer to association</label><input id="timing-transfer" type="date" name="transfer" min="1900-01-01" max="9998-12-31">
+ <label for="timing-handoff">Association handoff to beneficiary</label><input id="timing-handoff" type="date" name="handoff" min="1900-01-01" max="9998-12-31">
+ </fieldset>
+ <div class="dialog-actions"><button class="btn" id="timing-example" type="button">Load synthetic timing example</button><button class="btn primary" type="submit">Compare dates</button></div>
+ <p id="timing-error" role="alert"></p>
+ </form>
+ <div id="timing-result" tabindex="-1" hidden aria-labelledby="timing-result-heading"><h3 id="timing-result-heading">Timing comparison result</h3><div id="timing-content"></div><button class="btn" type="button" id="timing-download">Download comparison notes</button></div>
+ </section>
+ </main></div></div><script type="module" src="./parcel-ui.js"></script>
+ <script type="module" src="./donation-timing-ui.js"></script>
+ <section id="print-sheet" hidden aria-label="Draft package pick list"></section>
+</body></html>

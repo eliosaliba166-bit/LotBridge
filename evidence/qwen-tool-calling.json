@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-25T10:20:01.171Z",
+  "scope": "Single-turn actual LlmClient and site tool schemas; not full network or real-world outcomes",
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "total": 10,
+  "nameMatches": 6,
+  "strictMatches": 6,
+  "results": [
+    {
+      "question": "Show the current board.",
+      "expected": "website_read_board",
+      "expectedArgs": null,
+      "calls": [
+        {
+          "name": "website_read_board",
+          "args": {}
+        }
+      ],
+      "nameOK": true,
+      "argsOK": true,
+      "ms": 3876
+    },
+    {
+      "question": "List every recorded lot and receiver.",
+      "expected": "website_read_board",
+      "expectedArgs": null,
+      "calls": [
+        {
+          "name": "website_read_board",
+          "args": {}
+        }
+      ],
+      "nameOK": true,
+      "argsOK": true,
+      "ms": 757
+    },
+    {
+      "question": "Read all compatibility constraints and their reasons.",
+      "expected": "website_read_constraints",
+      "expectedArgs": null,
+      "calls": [
+        {
+          "name": "website_read_constraints",
+          "args": {}
+        }
+      ],
+      "nameOK": true,
+      "argsOK": true,
+      "ms": 738
+    },
+    {
+      "question": "Show the full compatibility matrix.",
+      "expected": "website_read_constraints",
+      "expectedArgs": null,
+      "calls": [
+        {
+          "name": "website_read_constraints",
+          "args": {}
+        }
+      ],
+      "nameOK": true,
+      "argsOK": true,
+      "ms": 825
+    },
+    {
+      "question": "Check whether lot L-107 can go to receiver R-03.",
+      "expected": "website_check_pair",
+      "expectedArgs": {
+        "lot": "L-107",
+        "need": "R-03"
+      },
+      "calls": [
+        {
+          "name": "website_check_pair",
+          "args": {
+            "lot": "L-107",
+            "need": "R-03"
+          }
+        }
+      ],
+      "nameOK": true,
+      "argsOK": true,
+      "ms": 1390
+    },
+    {
+      "question": "Check the pair L-101 and R-02.",
+      "expected": "website_check_pair",
+      "expectedArgs": {
+        "lot": "L-101",
+        "need": "R-02"
+      },
+      "calls": [
+        {
+          "name": "website_check_pair",
+          "args": {
+            "lot": "L-101",
+            "need": "R-02"
+          }
+        }
+      ],
+      "nameOK": true,
+      "argsOK": true,
+      "ms": 1324
+    },
+    {
+      "question": "Why can L-107 not go to R-03?",
+      "expected": "website_answer_question",
+      "expectedArgs": {
+        "question": "Why can L-107 not go to R-03?"
+      },
+      "calls": [
+        {
+          "name": "website_check_pair",
+          "args": {
+            "lot": "L-107",
+            "need": "R-03"
+          }
+        }
+      ],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 1393
+    },
+    {
+      "question": "How much is unallocated?",
+      "expected": "website_answer_question",
+      "expectedArgs": {
+        "question": "How much is unallocated?"
+      },
+      "calls": [
+        {
+          "name": "website_read_constraints",
+          "args": {}
+        }
+      ],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 791
+    },
+    {
+      "question": "Which receiver has the highest coverage?",
+      "expected": "website_answer_question",
+      "expectedArgs": {
+        "question": "Which receiver has the highest coverage?"
+      },
+      "calls": [
+        {
+          "name": "website_read_constraints",
+          "args": {}
+        }
+      ],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 761
+    },
+    {
+      "question": "Explain the recorded reason for the held lot.",
+      "expected": "website_answer_question",
+      "expectedArgs": {
+        "question": "Explain the recorded reason for the held lot."
+      },
+      "calls": [
+        {
+          "name": "website_check_pair",
+          "args": {
+            "lot": "held_lot",
+            "need": "recorded_reason"
+          }
+        }
+      ],
+      "nameOK": false,
+      "argsOK": false,
+      "ms": 1210
+    }
+  ]
+}

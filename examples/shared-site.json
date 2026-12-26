@@ -1,0 +1,13 @@
+{
+  "schema": "lotbridge-scenario/1",
+  "day": "2027-01-08",
+  "lots": [
+    {"id":"L-RICE","name":"Rice cases","category":"Grains","itemCode":"rice","cases":15,"expires":"2027-05-01","source":"Synthetic intake A","allergens":[],"packaging":"intact","recall":"clear","crossContact":"documented","crossContactAllergens":[]},
+    {"id":"L-BEANS","name":"Bean cases","category":"Pulses","itemCode":"beans","cases":15,"expires":"2027-05-08","source":"Synthetic intake B","allergens":[],"packaging":"intact","recall":"clear","crossContact":"documented","crossContactAllergens":[]}
+  ],
+  "needs": [
+    {"id":"R-RICE","name":"Harbor · rice","category":"Grains","acceptedItems":["rice"],"cases":10,"minDays":14,"transit":1,"avoid":[],"closedWeekdays":[],"priority":3,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"},"siteId":"HARBOR","siteCapacity":12},
+    {"id":"R-BEANS","name":"Harbor · beans","category":"Pulses","acceptedItems":["beans"],"cases":10,"minDays":14,"transit":1,"avoid":[],"closedWeekdays":[],"priority":2,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"},"siteId":"HARBOR","siteCapacity":12},
+    {"id":"R-OTHER","name":"Hill · beans","category":"Pulses","acceptedItems":["beans"],"cases":8,"minDays":14,"transit":1,"avoid":[],"closedWeekdays":[],"priority":2,"requestWindow":{"confirmedOn":"2027-01-08","reviewBy":"2027-01-31"}}
+  ]
+}

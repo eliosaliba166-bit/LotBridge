@@ -1,0 +1,503 @@
+{
+  "scope": "FoodGo test quantities with simulated constraints; all 24 receiver orders per scenario",
+  "scenarios": 35,
+  "orderSensitive": 22,
+  "proposalAboveAll": 0,
+  "proposalMatchesBest": 35,
+  "proposalBelowBest": 0,
+  "proposalBelowWorst": 0,
+  "displayedTotal": 723,
+  "proposalTotal": 723,
+  "rows": [
+    {
+      "scenario": 1,
+      "proposal": 19,
+      "proposalWeighted": 46,
+      "displayed": 19,
+      "baselineRange": [
+        19,
+        19
+      ],
+      "weightedRange": [
+        33,
+        45
+      ]
+    },
+    {
+      "scenario": 2,
+      "proposal": 19,
+      "proposalWeighted": 41,
+      "displayed": 19,
+      "baselineRange": [
+        19,
+        19
+      ],
+      "weightedRange": [
+        41,
+        41
+      ]
+    },
+    {
+      "scenario": 3,
+      "proposal": 23,
+      "proposalWeighted": 53,
+      "displayed": 23,
+      "baselineRange": [
+        22,
+        23
+      ],
+      "weightedRange": [
+        42,
+        53
+      ]
+    },
+    {
+      "scenario": 4,
+      "proposal": 22,
+      "proposalWeighted": 52,
+      "displayed": 22,
+      "baselineRange": [
+        20,
+        22
+      ],
+      "weightedRange": [
+        42,
+        52
+      ]
+    },
+    {
+      "scenario": 5,
+      "proposal": 22,
+      "proposalWeighted": 52,
+      "displayed": 22,
+      "baselineRange": [
+        21,
+        22
+      ],
+      "weightedRange": [
+        42,
+        52
+      ]
+    },
+    {
+      "scenario": 6,
+      "proposal": 22,
+      "proposalWeighted": 52,
+      "displayed": 22,
+      "baselineRange": [
+        20,
+        22
+      ],
+      "weightedRange": [
+        42,
+        50
+      ]
+    },
+    {
+      "scenario": 7,
+      "proposal": 26,
+      "proposalWeighted": 55,
+      "displayed": 26,
+      "baselineRange": [
+        22,
+        26
+      ],
+      "weightedRange": [
+        47,
+        55
+      ]
+    },
+    {
+      "scenario": 8,
+      "proposal": 18,
+      "proposalWeighted": 44,
+      "displayed": 18,
+      "baselineRange": [
+        18,
+        18
+      ],
+      "weightedRange": [
+        33,
+        44
+      ]
+    },
+    {
+      "scenario": 9,
+      "proposal": 19,
+      "proposalWeighted": 41,
+      "displayed": 19,
+      "baselineRange": [
+        16,
+        19
+      ],
+      "weightedRange": [
+        35,
+        41
+      ]
+    },
+    {
+      "scenario": 10,
+      "proposal": 19,
+      "proposalWeighted": 46,
+      "displayed": 19,
+      "baselineRange": [
+        19,
+        19
+      ],
+      "weightedRange": [
+        38,
+        46
+      ]
+    },
+    {
+      "scenario": 11,
+      "proposal": 27,
+      "proposalWeighted": 57,
+      "displayed": 27,
+      "baselineRange": [
+        23,
+        27
+      ],
+      "weightedRange": [
+        49,
+        57
+      ]
+    },
+    {
+      "scenario": 12,
+      "proposal": 27,
+      "proposalWeighted": 57,
+      "displayed": 27,
+      "baselineRange": [
+        23,
+        27
+      ],
+      "weightedRange": [
+        49,
+        57
+      ]
+    },
+    {
+      "scenario": 13,
+      "proposal": 18,
+      "proposalWeighted": 44,
+      "displayed": 18,
+      "baselineRange": [
+        18,
+        18
+      ],
+      "weightedRange": [
+        31,
+        44
+      ]
+    },
+    {
+      "scenario": 14,
+      "proposal": 21,
+      "proposalWeighted": 50,
+      "displayed": 21,
+      "baselineRange": [
+        18,
+        21
+      ],
+      "weightedRange": [
+        39,
+        49
+      ]
+    },
+    {
+      "scenario": 15,
+      "proposal": 16,
+      "proposalWeighted": 40,
+      "displayed": 16,
+      "baselineRange": [
+        16,
+        16
+      ],
+      "weightedRange": [
+        27,
+        40
+      ]
+    },
+    {
+      "scenario": 16,
+      "proposal": 15,
+      "proposalWeighted": 34,
+      "displayed": 15,
+      "baselineRange": [
+        15,
+        15
+      ],
+      "weightedRange": [
+        32,
+        34
+      ]
+    },
+    {
+      "scenario": 17,
+      "proposal": 27,
+      "proposalWeighted": 57,
+      "displayed": 27,
+      "baselineRange": [
+        23,
+        27
+      ],
+      "weightedRange": [
+        49,
+        57
+      ]
+    },
+    {
+      "scenario": 18,
+      "proposal": 21,
+      "proposalWeighted": 50,
+      "displayed": 21,
+      "baselineRange": [
+        21,
+        21
+      ],
+      "weightedRange": [
+        40,
+        50
+      ]
+    },
+    {
+      "scenario": 19,
+      "proposal": 22,
+      "proposalWeighted": 52,
+      "displayed": 22,
+      "baselineRange": [
+        21,
+        22
+      ],
+      "weightedRange": [
+        42,
+        52
+      ]
+    },
+    {
+      "scenario": 20,
+      "proposal": 27,
+      "proposalWeighted": 57,
+      "displayed": 27,
+      "baselineRange": [
+        24,
+        27
+      ],
+      "weightedRange": [
+        48,
+        57
+      ]
+    },
+    {
+      "scenario": 21,
+      "proposal": 22,
+      "proposalWeighted": 52,
+      "displayed": 22,
+      "baselineRange": [
+        21,
+        22
+      ],
+      "weightedRange": [
+        42,
+        52
+      ]
+    },
+    {
+      "scenario": 22,
+      "proposal": 19,
+      "proposalWeighted": 46,
+      "displayed": 19,
+      "baselineRange": [
+        19,
+        19
+      ],
+      "weightedRange": [
+        33,
+        46
+      ]
+    },
+    {
+      "scenario": 23,
+      "proposal": 19,
+      "proposalWeighted": 41,
+      "displayed": 19,
+      "baselineRange": [
+        16,
+        19
+      ],
+      "weightedRange": [
+        35,
+        41
+      ]
+    },
+    {
+      "scenario": 24,
+      "proposal": 19,
+      "proposalWeighted": 46,
+      "displayed": 19,
+      "baselineRange": [
+        17,
+        19
+      ],
+      "weightedRange": [
+        33,
+        44
+      ]
+    },
+    {
+      "scenario": 25,
+      "proposal": 21,
+      "proposalWeighted": 50,
+      "displayed": 21,
+      "baselineRange": [
+        18,
+        21
+      ],
+      "weightedRange": [
+        39,
+        49
+      ]
+    },
+    {
+      "scenario": 26,
+      "proposal": 21,
+      "proposalWeighted": 50,
+      "displayed": 21,
+      "baselineRange": [
+        21,
+        21
+      ],
+      "weightedRange": [
+        39,
+        50
+      ]
+    },
+    {
+      "scenario": 27,
+      "proposal": 22,
+      "proposalWeighted": 48,
+      "displayed": 22,
+      "baselineRange": [
+        20,
+        22
+      ],
+      "weightedRange": [
+        43,
+        48
+      ]
+    },
+    {
+      "scenario": 28,
+      "proposal": 21,
+      "proposalWeighted": 49,
+      "displayed": 21,
+      "baselineRange": [
+        21,
+        21
+      ],
+      "weightedRange": [
+        41,
+        49
+      ]
+    },
+    {
+      "scenario": 29,
+      "proposal": 21,
+      "proposalWeighted": 50,
+      "displayed": 21,
+      "baselineRange": [
+        19,
+        21
+      ],
+      "weightedRange": [
+        33,
+        50
+      ]
+    },
+    {
+      "scenario": 30,
+      "proposal": 17,
+      "proposalWeighted": 37,
+      "displayed": 17,
+      "baselineRange": [
+        15,
+        17
+      ],
+      "weightedRange": [
+        33,
+        37
+      ]
+    },
+    {
+      "scenario": 31,
+      "proposal": 23,
+      "proposalWeighted": 53,
+      "displayed": 23,
+      "baselineRange": [
+        21,
+        23
+      ],
+      "weightedRange": [
+        39,
+        52
+      ]
+    },
+    {
+      "scenario": 32,
+      "proposal": 19,
+      "proposalWeighted": 45,
+      "displayed": 19,
+      "baselineRange": [
+        19,
+        19
+      ],
+      "weightedRange": [
+        37,
+        45
+      ]
+    },
+    {
+      "scenario": 33,
+      "proposal": 27,
+      "proposalWeighted": 57,
+      "displayed": 27,
+      "baselineRange": [
+        24,
+        27
+      ],
+      "weightedRange": [
+        51,
+        57
+      ]
+    },
+    {
+      "scenario": 34,
+      "proposal": 18,
+      "proposalWeighted": 44,
+      "displayed": 18,
+      "baselineRange": [
+        17,
+        18
+      ],
+      "weightedRange": [
+        30,
+        44
+      ]
+    },
+    {
+      "scenario": 35,
+      "proposal": 4,
+      "proposalWeighted": 8,
+      "displayed": 4,
+      "baselineRange": [
+        4,
+        4
+      ],
+      "weightedRange": [
+        8,
+        8
+      ]
+    }
+  ]
+}

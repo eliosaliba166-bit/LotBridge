@@ -1,0 +1,59 @@
+{
+  "brand": "Community Shelf",
+  "networks": [
+    {
+      "name": "receiver",
+      "front_man": "receiver_guide",
+      "hocon": "./receiver.network.json",
+      "description": "Synthetic receiver capacity profile.",
+      "sample_queries": [
+        "What are Community Shelf’s receiving requirements?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "browser://mock",
+    "mock": true,
+    "byok_router": "https://api.openai.com/v1"
+  },
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": []
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "read_profile"
+    ]
+  },
+  "deployment": {
+    "mode": "static"
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "receiver",
+    "front_man": "receiver_guide",
+    "available": false,
+    "reason": "Static browser network; no hosted MCP facade."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "receiver",
+        "front_man": "receiver_guide",
+        "aliases": [
+          "receiver",
+          "receiver_guide"
+        ],
+        "url": "receiver"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  }
+}

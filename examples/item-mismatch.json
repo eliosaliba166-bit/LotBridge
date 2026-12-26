@@ -1,0 +1,39 @@
+{
+  "schema": "lotbridge-scenario/1",
+  "day": "2027-01-08",
+  "lots": [
+    {
+      "id": "LOT-01",
+      "name": "Pasta cartons",
+      "category": "Grains",
+      "cases": 20,
+      "expires": "2027-04-01",
+      "source": "Record 01",
+      "allergens": [],
+      "packaging": "intact",
+      "recall": "clear",
+      "crossContact": "documented",
+      "crossContactAllergens": [],
+      "itemCode": "pasta"
+    }
+  ],
+  "needs": [
+    {
+      "id": "SITE-01",
+      "name": "Receiving site",
+      "category": "Any",
+      "cases": 15,
+      "minDays": 14,
+      "transit": 1,
+      "avoid": [],
+      "closedWeekdays": [
+        0
+      ],
+      "priority": 2,
+      "requestWindow": {"confirmedOn": "2027-01-08", "reviewBy": "2027-01-15"},
+      "acceptedItems": [
+        "rice"
+      ]
+    }
+  ]
+}

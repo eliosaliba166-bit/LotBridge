@@ -1,0 +1,264 @@
+[
+  {
+    "view": "allocation",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "intake comparison",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "intake comparison at 320px",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "coordinator allocation review",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "view": "compatibility dialog",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "view": "evidence",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "view": "policy comparison",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "case weight comparison",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "view": "capacity preview",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "view": "agent workbench",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "mobile workspace menu open",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "mobile allocation board",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "coordinator review at 320px",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "view": "case weight comparison at 320px",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "view": "grounded question",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "scenario import",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "local scenario",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr"
+    ]
+  },
+  {
+    "view": "local guide at 320px",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "shared site capacity",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr"
+    ]
+  },
+  {
+    "view": "site exchange after local import",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr"
+    ]
+  },
+  {
+    "view": "site displacement preview",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "spreadsheet intake",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "local intake attestation",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "weight conversion",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "incomplete report worklist",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "pilot notebook",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "paired study setup",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "paired study analysis",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "parcel worksheet at 320px",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "whole-package plan at 320px",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "donation timing at 320px",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "receipt reconciliation at 320px",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "supplemental proposal at 320px",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  },
+  {
+    "view": "history review at 320px",
+    "version": "4.10.3",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ]
+  }
+]

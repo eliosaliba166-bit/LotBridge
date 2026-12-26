@@ -1,0 +1,468 @@
+{
+  "scope": "FoodGo test quantities with simulated constraints; no observed outcomes",
+  "scenarios": 35,
+  "priorityAllocated": 723,
+  "coverageAllocated": 723,
+  "priorityWeighted": 1656,
+  "coverageWeighted": 1543,
+  "minimumCoverageHigher": 22,
+  "minimumCoverageEqual": 13,
+  "minimumCoverageLower": 0,
+  "rows": [
+    {
+      "scenario": 1,
+      "priority": {
+        "allocated": 19,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 46
+      },
+      "coverage": {
+        "allocated": 19,
+        "minimumCoverage": 0.6,
+        "priorityWeightedCases": 41
+      }
+    },
+    {
+      "scenario": 2,
+      "priority": {
+        "allocated": 19,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 41
+      },
+      "coverage": {
+        "allocated": 19,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 41
+      }
+    },
+    {
+      "scenario": 3,
+      "priority": {
+        "allocated": 23,
+        "minimumCoverage": 0.2,
+        "priorityWeightedCases": 53
+      },
+      "coverage": {
+        "allocated": 23,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 48
+      }
+    },
+    {
+      "scenario": 4,
+      "priority": {
+        "allocated": 22,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 52
+      },
+      "coverage": {
+        "allocated": 22,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 47
+      }
+    },
+    {
+      "scenario": 5,
+      "priority": {
+        "allocated": 22,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 52
+      },
+      "coverage": {
+        "allocated": 22,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 47
+      }
+    },
+    {
+      "scenario": 6,
+      "priority": {
+        "allocated": 22,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 52
+      },
+      "coverage": {
+        "allocated": 22,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 47
+      }
+    },
+    {
+      "scenario": 7,
+      "priority": {
+        "allocated": 26,
+        "minimumCoverage": 0.8333333333333334,
+        "priorityWeightedCases": 55
+      },
+      "coverage": {
+        "allocated": 26,
+        "minimumCoverage": 0.8333333333333334,
+        "priorityWeightedCases": 55
+      }
+    },
+    {
+      "scenario": 8,
+      "priority": {
+        "allocated": 18,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 44
+      },
+      "coverage": {
+        "allocated": 18,
+        "minimumCoverage": 0.6,
+        "priorityWeightedCases": 39
+      }
+    },
+    {
+      "scenario": 9,
+      "priority": {
+        "allocated": 19,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 41
+      },
+      "coverage": {
+        "allocated": 19,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 41
+      }
+    },
+    {
+      "scenario": 10,
+      "priority": {
+        "allocated": 19,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 46
+      },
+      "coverage": {
+        "allocated": 19,
+        "minimumCoverage": 0.5,
+        "priorityWeightedCases": 41
+      }
+    },
+    {
+      "scenario": 11,
+      "priority": {
+        "allocated": 27,
+        "minimumCoverage": 1,
+        "priorityWeightedCases": 57
+      },
+      "coverage": {
+        "allocated": 27,
+        "minimumCoverage": 1,
+        "priorityWeightedCases": 57
+      }
+    },
+    {
+      "scenario": 12,
+      "priority": {
+        "allocated": 27,
+        "minimumCoverage": 1,
+        "priorityWeightedCases": 57
+      },
+      "coverage": {
+        "allocated": 27,
+        "minimumCoverage": 1,
+        "priorityWeightedCases": 57
+      }
+    },
+    {
+      "scenario": 13,
+      "priority": {
+        "allocated": 18,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 44
+      },
+      "coverage": {
+        "allocated": 18,
+        "minimumCoverage": 0.6,
+        "priorityWeightedCases": 39
+      }
+    },
+    {
+      "scenario": 14,
+      "priority": {
+        "allocated": 21,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 50
+      },
+      "coverage": {
+        "allocated": 21,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 44
+      }
+    },
+    {
+      "scenario": 15,
+      "priority": {
+        "allocated": 16,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 40
+      },
+      "coverage": {
+        "allocated": 16,
+        "minimumCoverage": 0.5,
+        "priorityWeightedCases": 34
+      }
+    },
+    {
+      "scenario": 16,
+      "priority": {
+        "allocated": 15,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 34
+      },
+      "coverage": {
+        "allocated": 15,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 34
+      }
+    },
+    {
+      "scenario": 17,
+      "priority": {
+        "allocated": 27,
+        "minimumCoverage": 1,
+        "priorityWeightedCases": 57
+      },
+      "coverage": {
+        "allocated": 27,
+        "minimumCoverage": 1,
+        "priorityWeightedCases": 57
+      }
+    },
+    {
+      "scenario": 18,
+      "priority": {
+        "allocated": 21,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 50
+      },
+      "coverage": {
+        "allocated": 21,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 44
+      }
+    },
+    {
+      "scenario": 19,
+      "priority": {
+        "allocated": 22,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 52
+      },
+      "coverage": {
+        "allocated": 22,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 47
+      }
+    },
+    {
+      "scenario": 20,
+      "priority": {
+        "allocated": 27,
+        "minimumCoverage": 1,
+        "priorityWeightedCases": 57
+      },
+      "coverage": {
+        "allocated": 27,
+        "minimumCoverage": 1,
+        "priorityWeightedCases": 57
+      }
+    },
+    {
+      "scenario": 21,
+      "priority": {
+        "allocated": 22,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 52
+      },
+      "coverage": {
+        "allocated": 22,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 47
+      }
+    },
+    {
+      "scenario": 22,
+      "priority": {
+        "allocated": 19,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 46
+      },
+      "coverage": {
+        "allocated": 19,
+        "minimumCoverage": 0.6,
+        "priorityWeightedCases": 41
+      }
+    },
+    {
+      "scenario": 23,
+      "priority": {
+        "allocated": 19,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 41
+      },
+      "coverage": {
+        "allocated": 19,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 41
+      }
+    },
+    {
+      "scenario": 24,
+      "priority": {
+        "allocated": 19,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 46
+      },
+      "coverage": {
+        "allocated": 19,
+        "minimumCoverage": 0.6,
+        "priorityWeightedCases": 41
+      }
+    },
+    {
+      "scenario": 25,
+      "priority": {
+        "allocated": 21,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 50
+      },
+      "coverage": {
+        "allocated": 21,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 44
+      }
+    },
+    {
+      "scenario": 26,
+      "priority": {
+        "allocated": 21,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 50
+      },
+      "coverage": {
+        "allocated": 21,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 44
+      }
+    },
+    {
+      "scenario": 27,
+      "priority": {
+        "allocated": 22,
+        "minimumCoverage": 0.3333333333333333,
+        "priorityWeightedCases": 48
+      },
+      "coverage": {
+        "allocated": 22,
+        "minimumCoverage": 0.3333333333333333,
+        "priorityWeightedCases": 48
+      }
+    },
+    {
+      "scenario": 28,
+      "priority": {
+        "allocated": 21,
+        "minimumCoverage": 0.2,
+        "priorityWeightedCases": 49
+      },
+      "coverage": {
+        "allocated": 21,
+        "minimumCoverage": 0.6666666666666666,
+        "priorityWeightedCases": 45
+      }
+    },
+    {
+      "scenario": 29,
+      "priority": {
+        "allocated": 21,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 50
+      },
+      "coverage": {
+        "allocated": 21,
+        "minimumCoverage": 0.75,
+        "priorityWeightedCases": 44
+      }
+    },
+    {
+      "scenario": 30,
+      "priority": {
+        "allocated": 17,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 37
+      },
+      "coverage": {
+        "allocated": 17,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 37
+      }
+    },
+    {
+      "scenario": 31,
+      "priority": {
+        "allocated": 23,
+        "minimumCoverage": 0.2,
+        "priorityWeightedCases": 53
+      },
+      "coverage": {
+        "allocated": 23,
+        "minimumCoverage": 0.8,
+        "priorityWeightedCases": 49
+      }
+    },
+    {
+      "scenario": 32,
+      "priority": {
+        "allocated": 19,
+        "minimumCoverage": 0.2,
+        "priorityWeightedCases": 45
+      },
+      "coverage": {
+        "allocated": 19,
+        "minimumCoverage": 0.3333333333333333,
+        "priorityWeightedCases": 41
+      }
+    },
+    {
+      "scenario": 33,
+      "priority": {
+        "allocated": 27,
+        "minimumCoverage": 1,
+        "priorityWeightedCases": 57
+      },
+      "coverage": {
+        "allocated": 27,
+        "minimumCoverage": 1,
+        "priorityWeightedCases": 57
+      }
+    },
+    {
+      "scenario": 34,
+      "priority": {
+        "allocated": 18,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 44
+      },
+      "coverage": {
+        "allocated": 18,
+        "minimumCoverage": 0.6,
+        "priorityWeightedCases": 39
+      }
+    },
+    {
+      "scenario": 35,
+      "priority": {
+        "allocated": 4,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 8
+      },
+      "coverage": {
+        "allocated": 4,
+        "minimumCoverage": 0,
+        "priorityWeightedCases": 8
+      }
+    }
+  ]
+}

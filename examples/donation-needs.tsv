@@ -1,0 +1,3 @@
+id	name	category	cases	minDays	transit	avoid	closedWeekdays	priority	acceptedItems	requestConfirmedOn	requestReviewBy
+SITE-01	Community pantry	Grains	15	14	1	none-recorded	none-recorded	2	rice	2027-01-08	2027-01-15
+SITE-02	Kitchen	Pulses	10	14	1	none-recorded	0	3	chickpeas	2027-01-08	2027-01-15

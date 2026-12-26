@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "receiver",
+  "front_man": "receiver_guide",
+  "available": false,
+  "reason": "Static browser network; no hosted MCP facade."
+}

@@ -1,0 +1,98 @@
+{
+  "evidenceKind": "synthetic-rehearsal",
+  "originalProposalSha256": "8cb52256e310d0fb7a76accd9650229b980204169b22577511caac45e13c918b",
+  "firstPair": {
+    "lot": "L-104",
+    "need": "R-01",
+    "proposed": 40,
+    "reported": 30
+  },
+  "lotBeforeClosure": {
+    "id": "L-104",
+    "recorded": 48,
+    "reported": 30,
+    "reserved": 10,
+    "otherReserved": 0,
+    "heldForReview": false,
+    "remaining": 8
+  },
+  "lotAfterClosure": {
+    "id": "L-104",
+    "recorded": 48,
+    "reported": 30,
+    "reserved": 0,
+    "otherReserved": 0,
+    "heldForReview": false,
+    "remaining": 18
+  },
+  "confirmedAvailable": 18,
+  "additionalProposed": 10,
+  "allocations": [
+    {
+      "lot": "L-104",
+      "need": "R-01",
+      "cases": 10
+    }
+  ],
+  "historicalReview": {
+    "schema": "lotbridge-history-review/1",
+    "originalProposalSha256": "8cb52256e310d0fb7a76accd9650229b980204169b22577511caac45e13c918b",
+    "originalPlanningDate": "2027-01-08",
+    "supplementDate": "2027-01-08",
+    "inputKind": "synthetic",
+    "proposalKind": "synthetic",
+    "historyKind": "synthetic",
+    "start": "2026-12-09",
+    "end": "2027-01-07",
+    "receivers": [
+      {
+        "receiver": "R-01",
+        "historicalRequested": 40,
+        "historicalReceived": 0,
+        "historicalDaysReceived": 0,
+        "currentRequested": 40,
+        "currentReported": 30,
+        "stillReserved": 0,
+        "otherReserved": 0,
+        "additionalProposed": 10,
+        "reportedCoverage": 0.375,
+        "projectedCoverage": 0.5
+      },
+      {
+        "receiver": "R-02",
+        "historicalRequested": 40,
+        "historicalReceived": 15,
+        "historicalDaysReceived": 1,
+        "currentRequested": 30,
+        "currentReported": 0,
+        "stillReserved": 30,
+        "otherReserved": 0,
+        "additionalProposed": 0,
+        "reportedCoverage": 0.21428571428571427,
+        "projectedCoverage": 0.6428571428571429
+      },
+      {
+        "receiver": "R-03",
+        "historicalRequested": 40,
+        "historicalReceived": 30,
+        "historicalDaysReceived": 2,
+        "currentRequested": 44,
+        "currentReported": 0,
+        "stillReserved": 34,
+        "otherReserved": 0,
+        "additionalProposed": 0,
+        "reportedCoverage": 0.35714285714285715,
+        "projectedCoverage": 0.7619047619047619
+      }
+    ],
+    "limitations": [
+      "Historical entries are unverified. Days received are distinct dates with any receipt, not delivery counts.",
+      "Projected coverage assumes outstanding reservations and the additional proposal are received. It is not an observed outcome.",
+      "Coverage measures cases against recorded requests. It does not establish need, fairness or safety."
+    ]
+  },
+  "limits": [
+    "All quantities and history are invented for a test.",
+    "No receipt, delivery or operational outcome was observed."
+  ]
+}
